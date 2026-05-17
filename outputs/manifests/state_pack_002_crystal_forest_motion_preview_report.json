@@ -1,0 +1,176 @@
+{
+  "scene_id": "state_pack_002_crystal_forest_scene",
+  "state_pack_id": "state_pack_002_crystal_forest",
+  "motion_plan_id": "motion_plan_state_pack_002_crystal_forest",
+  "rendered_at_utc": "2026-05-16T09:42:38Z",
+  "frames": [
+    {
+      "label": "start",
+      "frame": 23,
+      "path": "outputs/motion_previews/002_crystal_forest_motion_start.png",
+      "size_bytes": 452386,
+      "state": {
+        "objects": {
+          "crystal_forest_001": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.1,
+              0.1,
+              0.1
+            ]
+          },
+          "alien_moon_001": {
+            "location": [
+              3.0,
+              -8.0,
+              6.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.2,
+              1.2,
+              1.2
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "crystal_forest_001": 0.6368,
+          "alien_moon_001": 2.5
+        }
+      }
+    },
+    {
+      "label": "mid",
+      "frame": 144,
+      "path": "outputs/motion_previews/002_crystal_forest_motion_mid.png",
+      "size_bytes": 486892,
+      "state": {
+        "objects": {
+          "crystal_forest_001": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              0.7375,
+              0.7375,
+              0.7375
+            ]
+          },
+          "alien_moon_001": {
+            "location": [
+              3.0,
+              -8.0,
+              6.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.2,
+              1.2,
+              1.2
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "crystal_forest_001": 1.9392,
+          "alien_moon_001": 2.5
+        }
+      }
+    },
+    {
+      "label": "end",
+      "frame": 265,
+      "path": "outputs/motion_previews/002_crystal_forest_motion_end.png",
+      "size_bytes": 480659,
+      "state": {
+        "objects": {
+          "crystal_forest_001": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "alien_moon_001": {
+            "location": [
+              3.0,
+              -8.0,
+              6.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.2,
+              1.2,
+              1.2
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "crystal_forest_001": 3.2417,
+          "alien_moon_001": 2.5
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_002_crystal_forest",
+  "scene_id": "state_pack_002_crystal_forest_scene",
+  "duration_seconds": 12.0,
+  "sample_rate": 48000,
+  "compiled_at_utc": "2026-05-16T10:10:54Z",
+  "cues": [
+    {
+      "cue_id": "cue_001_low_tone",
+      "type": "audio.low_tone",
+      "start": 0.0,
+      "duration": 12.0,
+      "gain": 0.1,
+      "semantic_role": "atmosphere",
+      "frequency_hz": 120.0
+    },
+    {
+      "cue_id": "cue_002_rise_tone",
+      "type": "audio.rise_tone",
+      "start": 1.0,
+      "duration": 7.0,
+      "gain": 0.18,
+      "semantic_role": "growth_swell",
+      "frequency_hz": 160.0,
+      "frequency_end_hz": 420.0
+    }
+  ]
+}

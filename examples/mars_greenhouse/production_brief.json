@@ -1,0 +1,65 @@
+{
+  "brief_id": "brief_state_pack_mars_greenhouse_001",
+  "source_prompt": "Create a 12-second low-poly cinematic shot of a glass greenhouse growing on Mars while three small maintenance drones circle it under a violet sky.",
+  "source_prompt_hash": "ace52f907fb03cabbfe5666cbb6c3736a717f3cea1f972678c12d76c01059fc1",
+  "compiled_at_utc": "2026-05-16T17:59:47Z",
+  "duration_seconds": 12.0,
+  "style": {
+    "visual_style": "low_poly",
+    "mood": "cinematic",
+    "palette": [
+      "glass cyan",
+      "rust red",
+      "violet sky"
+    ]
+  },
+  "entities": [
+    {
+      "entity_id": "greenhouse_001",
+      "type": "structure.greenhouse",
+      "description": "glass greenhouse",
+      "role": "hero_object"
+    },
+    {
+      "entity_id": "drone_001",
+      "type": "vehicle.drone",
+      "description": "small maintenance drone",
+      "role": "supporting_actor",
+      "count": 3
+    },
+    {
+      "entity_id": "mars_terrain_001",
+      "type": "environment.terrain",
+      "description": "rust-colored Martian ground",
+      "role": "environment"
+    },
+    {
+      "entity_id": "sky_violet_001",
+      "type": "environment.sky",
+      "description": "violet sky / atmosphere",
+      "role": "atmosphere"
+    }
+  ],
+  "motion": [
+    {
+      "subject": "greenhouse_001",
+      "action": "grow",
+      "start": 1.0,
+      "end": 8.0
+    },
+    {
+      "subject": "drone_001",
+      "action": "circle",
+      "start": 0.0,
+      "end": 12.0
+    }
+  ],
+  "camera_intent": "slow push-in toward glass greenhouse",
+  "render": {
+    "resolution": [
+      960,
+      540
+    ],
+    "fps": 24
+  }
+}

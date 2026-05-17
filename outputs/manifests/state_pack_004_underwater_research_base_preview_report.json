@@ -1,0 +1,128 @@
+{
+  "scene_id": "state_pack_004_underwater_research_base_scene",
+  "state_pack_id": "state_pack_004_underwater_research_base",
+  "shot_plan_id": "shot_plan_state_pack_004_underwater_research_base",
+  "rendered_at_utc": "2026-05-16T09:23:35Z",
+  "render_plan_applied": {
+    "engine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      960,
+      540
+    ],
+    "fps": 24
+  },
+  "frames": [
+    {
+      "label": "start",
+      "frame": 29,
+      "t_seconds": 1.1667,
+      "path": "outputs/previews/state_pack_004_underwater_research_base_start.png",
+      "size_bytes": 486362,
+      "shot_id": "shot_001",
+      "shot_type": "hero_reveal",
+      "camera_location": [
+        6.6151,
+        -6.6151,
+        3.405
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "research_base_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 9.9556,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3516
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          31.262,
+          35.875,
+          52.657
+        ],
+        "stddev": 52.009,
+        "nonbg_ratio": 0.127
+      }
+    },
+    {
+      "label": "mid",
+      "frame": 144,
+      "t_seconds": 5.9583,
+      "path": "outputs/previews/state_pack_004_underwater_research_base_mid.png",
+      "size_bytes": 486362,
+      "shot_id": "shot_001",
+      "shot_type": "hero_reveal",
+      "camera_location": [
+        6.6151,
+        -6.6151,
+        3.405
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "research_base_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 9.9556,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3516
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          31.262,
+          35.875,
+          52.657
+        ],
+        "stddev": 52.009,
+        "nonbg_ratio": 0.127
+      }
+    },
+    {
+      "label": "end",
+      "frame": 259,
+      "t_seconds": 10.75,
+      "path": "outputs/previews/state_pack_004_underwater_research_base_end.png",
+      "size_bytes": 486362,
+      "shot_id": "shot_001",
+      "shot_type": "hero_reveal",
+      "camera_location": [
+        6.6151,
+        -6.6151,
+        3.405
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "research_base_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 9.9556,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3516
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          31.262,
+          35.875,
+          52.657
+        ],
+        "stddev": 52.009,
+        "nonbg_ratio": 0.127
+      }
+    }
+  ],
+  "contact_sheet": "outputs/contact_sheets/state_pack_004_underwater_research_base_contact.jpg"
+}

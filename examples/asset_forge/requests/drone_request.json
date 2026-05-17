@@ -1,0 +1,9 @@
+{
+  "request_id": "asset_req_drone_001",
+  "type": "vehicle.drone",
+  "description": "small maintenance drone orbiting overhead",
+  "style_tags": ["low_poly", "sci_fi"],
+  "required_interfaces": ["vehicle.drone.v1"],
+  "required_capabilities": ["hover", "orbit"],
+  "preferred_source_method": "reuse_or_procedural"
+}

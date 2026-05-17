@@ -1,0 +1,32 @@
+{
+  "status": "drift_detected",
+  "drift_count": 1,
+  "scene_id": "alien_rover_scene_001",
+  "compared": {
+    "scene_graph": "examples/alien_rover/scene_graph.json",
+    "inspection": "outputs/manifests/basics_m5_inspection_moved.json"
+  },
+  "diffs": [
+    {
+      "object_id": "rover_001",
+      "field": "transform.location",
+      "expected": [
+        -4,
+        0,
+        0
+      ],
+      "actual": [
+        -2.7,
+        0.4,
+        0.0
+      ]
+    }
+  ],
+  "missing": [],
+  "extra": [],
+  "tolerances": {
+    "location": 0.0001,
+    "rotation": 0.0001,
+    "scale": 0.0001
+  }
+}

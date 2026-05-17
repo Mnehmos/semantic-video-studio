@@ -1,0 +1,27 @@
+{
+  "total_plans": 5,
+  "total_shots": 6,
+  "by_shot_type": {
+    "relationship_reveal": 1,
+    "growth_reveal": 1,
+    "hero_reveal": 3,
+    "environment_reveal": 1
+  },
+  "scenes_by_shot_type": {
+    "relationship_reveal": [
+      "state_pack_001_rover_monolith_drones_scene"
+    ],
+    "growth_reveal": [
+      "state_pack_002_crystal_forest_scene"
+    ],
+    "hero_reveal": [
+      "state_pack_003_orbital_station_scene",
+      "state_pack_004_underwater_research_base_scene",
+      "state_pack_005_floating_castle_storm_scene"
+    ],
+    "environment_reveal": [
+      "state_pack_005_floating_castle_storm_scene"
+    ]
+  },
+  "no_target_shots": []
+}

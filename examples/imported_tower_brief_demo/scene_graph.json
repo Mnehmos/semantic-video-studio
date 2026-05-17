@@ -1,0 +1,100 @@
+{
+  "scene_id": "state_pack_imported_tower_001_scene",
+  "duration_seconds": 6.0,
+  "environment": {
+    "type": "neutral",
+    "world_color": [
+      0.02,
+      0.02,
+      0.06
+    ]
+  },
+  "objects": [
+    {
+      "object_id": "tower_001",
+      "asset_id": "imported_tower_v001",
+      "transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "object_id": "moon_a",
+      "asset_id": "moon_proxy_v001",
+      "transform": {
+        "location": [
+          3,
+          -8,
+          6
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.2,
+          1.2,
+          1.2
+        ]
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "camera_id": "main_camera",
+      "location": [
+        8,
+        -8,
+        4
+      ],
+      "look_at": "tower_001",
+      "lens_mm": 40
+    }
+  ],
+  "lights": [
+    {
+      "light_id": "key_light",
+      "type": "area",
+      "location": [
+        4,
+        -4,
+        6
+      ],
+      "energy": 600,
+      "color": [
+        1.0,
+        0.85,
+        0.7
+      ]
+    },
+    {
+      "light_id": "rim_light",
+      "type": "sun",
+      "location": [
+        -6,
+        6,
+        8
+      ],
+      "energy": 1.5,
+      "color": [
+        0.7,
+        0.6,
+        1.0
+      ]
+    }
+  ]
+}

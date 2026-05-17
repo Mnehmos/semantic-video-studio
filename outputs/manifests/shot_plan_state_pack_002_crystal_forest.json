@@ -1,0 +1,24 @@
+{
+  "shot_plan_id": "shot_plan_state_pack_002_crystal_forest",
+  "scene_id": "state_pack_002_crystal_forest_scene",
+  "source_brief_id": "brief_state_pack_002_crystal_forest",
+  "duration_seconds": 12.0,
+  "compiled_at_utc": "2026-05-16T09:22:58Z",
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "type": "growth_reveal",
+      "target_object_id": "crystal_forest_001",
+      "start": 0.0,
+      "end": 12.0,
+      "framing": {
+        "mode": "fit_target",
+        "screen_coverage": 0.45,
+        "safe_margin_percent": 15,
+        "azimuth_degrees": -55.0,
+        "elevation_degrees": 22.0
+      },
+      "rationale": "crystal_forest_001 scales up over the timeline"
+    }
+  ]
+}

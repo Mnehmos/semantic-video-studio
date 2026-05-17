@@ -1,0 +1,219 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/timeline.schema.json",
+  "title": "Timeline",
+  "description": "Temporal score: ordered beats containing typed actions over scene_graph IDs.",
+  "type": "object",
+  "required": ["timeline_id", "duration_seconds", "fps", "beats"],
+  "additionalProperties": false,
+  "properties": {
+    "timeline_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "duration_seconds": { "type": "number", "exclusiveMinimum": 0 },
+    "fps": { "type": "integer", "minimum": 1, "maximum": 240 },
+    "beats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["beat_id", "start", "end", "actions"],
+        "additionalProperties": false,
+        "properties": {
+          "beat_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "start":   { "type": "number", "minimum": 0 },
+          "end":     { "type": "number", "exclusiveMinimum": 0 },
+          "actions": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "#/$defs/action" }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "action": {
+      "oneOf": [
+        { "$ref": "#/$defs/action_object_translate" },
+        { "$ref": "#/$defs/action_object_rotate" },
+        { "$ref": "#/$defs/action_object_follow_path" },
+        { "$ref": "#/$defs/action_object_scale_animate" },
+        { "$ref": "#/$defs/action_object_orbit" },
+        { "$ref": "#/$defs/action_object_rotate_loop" },
+        { "$ref": "#/$defs/action_object_float" },
+        { "$ref": "#/$defs/action_camera_move_to" },
+        { "$ref": "#/$defs/action_camera_look_at" },
+        { "$ref": "#/$defs/action_camera_dolly" },
+        { "$ref": "#/$defs/action_light_fade" },
+        { "$ref": "#/$defs/action_light_pulse" },
+        { "$ref": "#/$defs/action_material_animate_property" },
+        { "$ref": "#/$defs/action_label_show" }
+      ]
+    },
+    "action_object_translate": {
+      "type": "object",
+      "required": ["type", "object_id", "from", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "object.translate" },
+        "object_id": { "type": "string" },
+        "from": { "$ref": "#/$defs/vec3" },
+        "to":   { "$ref": "#/$defs/vec3" }
+      }
+    },
+    "action_object_rotate": {
+      "type": "object",
+      "required": ["type", "object_id", "from", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "object.rotate" },
+        "object_id": { "type": "string" },
+        "from": { "$ref": "#/$defs/vec3" },
+        "to":   { "$ref": "#/$defs/vec3" }
+      }
+    },
+    "action_object_follow_path": {
+      "type": "object",
+      "required": ["type", "object_id", "from", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "object.follow_path" },
+        "object_id": { "type": "string" },
+        "from": { "$ref": "#/$defs/vec3" },
+        "to":   { "$ref": "#/$defs/vec3" }
+      }
+    },
+    "action_object_scale_animate": {
+      "type": "object",
+      "required": ["type", "object_id", "from", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "object.scale_animate" },
+        "object_id": { "type": "string" },
+        "from": { "$ref": "#/$defs/vec3" },
+        "to":   { "$ref": "#/$defs/vec3" }
+      }
+    },
+    "action_object_orbit": {
+      "type": "object",
+      "required": ["type", "object_id", "center", "radius"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "object.orbit" },
+        "object_id": { "type": "string" },
+        "center": { "$ref": "#/$defs/vec3" },
+        "radius": { "type": "number", "exclusiveMinimum": 0 },
+        "revolutions":   { "type": "number", "exclusiveMinimum": 0 },
+        "phase_degrees": { "type": "number" },
+        "height_offset": { "type": "number" },
+        "axis":          { "enum": ["x", "y", "z"] }
+      }
+    },
+    "action_object_rotate_loop": {
+      "type": "object",
+      "required": ["type", "object_id"],
+      "additionalProperties": false,
+      "properties": {
+        "type":        { "const": "object.rotate_loop" },
+        "object_id":   { "type": "string" },
+        "axis":        { "enum": ["x", "y", "z"] },
+        "revolutions": { "type": "number", "exclusiveMinimum": 0 },
+        "phase_degrees": { "type": "number" }
+      }
+    },
+    "action_object_float": {
+      "type": "object",
+      "required": ["type", "object_id"],
+      "additionalProperties": false,
+      "properties": {
+        "type":      { "const": "object.float" },
+        "object_id": { "type": "string" },
+        "amplitude": { "type": "number", "exclusiveMinimum": 0 },
+        "frequency_hz": { "type": "number", "exclusiveMinimum": 0 },
+        "axis":      { "enum": ["x", "y", "z"] }
+      }
+    },
+    "action_light_pulse": {
+      "type": "object",
+      "required": ["type", "light_id"],
+      "additionalProperties": false,
+      "properties": {
+        "type":      { "const": "light.pulse" },
+        "light_id":  { "type": "string" },
+        "base_energy":   { "type": "number", "minimum": 0 },
+        "peak_energy":   { "type": "number", "minimum": 0 },
+        "frequency_hz":  { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "action_camera_move_to": {
+      "type": "object",
+      "required": ["type", "camera_id", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "camera.move_to" },
+        "camera_id": { "type": "string" },
+        "to": { "$ref": "#/$defs/vec3" }
+      }
+    },
+    "action_camera_look_at": {
+      "type": "object",
+      "required": ["type", "camera_id", "target_object_id"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "camera.look_at" },
+        "camera_id": { "type": "string" },
+        "target_object_id": { "type": "string" }
+      }
+    },
+    "action_camera_dolly": {
+      "type": "object",
+      "required": ["type", "camera_id", "from", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "camera.dolly" },
+        "camera_id": { "type": "string" },
+        "from": { "$ref": "#/$defs/vec3" },
+        "to":   { "$ref": "#/$defs/vec3" },
+        "look_at": { "type": "string" }
+      }
+    },
+    "action_light_fade": {
+      "type": "object",
+      "required": ["type", "light_id", "from", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "light.fade" },
+        "light_id": { "type": "string" },
+        "from": { "type": "number", "minimum": 0 },
+        "to":   { "type": "number", "minimum": 0 }
+      }
+    },
+    "action_material_animate_property": {
+      "type": "object",
+      "required": ["type", "object_id", "property", "from", "to"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "material.animate_property" },
+        "object_id": { "type": "string" },
+        "property": { "enum": ["emission_strength", "base_color_r", "base_color_g", "base_color_b", "roughness", "metallic"] },
+        "from": { "type": "number" },
+        "to":   { "type": "number" }
+      }
+    },
+    "action_label_show": {
+      "type": "object",
+      "required": ["type", "text", "duration_seconds"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "const": "label.show" },
+        "text": { "type": "string" },
+        "duration_seconds": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    }
+  }
+}

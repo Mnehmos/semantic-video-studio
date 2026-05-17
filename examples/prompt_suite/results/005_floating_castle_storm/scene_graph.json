@@ -1,0 +1,138 @@
+{
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "duration_seconds": 12.0,
+  "environment": {
+    "type": "neutral",
+    "world_color": [
+      0.02,
+      0.02,
+      0.06
+    ],
+    "hdri_path": "assets/library/hdri/cape_hill_1k.hdr",
+    "hdri_strength": 0.8
+  },
+  "objects": [
+    {
+      "object_id": "floating_castle_001",
+      "asset_id": "floating_castle_proxy_v001",
+      "transform": {
+        "location": [
+          0,
+          0,
+          5
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "object_id": "storm_clouds_001",
+      "asset_id": "storm_clouds_proxy_v001",
+      "transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "object_id": "lightning_001",
+      "asset_id": "lightning_proxy_v001",
+      "transform": {
+        "location": [
+          -6,
+          4,
+          1
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "camera_id": "main_camera",
+      "location": [
+        8,
+        -8,
+        4
+      ],
+      "look_at": "floating_castle_001",
+      "lens_mm": 40
+    }
+  ],
+  "lights": [
+    {
+      "light_id": "key_light",
+      "type": "area",
+      "location": [
+        4,
+        -4,
+        6
+      ],
+      "energy": 600,
+      "color": [
+        1.0,
+        0.85,
+        0.7
+      ]
+    },
+    {
+      "light_id": "rim_light",
+      "type": "sun",
+      "location": [
+        -6,
+        6,
+        8
+      ],
+      "energy": 1.5,
+      "color": [
+        0.7,
+        0.6,
+        1.0
+      ]
+    },
+    {
+      "light_id": "flash_light",
+      "type": "point",
+      "location": [
+        -5,
+        4,
+        3
+      ],
+      "energy": 50,
+      "color": [
+        0.85,
+        0.85,
+        1.0
+      ]
+    }
+  ]
+}

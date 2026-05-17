@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/edit_report.schema.json",
+  "title": "EditReport",
+  "description": "QA report for an edit plan: duration matches, references resolve, no out-of-bounds cues, MP4 audio stream presence (if assembled).",
+  "type": "object",
+  "required": ["scene_id", "status", "checks"],
+  "additionalProperties": false,
+  "properties": {
+    "scene_id":         { "type": "string" },
+    "edit_plan_id":     { "type": "string" },
+    "audio_cue_plan_id":{ "type": "string" },
+    "status":           { "enum": ["pass", "fail"] },
+    "duration_seconds": { "type": "number" },
+    "audio_enabled":    { "type": "boolean" },
+    "checked_at_utc":   { "type": "string" },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["check", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "check":       { "type": "string" },
+          "status":      { "enum": ["pass", "fail", "warn"] },
+          "detail":      { "type": "string" },
+          "error_class": { "enum": ["DURATION_MISMATCH", "AUDIO_MISSING", "SHOT_MISSING", "MOTION_MISSING", "CUE_MISSING", "CUE_OUT_OF_BOUNDS", "BAD_GAIN", "ILLEGAL_BEAT", "FILE_MISSING", "OTHER"] }
+        }
+      }
+    },
+    "errors":   { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } }
+  }
+}

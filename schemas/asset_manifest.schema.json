@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/asset_manifest.schema.json",
+  "title": "AssetManifest",
+  "description": "Reusable assets with stable interfaces (anchors, capabilities, dimensions).",
+  "type": "object",
+  "required": ["assets"],
+  "additionalProperties": false,
+  "properties": {
+    "assets": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/asset" }
+    }
+  },
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "asset": {
+      "type": "object",
+      "required": ["asset_id", "type", "version", "source_method", "generator", "anchors", "capabilities"],
+      "additionalProperties": false,
+      "properties": {
+        "asset_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "type":     { "type": "string", "pattern": "^[a-z0-9_.]+$" },
+        "version":  { "type": "integer", "minimum": 1 },
+        "source_method": { "enum": ["procedural_blender", "imported_glb", "imported_fbx", "external_t23d", "polyhaven_hdri", "external_mesh", "manual_import", "hyper3d_rodin", "sketchfab", "polyhaven_model"] },
+        "generator": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "paths": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "blend":            { "type": "string" },
+            "preview":          { "type": "string" },
+            "environment":      { "type": "string" },
+            "raw":              { "type": "string" },
+            "normalized_blend": { "type": "string" }
+          }
+        },
+        "dimensions": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "unit":   { "enum": ["meters", "centimeters"] },
+            "width":  { "type": "number", "exclusiveMinimum": 0 },
+            "height": { "type": "number", "exclusiveMinimum": 0 },
+            "depth":  { "type": "number", "exclusiveMinimum": 0 }
+          }
+        },
+        "anchors": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "$ref": "#/$defs/vec3" }
+        },
+        "capabilities": {
+          "type": "array",
+          "items": { "type": "string", "pattern": "^[a-z0-9_.]+$" },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      }
+    }
+  }
+}

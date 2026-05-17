@@ -1,0 +1,83 @@
+{
+  "timeline_id": "state_pack_004_underwater_research_base_timeline",
+  "duration_seconds": 12.0,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_camera_keep",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "camera.look_at",
+          "camera_id": "main_camera",
+          "target_object_id": "research_base_001"
+        },
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [
+            8,
+            -8,
+            4
+          ],
+          "to": [
+            3.5,
+            -3.5,
+            2.0
+          ],
+          "look_at": "research_base_001"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m001_orbit_showcase_submersible_drone_001",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "object.orbit",
+          "object_id": "submersible_drone_001",
+          "center": [
+            0,
+            0,
+            1.6
+          ],
+          "radius": 3.5,
+          "revolutions": 1.5,
+          "phase_degrees": 0.0,
+          "height_offset": 0.0,
+          "axis": "z"
+        },
+        {
+          "type": "object.orbit",
+          "object_id": "submersible_drone_002",
+          "center": [
+            0,
+            0,
+            1.6
+          ],
+          "radius": 3.5,
+          "revolutions": 1.5,
+          "phase_degrees": 180.0,
+          "height_offset": 0.0,
+          "axis": "z"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m002_light_pulse_pulse_light",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "light.pulse",
+          "light_id": "pulse_light",
+          "base_energy": 80.0,
+          "peak_energy": 500.0,
+          "frequency_hz": 0.8
+        }
+      ]
+    }
+  ]
+}

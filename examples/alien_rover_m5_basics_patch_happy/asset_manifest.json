@@ -1,0 +1,86 @@
+{
+  "assets": [
+    {
+      "asset_id": "alien_desert_ground_v001",
+      "type": "environment.ground_plane",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_ground",
+      "dimensions": {
+        "unit": "meters",
+        "width": 80,
+        "height": 0.05,
+        "depth": 80
+      },
+      "anchors": {
+        "origin": [0, 0, 0]
+      },
+      "capabilities": [
+        "glow"
+      ]
+    },
+    {
+      "asset_id": "rover_proxy_v001",
+      "type": "vehicle.rover",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_rover",
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.4,
+        "height": 0.7,
+        "depth": 2.0
+      },
+      "anchors": {
+        "camera_focus": [0, 0, 0.6],
+        "front":        [0, 1, 0.4],
+        "ground_contact": [0, 0, 0]
+      },
+      "capabilities": [
+        "move.forward",
+        "turn",
+        "idle"
+      ]
+    },
+    {
+      "asset_id": "black_monolith_v001",
+      "type": "structure.monolith",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_monolith",
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.2,
+        "height": 4.5,
+        "depth": 0.4
+      },
+      "anchors": {
+        "camera_focus": [0, 0, 1.5],
+        "base":         [0, 0, 0]
+      },
+      "capabilities": [
+        "glow"
+      ]
+    },
+    {
+      "asset_id": "moon_proxy_v001",
+      "type": "celestial.moon",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_sphere",
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.5,
+        "height": 1.5,
+        "depth": 1.5
+      },
+      "anchors": {
+        "camera_focus": [0, 0, 0]
+      },
+      "capabilities": [
+        "rise",
+        "glow"
+      ]
+    }
+  ]
+}

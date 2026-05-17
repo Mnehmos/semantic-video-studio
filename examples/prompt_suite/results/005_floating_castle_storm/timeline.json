@@ -1,0 +1,90 @@
+{
+  "timeline_id": "state_pack_005_floating_castle_storm_timeline",
+  "duration_seconds": 12.0,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_camera_keep",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "camera.look_at",
+          "camera_id": "main_camera",
+          "target_object_id": "floating_castle_001"
+        },
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [
+            8,
+            -8,
+            4
+          ],
+          "to": [
+            3.5,
+            -3.5,
+            2.0
+          ],
+          "look_at": "floating_castle_001"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m001_float_drift_floating_castle_001",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "object.float",
+          "object_id": "floating_castle_001",
+          "amplitude": 0.4,
+          "frequency_hz": 0.16666666666666666,
+          "axis": "z"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m002_cloud_drift_storm_clouds_001",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "object.translate",
+          "object_id": "storm_clouds_001",
+          "from": [
+            0,
+            0,
+            0
+          ],
+          "to": [
+            2.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m003_lightning_flash_lightning_001",
+      "start": 2.0,
+      "end": 10.0,
+      "actions": [
+        {
+          "type": "light.pulse",
+          "light_id": "flash_light",
+          "base_energy": 0.0,
+          "peak_energy": 2500.0,
+          "frequency_hz": 0.5
+        },
+        {
+          "type": "material.animate_property",
+          "object_id": "lightning_001",
+          "property": "emission_strength",
+          "from": 0.5,
+          "to": 12.0
+        }
+      ]
+    }
+  ]
+}

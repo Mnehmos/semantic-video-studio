@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/asset_request.schema.json",
+  "title": "AssetRequest",
+  "description": "Typed request emitted by the prompt-to-state compiler before any asset is created. The matcher consumes this against the registry.",
+  "type": "object",
+  "required": ["request_id", "type"],
+  "additionalProperties": false,
+  "properties": {
+    "request_id":             { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "type":                   { "type": "string", "pattern": "^[a-z0-9_.]+$" },
+    "description":            { "type": "string" },
+    "style_tags":             { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "required_interfaces":    { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9_.]+\\.v[0-9]+$" }, "uniqueItems": true },
+    "required_capabilities":  { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9_.]+$" }, "uniqueItems": true },
+    "preferred_source_method":{ "enum": ["reuse_or_procedural", "reuse_only", "procedural_only"] }
+  }
+}

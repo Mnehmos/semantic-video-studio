@@ -1,0 +1,29 @@
+{
+  "state_pack_id": "state_pack_imported_tower_001",
+  "source_brief_id": "brief_state_pack_imported_tower_001",
+  "compiled_at_utc": "2026-05-16T17:55:35Z",
+  "files": {
+    "scene_graph": "examples/imported_tower_brief_demo/scene_graph.json",
+    "asset_manifest": "examples/imported_tower_brief_demo/asset_manifest.json",
+    "timeline": "examples/imported_tower_brief_demo/timeline.json",
+    "render_plan": "examples/imported_tower_brief_demo/render_plan.json"
+  },
+  "created_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "resolved_assets": [
+    {
+      "entity_id": "tower_001",
+      "asset_id": "imported_tower_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "moon_a",
+      "asset_id": "moon_proxy_v001",
+      "status": "approved"
+    }
+  ]
+}

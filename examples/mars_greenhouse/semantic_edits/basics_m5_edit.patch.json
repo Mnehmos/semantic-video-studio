@@ -1,0 +1,39 @@
+{
+  "patch_id": "basics_m5_mars_edit",
+  "source_request": "Make the greenhouse larger and change the sky to a darker purple.",
+  "base_scene_hash": "3e4652f2e7dfd5f61dba7fd12390820d9f4aa15285cbbaa922f8e8b6e8e75729",
+  "target_scene_id": "state_pack_mars_greenhouse_001_scene",
+  "compiled_at_utc": "2026-05-16T18:08:38Z",
+  "operations": [
+    {
+      "op": "scale",
+      "path": "/objects/greenhouse_001/transform/scale",
+      "from": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "to": [
+        0.0625,
+        0.0625,
+        0.0625
+      ],
+      "reason": "User requested greenhouse_001 larger"
+    },
+    {
+      "op": "set_environment",
+      "path": "/environment/world_color",
+      "from": [
+        0.05,
+        0.02,
+        0.12
+      ],
+      "to": [
+        0.015,
+        0.01,
+        0.08
+      ],
+      "reason": "User requested sky color preset 'darker_purple'"
+    }
+  ]
+}

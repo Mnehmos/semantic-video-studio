@@ -1,0 +1,19 @@
+{
+  "asset_id": "mock_unsupported_format",
+  "status": "fail",
+  "stages": {
+    "import": {
+      "status": "fail",
+      "detail": "[import] unsupported format: .txt (supported: ['blend', 'fbx', 'glb', 'gltf', 'obj', 'ply', 'stl'])",
+      "error_class": "UNSUPPORTED_FORMAT"
+    },
+    "normalize": {},
+    "validate": {},
+    "register": {}
+  },
+  "checked_at_utc": "2026-05-16T17:47:22Z",
+  "warnings": [],
+  "errors": [
+    "[import] unsupported format: .txt (supported: ['blend', 'fbx', 'glb', 'gltf', 'obj', 'ply', 'stl'])"
+  ]
+}

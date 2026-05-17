@@ -1,0 +1,57 @@
+{
+  "assets": [
+    {
+      "asset_id": "crystal_forest_proxy_v001",
+      "type": "environment.crystal_forest",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_crystal_forest",
+      "dimensions": {
+        "unit": "meters",
+        "width": 8.0,
+        "height": 2.5,
+        "depth": 8.0
+      },
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "camera_focus": [
+          0,
+          0,
+          1.0
+        ]
+      },
+      "capabilities": [
+        "glow",
+        "environment.ground"
+      ]
+    },
+    {
+      "asset_id": "moon_proxy_v001",
+      "type": "celestial.moon",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_sphere",
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.5,
+        "height": 1.5,
+        "depth": 1.5
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "rise",
+        "glow"
+      ]
+    }
+  ]
+}

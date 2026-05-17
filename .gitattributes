@@ -1,0 +1,30 @@
+# Default: let git handle text line endings automatically.
+* text=auto eol=lf
+
+# Treat these explicitly as text so cross-platform diffs stay clean.
+*.py     text eol=lf
+*.json   text eol=lf
+*.md     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.toml   text eol=lf
+*.txt    text eol=lf
+*.jsonl  text eol=lf
+
+# Binary blobs — never line-end munge.
+*.blend  binary
+*.blend1 binary
+*.fbx    binary
+*.glb    binary
+*.gltf   binary
+*.obj    binary
+*.stl    binary
+*.ply    binary
+*.hdr    binary
+*.exr    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.mp3    binary
+*.mp4    binary
+*.wav    binary

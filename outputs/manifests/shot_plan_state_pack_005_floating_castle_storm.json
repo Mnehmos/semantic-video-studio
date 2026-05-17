@@ -1,0 +1,43 @@
+{
+  "shot_plan_id": "shot_plan_state_pack_005_floating_castle_storm",
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "source_brief_id": "brief_state_pack_005_floating_castle_storm",
+  "duration_seconds": 12.0,
+  "compiled_at_utc": "2026-05-16T09:23:35Z",
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "type": "hero_reveal",
+      "target_object_id": "floating_castle_001",
+      "start": 0.0,
+      "end": 12.0,
+      "framing": {
+        "mode": "fit_target",
+        "screen_coverage": 0.4,
+        "safe_margin_percent": 12,
+        "azimuth_degrees": -45.0,
+        "elevation_degrees": 20.0
+      },
+      "rationale": "single hero floating_castle_001"
+    },
+    {
+      "shot_id": "shot_002",
+      "type": "environment_reveal",
+      "target_object_ids": [
+        "floating_castle_001",
+        "lightning_001",
+        "storm_clouds_001"
+      ],
+      "start": 0.0,
+      "end": 12.0,
+      "framing": {
+        "mode": "fit_with_environment",
+        "screen_coverage": 0.65,
+        "safe_margin_percent": 10,
+        "azimuth_degrees": -30.0,
+        "elevation_degrees": 10.0
+      },
+      "rationale": "scene includes environment objects (terrain/storm/planet/etc.)"
+    }
+  ]
+}

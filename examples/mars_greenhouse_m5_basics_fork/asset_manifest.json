@@ -1,0 +1,107 @@
+{
+  "assets": [
+    {
+      "asset_id": "drone_proxy_v001",
+      "type": "vehicle.drone",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_drone",
+      "dimensions": {
+        "unit": "meters",
+        "width": 0.6,
+        "height": 0.25,
+        "depth": 0.6
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "orbit_origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "orbit",
+        "hover"
+      ]
+    },
+    {
+      "asset_id": "greenhouse_proxy_v001",
+      "type": "structure.greenhouse",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_greenhouse",
+      "dimensions": {
+        "unit": "meters",
+        "width": 2.8,
+        "height": 2.2,
+        "depth": 2.8
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          1.2
+        ],
+        "ground_contact": [
+          0,
+          0,
+          0
+        ],
+        "beacon": [
+          0,
+          0,
+          1.45
+        ]
+      },
+      "capabilities": [
+        "scale.grow",
+        "glow"
+      ]
+    },
+    {
+      "asset_id": "mars_terrain_proxy_v001",
+      "type": "environment.terrain",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_mars_terrain",
+      "dimensions": {
+        "unit": "meters",
+        "width": 80,
+        "height": 0.05,
+        "depth": 80
+      },
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "environment.ground"
+      ]
+    },
+    {
+      "asset_id": "sky_violet_proxy_v001",
+      "type": "environment.sky",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "sky_environment_apply",
+      "anchors": {
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "environment.sky"
+      ]
+    }
+  ]
+}

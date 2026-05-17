@@ -1,0 +1,14 @@
+{
+  "patch_id": "basics_m5_happy_001",
+  "affected_planes": [
+    "scene_graph"
+  ],
+  "unchanged_planes": [
+    "asset_manifest",
+    "render_plan",
+    "timeline"
+  ],
+  "requires_rerender": true,
+  "requires_asset_regen": false,
+  "requires_timeline_regen": false
+}

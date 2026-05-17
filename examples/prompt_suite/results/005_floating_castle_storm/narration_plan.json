@@ -1,0 +1,54 @@
+{
+  "narration_plan_id": "narration_plan_state_pack_005_floating_castle_storm",
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "source_script_plan_id": "script_plan_state_pack_005_floating_castle_storm",
+  "model": "gpt-4o-mini-tts",
+  "default_voice": "nova",
+  "compiled_at_utc": "2026-05-16T16:54:13Z",
+  "lines": [
+    {
+      "line_id": "line_001",
+      "beat_id": "beat_001_establish",
+      "text": "A floating castle drifts above heavy storm clouds.",
+      "voice": "nova",
+      "start_seconds": 0.25,
+      "estimated_duration_seconds": 1.7,
+      "output_path": "outputs/narration/state_pack_005_floating_castle_storm_line_001.mp3",
+      "synthesized": true,
+      "size_bytes": 63360,
+      "actual_duration_seconds": 3.96,
+      "scheduled_end_seconds": 4.21
+    },
+    {
+      "line_id": "line_002",
+      "beat_id": "beat_002_action_peak",
+      "text": "Lightning strikes through the storm, thunder marking every flash.",
+      "voice": "nova",
+      "start_seconds": 4.61,
+      "estimated_duration_seconds": 5.3,
+      "output_path": "outputs/narration/state_pack_005_floating_castle_storm_line_002.mp3",
+      "synthesized": true,
+      "size_bytes": 69120,
+      "actual_duration_seconds": 4.32,
+      "scheduled_end_seconds": 8.93
+    },
+    {
+      "line_id": "line_003",
+      "beat_id": "beat_003_hold",
+      "text": "Thunder fades; the castle holds above the receding storm.",
+      "voice": "nova",
+      "start_seconds": 10.25,
+      "estimated_duration_seconds": 1.7,
+      "output_path": "outputs/narration/state_pack_005_floating_castle_storm_line_003.mp3",
+      "synthesized": true,
+      "size_bytes": 74496,
+      "actual_duration_seconds": 4.66,
+      "scheduled_end_seconds": 14.91
+    }
+  ],
+  "gating": {
+    "min_gap_seconds": 0.4,
+    "changed": 1,
+    "applied_at_utc": "2026-05-16T16:54:21Z"
+  }
+}

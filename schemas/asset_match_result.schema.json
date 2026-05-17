@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/asset_match_result.schema.json",
+  "title": "AssetMatchResult",
+  "description": "Outcome of running asset_match against a request: matched (reuse), needs_forge (no compatible asset), or rejected.",
+  "type": "object",
+  "required": ["request_id", "status"],
+  "additionalProperties": false,
+  "properties": {
+    "request_id":        { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "status":            { "enum": ["matched", "needs_forge", "rejected"] },
+    "selected_asset_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "score":             { "type": "integer", "minimum": 0, "maximum": 200 },
+    "reasons":           { "type": "array", "items": { "type": "string" } },
+    "candidates":        {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "asset_id": { "type": "string" },
+          "score":    { "type": "integer" },
+          "rejected_reason": { "type": "string" }
+        }
+      }
+    },
+    "reason":            { "type": "string" }
+  }
+}

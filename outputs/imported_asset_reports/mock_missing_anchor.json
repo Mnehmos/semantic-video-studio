@@ -1,0 +1,26 @@
+{
+  "asset_id": "mock_missing_anchor",
+  "status": "fail",
+  "stages": {
+    "import": {
+      "status": "pass",
+      "detail": "assets\\imports\\raw\\imported_tower_v001.blend"
+    },
+    "normalize": {
+      "status": "pass",
+      "detail": "outputs\\manifests\\mock_missing_anchor.normalized.json"
+    },
+    "validate": {
+      "status": "fail",
+      "detail": "1 error(s)",
+      "error_class": "OTHER"
+    },
+    "register": {}
+  },
+  "checked_at_utc": "2026-05-16T17:47:25Z",
+  "warnings": [],
+  "errors": [
+    "required anchor missing: camera_focus"
+  ],
+  "registered_as": "failed"
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/caption_plan.schema.json",
+  "title": "CaptionPlan",
+  "description": "On-screen caption layer derived from a ScriptPlan. Renders to SRT sidecar and (optionally) burned-in subtitles via ffmpeg.",
+  "type": "object",
+  "required": ["caption_plan_id", "scene_id", "duration_seconds", "captions"],
+  "additionalProperties": false,
+  "properties": {
+    "caption_plan_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "scene_id":        { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "source_script_plan_id": { "type": "string" },
+    "duration_seconds":{ "type": "number", "exclusiveMinimum": 0 },
+    "compiled_at_utc": { "type": "string" },
+    "captions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["caption_id", "beat_id", "start", "end", "text", "layout"],
+        "additionalProperties": false,
+        "properties": {
+          "caption_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "beat_id":    { "type": "string" },
+          "line_id":    { "type": "string" },
+          "start":      { "type": "number", "minimum": 0 },
+          "end":        { "type": "number", "exclusiveMinimum": 0 },
+          "text":       { "type": "string", "minLength": 1, "maxLength": 240 },
+          "layout": {
+            "type": "object",
+            "required": ["position", "max_lines"],
+            "additionalProperties": false,
+            "properties": {
+              "position":  { "enum": ["top_safe", "center", "bottom_safe"] },
+              "max_lines": { "type": "integer", "minimum": 1, "maximum": 4 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

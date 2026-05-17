@@ -1,0 +1,26 @@
+{
+  "scene_id": "fixture_bad_missing_asset_ref",
+  "duration_seconds": 10,
+  "environment": {
+    "type": "alien_desert",
+    "world_color": [0.02, 0.015, 0.04]
+  },
+  "objects": [
+    {
+      "object_id": "ground_001",
+      "asset_id": "alien_desert_ground_v001",
+      "transform": {"location": [0, 0, 0], "rotation": [0, 0, 0], "scale": [1, 1, 1]}
+    },
+    {
+      "object_id": "rover_001",
+      "asset_id": "asset_that_does_not_exist_999",
+      "transform": {"location": [-4, 0, 0], "rotation": [0, 0, 0], "scale": [1, 1, 1]}
+    }
+  ],
+  "cameras": [
+    {"camera_id": "main_camera", "location": [-6, -6, 3], "look_at": "rover_001", "lens_mm": 35}
+  ],
+  "lights": [
+    {"light_id": "key_light", "type": "area", "location": [0, -4, 6], "energy": 500}
+  ]
+}

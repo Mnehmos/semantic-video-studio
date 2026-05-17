@@ -1,0 +1,11 @@
+{
+  "patch_id": "patch_bad_path",
+  "result": "path_not_found",
+  "base_scene_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+  "operations_count": 1,
+  "operations_applied": 0,
+  "errors": [
+    "path_not_found op[0] /objects/does_not_exist_999/transform/location: \"No element with object_id='does_not_exist_999' in list at /objects\""
+  ],
+  "applied_at_utc": "2026-05-16T17:59:47Z"
+}

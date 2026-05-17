@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/motion_plan.schema.json",
+  "title": "MotionPlan",
+  "description": "Semantic motion/effect grammar for a scene. Each motion entry compiles into one or more low-level timeline actions via tools/apply_motion_plan.py + actions/<primitive>.py.",
+  "type": "object",
+  "required": ["motion_plan_id", "scene_id", "duration_seconds", "motions"],
+  "additionalProperties": false,
+  "properties": {
+    "motion_plan_id":   { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "scene_id":         { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "duration_seconds": { "type": "number", "exclusiveMinimum": 0 },
+    "compiled_at_utc":  { "type": "string" },
+    "motions": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/motion" }
+    }
+  },
+  "$defs": {
+    "motion": {
+      "type": "object",
+      "required": ["motion_id", "type", "target_object_id", "start", "end"],
+      "additionalProperties": false,
+      "properties": {
+        "motion_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "type": {
+          "enum": [
+            "motion.orbit_showcase", "motion.growth_reveal", "motion.rotate_display",
+            "motion.unfold_reveal", "motion.float_drift",
+            "effect.lightning_flash", "effect.light_pulse", "effect.cloud_drift",
+            "effect.dust_trail", "effect.energy_glow"
+          ]
+        },
+        "target_object_id": { "type": "string" },
+        "extra_target_ids": { "type": "array", "items": { "type": "string" } },
+        "start": { "type": "number", "minimum": 0 },
+        "end":   { "type": "number", "exclusiveMinimum": 0 },
+        "params": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "rationale": { "type": "string" }
+      }
+    }
+  }
+}

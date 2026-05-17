@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/normalized_asset.schema.json",
+  "title": "NormalizedAsset",
+  "description": "Output of tools/normalize_imported_asset.py: the raw asset has been opened, bounds computed, origin set, scale applied, anchors generated, and saved to a normalized .blend. Companion preview PNG also written.",
+  "type": "object",
+  "required": ["asset_id", "type", "raw_path", "normalized_blend", "dimensions", "anchors", "orientation", "normalization"],
+  "additionalProperties": false,
+  "properties": {
+    "asset_id":         { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "type":             { "type": "string", "pattern": "^[a-z0-9_.]+$" },
+    "raw_path":         { "type": "string" },
+    "normalized_blend": { "type": "string" },
+    "preview":          { "type": "string" },
+    "dimensions": {
+      "type": "object", "additionalProperties": false,
+      "required": ["unit", "width", "height", "depth"],
+      "properties": {
+        "unit":   { "enum": ["meters", "centimeters"] },
+        "width":  { "type": "number", "exclusiveMinimum": 0 },
+        "height": { "type": "number", "exclusiveMinimum": 0 },
+        "depth":  { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "anchors": { "type": "object", "minProperties": 1,
+                 "additionalProperties": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 } },
+    "orientation": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "forward_axis": { "enum": ["+X", "-X", "+Y", "-Y", "+Z", "-Z"] },
+        "up_axis":      { "enum": ["+X", "-X", "+Y", "-Y", "+Z", "-Z"] },
+        "inferred":     { "type": "boolean" }
+      }
+    },
+    "placement": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "floating": { "type": "boolean" },
+        "reason":   { "type": "string" }
+      }
+    },
+    "normalization": {
+      "type": "object", "additionalProperties": false,
+      "required": ["origin_set", "scale_applied", "bounds_computed", "materials_checked", "preview_rendered"],
+      "properties": {
+        "origin_set":        { "type": "boolean" },
+        "scale_applied":     { "type": "boolean" },
+        "bounds_computed":   { "type": "boolean" },
+        "materials_checked": { "type": "boolean" },
+        "preview_rendered":  { "type": "boolean" },
+        "mesh_count":        { "type": "integer", "minimum": 0 },
+        "vertex_count":      { "type": "integer", "minimum": 0 },
+        "material_count":    { "type": "integer", "minimum": 0 },
+        "normalized_at_utc": { "type": "string" }
+      }
+    },
+    "source": { "$ref": "external_asset_source.schema.json" }
+  }
+}

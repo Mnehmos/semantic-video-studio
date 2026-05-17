@@ -1,0 +1,9 @@
+{
+  "request_id": "asset_req_monolith_001",
+  "type": "structure.monolith",
+  "description": "tall obsidian alien monolith with violet glow",
+  "style_tags": ["low_poly", "alien", "sci_fi"],
+  "required_interfaces": ["structure.monolith.v1"],
+  "required_capabilities": ["glow"],
+  "preferred_source_method": "reuse_or_procedural"
+}

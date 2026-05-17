@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/raw_import_result.schema.json",
+  "title": "RawImportResult",
+  "description": "Result of tools/import_external_asset.py: the raw file has been copied into assets/imports/raw/ and basic metadata recorded.",
+  "type": "object",
+  "required": ["asset_id", "raw_path", "source", "format", "size_bytes", "imported_at_utc"],
+  "additionalProperties": false,
+  "properties": {
+    "asset_id":   { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "raw_path":   { "type": "string" },
+    "source":     { "$ref": "external_asset_source.schema.json" },
+    "format":     { "enum": ["glb", "gltf", "fbx", "obj", "blend", "stl", "ply"] },
+    "size_bytes": { "type": "integer", "minimum": 0 },
+    "sha256":     { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "imported_at_utc": { "type": "string" },
+    "notes":      { "type": "string" }
+  }
+}

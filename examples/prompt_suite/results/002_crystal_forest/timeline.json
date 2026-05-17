@@ -1,0 +1,69 @@
+{
+  "timeline_id": "state_pack_002_crystal_forest_timeline",
+  "duration_seconds": 12.0,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_camera_keep",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "camera.look_at",
+          "camera_id": "main_camera",
+          "target_object_id": "crystal_forest_001"
+        },
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [
+            8,
+            -8,
+            4
+          ],
+          "to": [
+            3.5,
+            -3.5,
+            2.0
+          ],
+          "look_at": "crystal_forest_001"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m002_energy_glow_crystal_forest_001",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "material.animate_property",
+          "object_id": "crystal_forest_001",
+          "property": "emission_strength",
+          "from": 0.4,
+          "to": 3.5
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m001_growth_reveal_crystal_forest_001",
+      "start": 1.0,
+      "end": 8.0,
+      "actions": [
+        {
+          "type": "object.scale_animate",
+          "object_id": "crystal_forest_001",
+          "from": [
+            0.1,
+            0.1,
+            0.1
+          ],
+          "to": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ]
+}

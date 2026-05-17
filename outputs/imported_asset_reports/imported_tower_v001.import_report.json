@@ -1,0 +1,24 @@
+{
+  "asset_id": "imported_tower_v001",
+  "status": "pass",
+  "stages": {
+    "import": {
+      "status": "pass"
+    },
+    "normalize": {
+      "status": "pass"
+    },
+    "validate": {
+      "status": "pass",
+      "detail": "1 required anchors checked"
+    },
+    "register": {
+      "status": "pass",
+      "detail": "added as approved"
+    }
+  },
+  "checked_at_utc": "2026-05-16T17:46:32Z",
+  "warnings": [],
+  "errors": [],
+  "registered_as": "approved"
+}

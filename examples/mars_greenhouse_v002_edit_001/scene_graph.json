@@ -1,0 +1,163 @@
+{
+  "scene_id": "mars_greenhouse_scene_002_edit_001",
+  "duration_seconds": 12.0,
+  "environment": {
+    "type": "violet_sky",
+    "world_color": [
+      0.015,
+      0.01,
+      0.08
+    ]
+  },
+  "objects": [
+    {
+      "object_id": "greenhouse_001",
+      "asset_id": "greenhouse_proxy_v001",
+      "transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.0625,
+          0.0625,
+          0.0625
+        ]
+      }
+    },
+    {
+      "object_id": "drone_001",
+      "asset_id": "drone_proxy_v001",
+      "transform": {
+        "location": [
+          3.0,
+          0.0,
+          1.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "object_id": "drone_002",
+      "asset_id": "drone_proxy_v001",
+      "transform": {
+        "location": [
+          -1.5,
+          2.5981,
+          1.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "object_id": "drone_003",
+      "asset_id": "drone_proxy_v001",
+      "transform": {
+        "location": [
+          -1.5,
+          -2.5981,
+          1.4
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "object_id": "mars_terrain_001",
+      "asset_id": "mars_terrain_proxy_v001",
+      "transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "camera_id": "main_camera",
+      "location": [
+        8,
+        -8,
+        4
+      ],
+      "look_at": "greenhouse_001",
+      "lens_mm": 40
+    }
+  ],
+  "lights": [
+    {
+      "light_id": "key_light",
+      "type": "area",
+      "location": [
+        4,
+        -4,
+        6
+      ],
+      "energy": 600,
+      "color": [
+        1.0,
+        0.85,
+        0.7
+      ]
+    },
+    {
+      "light_id": "rim_light",
+      "type": "sun",
+      "location": [
+        -6,
+        6,
+        8
+      ],
+      "energy": 1.5,
+      "color": [
+        0.7,
+        0.6,
+        1.0
+      ]
+    }
+  ]
+}

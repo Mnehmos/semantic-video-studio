@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/audio_cue_plan.schema.json",
+  "title": "AudioCuePlan",
+  "description": "Tone-cue grammar: a list of typed audio events with start/duration/gain. Renders to a single mixed WAV via tools/render_tone_cues.py.",
+  "type": "object",
+  "required": ["audio_cue_plan_id", "scene_id", "duration_seconds", "sample_rate", "cues"],
+  "additionalProperties": false,
+  "properties": {
+    "audio_cue_plan_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "scene_id":          { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "duration_seconds":  { "type": "number", "exclusiveMinimum": 0 },
+    "sample_rate":       { "type": "integer", "minimum": 8000, "maximum": 96000 },
+    "compiled_at_utc":   { "type": "string" },
+    "cues": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/cue" }
+    }
+  },
+  "$defs": {
+    "cue": {
+      "type": "object",
+      "required": ["cue_id", "type", "start", "duration", "gain"],
+      "additionalProperties": false,
+      "properties": {
+        "cue_id":        { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "type":          { "enum": ["audio.silence", "audio.low_tone", "audio.rise_tone", "audio.pulse_tone", "audio.noise_burst", "audio.impact_click"] },
+        "start":         { "type": "number", "minimum": 0 },
+        "duration":      { "type": "number", "exclusiveMinimum": 0 },
+        "gain":          { "type": "number", "minimum": 0, "maximum": 1 },
+        "frequency_hz":  { "type": "number", "exclusiveMinimum": 0 },
+        "frequency_end_hz": { "type": "number", "exclusiveMinimum": 0 },
+        "pulse_hz":      { "type": "number", "exclusiveMinimum": 0 },
+        "semantic_role": { "type": "string" }
+      }
+    }
+  }
+}

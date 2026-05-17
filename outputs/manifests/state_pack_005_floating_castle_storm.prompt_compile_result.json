@@ -1,0 +1,28 @@
+{
+  "source_prompt": "Create a 12-second low-poly fantasy shot of a floating castle above storm clouds while lightning flashes in the distance.",
+  "source_prompt_hash": "cbab0cc47b49513f9e674f8968017d671054fa7f3968c34c921b56eda276ea19",
+  "compiled_at_utc": "2026-05-16T07:09:26Z",
+  "result": "success",
+  "errors": [],
+  "brief_id": "brief_state_pack_005_floating_castle_storm",
+  "state_pack_id": "state_pack_005_floating_castle_storm",
+  "regen_report": {
+    "source": "prompt_compile",
+    "state_pack_id": "state_pack_005_floating_castle_storm",
+    "created_planes": [
+      "scene_graph",
+      "asset_manifest",
+      "timeline",
+      "render_plan"
+    ],
+    "affected_planes": [
+      "scene_graph",
+      "asset_manifest",
+      "timeline",
+      "render_plan"
+    ],
+    "requires_rerender": true,
+    "requires_asset_regen": true,
+    "requires_timeline_regen": true
+  }
+}

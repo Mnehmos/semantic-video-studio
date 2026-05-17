@@ -1,0 +1,52 @@
+{
+  "brief_id": "brief_state_pack_005_floating_castle_storm",
+  "source_prompt": "Create a 12-second low-poly fantasy shot of a floating castle above storm clouds while lightning flashes in the distance.",
+  "source_prompt_hash": "cbab0cc47b49513f9e674f8968017d671054fa7f3968c34c921b56eda276ea19",
+  "compiled_at_utc": "2026-05-16T07:09:26Z",
+  "duration_seconds": 12.0,
+  "style": {
+    "visual_style": "low_poly"
+  },
+  "entities": [
+    {
+      "entity_id": "floating_castle_001",
+      "type": "structure.floating_castle",
+      "description": "floating castle",
+      "role": "hero_object"
+    },
+    {
+      "entity_id": "storm_clouds_001",
+      "type": "environment.storm_clouds",
+      "description": "storm clouds",
+      "role": "environment"
+    },
+    {
+      "entity_id": "lightning_001",
+      "type": "effect.lightning",
+      "description": "lightning bolt",
+      "role": "atmosphere"
+    }
+  ],
+  "motion": [
+    {
+      "subject": "floating_castle_001",
+      "action": "float",
+      "start": 0.0,
+      "end": 12.0
+    },
+    {
+      "subject": "lightning_001",
+      "action": "flash",
+      "start": 0.0,
+      "end": 12.0
+    }
+  ],
+  "camera_intent": "slow push-in toward floating castle",
+  "render": {
+    "resolution": [
+      960,
+      540
+    ],
+    "fps": 24
+  }
+}

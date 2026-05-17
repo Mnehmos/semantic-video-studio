@@ -1,0 +1,73 @@
+{
+  "timeline_id": "alien_rover_v002_timeline",
+  "duration_seconds": 10,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_001_orbit_in",
+      "start": 0,
+      "end": 4,
+      "actions": [
+        {
+          "type": "camera.look_at",
+          "camera_id": "main_camera",
+          "target_object_id": "rover_001"
+        },
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [-9, -3, 4.5],
+          "to": [-3, -7, 3.0],
+          "look_at": "rover_001"
+        },
+        {
+          "type": "object.follow_path",
+          "object_id": "rover_001",
+          "from": [-4, 0, 0],
+          "to": [-2, 0.5, 0]
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_002_arc_around",
+      "start": 4,
+      "end": 8,
+      "actions": [
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [-3, -7, 3.0],
+          "to": [5, -5, 2.4],
+          "look_at": "rover_001"
+        },
+        {
+          "type": "object.follow_path",
+          "object_id": "rover_001",
+          "from": [-2, 0.5, 0],
+          "to": [1.5, 0, 0]
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_003_reveal_monolith",
+      "start": 8,
+      "end": 10,
+      "actions": [
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [5, -5, 2.4],
+          "to": [6, -2, 2.0],
+          "look_at": "monolith_001"
+        },
+        {
+          "type": "material.animate_property",
+          "object_id": "monolith_001",
+          "property": "emission_strength",
+          "from": 0.3,
+          "to": 2.5
+        }
+      ]
+    }
+  ]
+}

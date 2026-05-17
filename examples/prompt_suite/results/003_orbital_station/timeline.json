@@ -1,0 +1,90 @@
+{
+  "timeline_id": "state_pack_003_orbital_station_timeline",
+  "duration_seconds": 10.0,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_camera_keep",
+      "start": 0.0,
+      "end": 10.0,
+      "actions": [
+        {
+          "type": "camera.look_at",
+          "camera_id": "main_camera",
+          "target_object_id": "orbital_station_001"
+        },
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [
+            8,
+            -8,
+            4
+          ],
+          "to": [
+            3.5,
+            -3.5,
+            2.0
+          ],
+          "look_at": "orbital_station_001"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m001_rotate_display_orbital_station_001",
+      "start": 0.0,
+      "end": 10.0,
+      "actions": [
+        {
+          "type": "object.rotate_loop",
+          "object_id": "orbital_station_001",
+          "axis": "z",
+          "revolutions": 1.0,
+          "phase_degrees": 0.0
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m002_unfold_reveal_solar_panel_001",
+      "start": 2.0,
+      "end": 6.0,
+      "actions": [
+        {
+          "type": "object.rotate",
+          "object_id": "solar_panel_001",
+          "from": [
+            0.0,
+            -1.5707963267948966,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_m003_unfold_reveal_solar_panel_002",
+      "start": 2.0,
+      "end": 6.0,
+      "actions": [
+        {
+          "type": "object.rotate",
+          "object_id": "solar_panel_002",
+          "from": [
+            0.0,
+            -1.5707963267948966,
+            0.0
+          ],
+          "to": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}

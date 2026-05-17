@@ -1,0 +1,15 @@
+{
+  "patch_id": "fixture_from_mismatch_patch",
+  "source_request": "Intentional from-value mismatch — patch must be rejected.",
+  "base_scene_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+  "target_scene_id": "alien_rover_scene_001",
+  "operations": [
+    {
+      "op": "replace",
+      "path": "/objects/rover_001/transform/location",
+      "from": [777, 888, 999],
+      "to": [-3, 0, 0],
+      "reason": "fixture only — should never apply"
+    }
+  ]
+}

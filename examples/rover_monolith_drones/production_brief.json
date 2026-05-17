@@ -1,0 +1,53 @@
+{
+  "brief_id": "brief_state_pack_rover_monolith_drones_001",
+  "source_prompt": "Create a 10-second low-poly shot of a rover driving past a black monolith while two small drones orbit overhead.",
+  "source_prompt_hash": "e1cb97a117bb84062cd6ca18f423b67e386eb4ced4487449ffed90ade6c73bcb",
+  "compiled_at_utc": "2026-05-16T06:38:28Z",
+  "duration_seconds": 10.0,
+  "style": {
+    "visual_style": "low_poly"
+  },
+  "entities": [
+    {
+      "entity_id": "rover_001",
+      "type": "vehicle.rover",
+      "description": "exploration rover",
+      "role": "hero_object"
+    },
+    {
+      "entity_id": "monolith_001",
+      "type": "structure.monolith",
+      "description": "black monolith",
+      "role": "supporting_actor"
+    },
+    {
+      "entity_id": "drone_001",
+      "type": "vehicle.drone",
+      "description": "small maintenance drone",
+      "role": "supporting_actor",
+      "count": 2
+    }
+  ],
+  "motion": [
+    {
+      "subject": "rover_001",
+      "action": "translate",
+      "start": 0.0,
+      "end": 10.0
+    },
+    {
+      "subject": "drone_001",
+      "action": "circle",
+      "start": 0.0,
+      "end": 10.0
+    }
+  ],
+  "camera_intent": "slow push-in toward rover",
+  "render": {
+    "resolution": [
+      960,
+      540
+    ],
+    "fps": 24
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "asset_id": "floating_castle_proxy_v001",
+      "type": "structure.floating_castle",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_floating_castle",
+      "dimensions": {
+        "unit": "meters",
+        "width": 3.0,
+        "height": 3.0,
+        "depth": 3.0
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          1.5
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "float",
+        "glow"
+      ]
+    },
+    {
+      "asset_id": "lightning_proxy_v001",
+      "type": "effect.lightning",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_lightning",
+      "dimensions": {
+        "unit": "meters",
+        "width": 0.3,
+        "height": 6.0,
+        "depth": 0.3
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "base": [
+          0,
+          0,
+          -3.0
+        ]
+      },
+      "capabilities": [
+        "glow",
+        "flash"
+      ]
+    },
+    {
+      "asset_id": "storm_clouds_proxy_v001",
+      "type": "environment.storm_clouds",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_storm_clouds",
+      "dimensions": {
+        "unit": "meters",
+        "width": 18.0,
+        "height": 1.5,
+        "depth": 18.0
+      },
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "environment.weather"
+      ]
+    }
+  ]
+}

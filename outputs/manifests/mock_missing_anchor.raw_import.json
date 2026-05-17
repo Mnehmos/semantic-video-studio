@@ -1,0 +1,14 @@
+{
+  "asset_id": "mock_missing_anchor",
+  "raw_path": "assets/imports/raw/imported_tower_v001.blend",
+  "source": {
+    "provider": "manual_import",
+    "raw_path": "assets/imports/raw/imported_tower_v001.blend",
+    "license": "unknown",
+    "source_url": null
+  },
+  "format": "blend",
+  "size_bytes": 98000,
+  "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "imported_at_utc": "2026-05-16T00:00:00Z"
+}

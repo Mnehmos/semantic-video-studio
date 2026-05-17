@@ -1,0 +1,18 @@
+{
+  "asset_id": "drone_proxy_missing_anchor",
+  "name": "Drone record with no anchors",
+  "type": "vehicle.drone",
+  "version": 1,
+  "status": "approved",
+  "source_method": "procedural_blender",
+  "generator": "primitive_drone",
+  "style_tags": ["low_poly"],
+  "description": "Fixture: drone with empty anchors must fail validation.",
+  "interfaces": ["vehicle.drone.v1"],
+  "capabilities": ["orbit", "hover"],
+  "anchors": {},
+  "provenance": {
+    "created_by": "fixture",
+    "created_at": "2026-05-16T00:00:00Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "timeline_id": "fixture_bad_unknown_action",
+  "duration_seconds": 10,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_001",
+      "start": 0,
+      "end": 10,
+      "actions": [
+        {
+          "type": "object.translate",
+          "object_id": "rover_001",
+          "from": [-4, 0, 0],
+          "to": [4, 0, 0]
+        },
+        {
+          "type": "this.action.is.not.implemented",
+          "subject": "rover_001",
+          "magic": "yes"
+        }
+      ]
+    }
+  ]
+}

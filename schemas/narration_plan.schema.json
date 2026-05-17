@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/narration_plan.schema.json",
+  "title": "NarrationPlan",
+  "description": "Projection of a ScriptPlan that lists which lines are TTS'd, with model/voice/output_path metadata. Consumed by tools/render_narration.py.",
+  "type": "object",
+  "required": ["narration_plan_id", "scene_id", "source_script_plan_id", "model", "lines"],
+  "additionalProperties": false,
+  "properties": {
+    "narration_plan_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "scene_id":          { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "source_script_plan_id": { "type": "string" },
+    "model":             { "type": "string" },
+    "default_voice":     { "type": "string" },
+    "compiled_at_utc":   { "type": "string" },
+    "gating": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "min_gap_seconds": { "type": "number", "minimum": 0 },
+        "changed":         { "type": "integer", "minimum": 0 },
+        "applied_at_utc":  { "type": "string" },
+        "dropped":         { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "lines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["line_id", "text", "start_seconds", "voice"],
+        "additionalProperties": false,
+        "properties": {
+          "line_id":         { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "beat_id":         { "type": "string" },
+          "text":            { "type": "string", "minLength": 1 },
+          "voice":           { "type": "string" },
+          "start_seconds":   { "type": "number", "minimum": 0 },
+          "estimated_duration_seconds": { "type": "number", "exclusiveMinimum": 0 },
+          "output_path":     { "type": "string" },
+          "synthesized":     { "type": "boolean" },
+          "actual_duration_seconds": { "type": "number" },
+          "scheduled_end_seconds":   { "type": "number" },
+          "size_bytes":              { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  }
+}

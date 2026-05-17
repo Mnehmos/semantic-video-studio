@@ -1,0 +1,25 @@
+{
+  "patch_id": "patch_001",
+  "result": "success",
+  "base_scene_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+  "variant_scene_hash": "ed645d39c1edbb0bbd7f3e3431a670e9d57a5d70efcf927a70025c2915a69263",
+  "variant_scene_id": "alien_rover_scene_003_edit_001",
+  "variant_dir": "examples/alien_rover_v003_edit_001",
+  "operations_count": 3,
+  "operations_applied": 3,
+  "errors": [],
+  "applied_at_utc": "2026-05-16T05:40:13Z",
+  "regen_report": {
+    "affected_planes": [
+      "scene_graph"
+    ],
+    "unchanged_planes": [
+      "asset_manifest",
+      "render_plan",
+      "timeline"
+    ],
+    "requires_rerender": true,
+    "requires_asset_regen": false,
+    "requires_timeline_regen": false
+  }
+}

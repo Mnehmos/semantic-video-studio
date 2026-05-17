@@ -1,0 +1,42 @@
+{
+  "motion_plan_id": "motion_plan_state_pack_001_rover_monolith_drones",
+  "scene_id": "state_pack_001_rover_monolith_drones_scene",
+  "duration_seconds": 10.0,
+  "compiled_at_utc": "2026-05-16T09:42:28Z",
+  "motions": [
+    {
+      "motion_id": "m001_orbit_showcase_drone_001",
+      "type": "motion.orbit_showcase",
+      "target_object_id": "drone_001",
+      "start": 0.0,
+      "end": 10.0,
+      "params": {
+        "center": [
+          0,
+          0,
+          1.4
+        ],
+        "radius": 3.0,
+        "revolutions": 2.0,
+        "axis": "z",
+        "extra_target_ids": [
+          "drone_001",
+          "drone_002"
+        ]
+      },
+      "rationale": "drones orbit around scene center"
+    },
+    {
+      "motion_id": "m002_dust_trail_rover_001",
+      "type": "effect.dust_trail",
+      "target_object_id": "rover_001",
+      "start": 0.0,
+      "end": 10.0,
+      "params": {
+        "from_emission": 0.0,
+        "to_emission": 1.6
+      },
+      "rationale": "rover kicks up a faint glow trail as it moves"
+    }
+  ]
+}

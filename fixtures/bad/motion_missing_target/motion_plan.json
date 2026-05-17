@@ -1,0 +1,14 @@
+{
+  "motion_plan_id": "motion_plan_missing_target",
+  "scene_id": "alien_rover_scene_001",
+  "duration_seconds": 10,
+  "motions": [
+    {
+      "motion_id": "m001_missing",
+      "type": "motion.orbit_showcase",
+      "target_object_id": "ghost_does_not_exist_999",
+      "start": 0,
+      "end": 10
+    }
+  ]
+}

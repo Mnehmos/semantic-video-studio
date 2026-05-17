@@ -1,0 +1,40 @@
+{
+  "motion_plan_id": "motion_plan_state_pack_002_crystal_forest",
+  "scene_id": "state_pack_002_crystal_forest_scene",
+  "duration_seconds": 12.0,
+  "compiled_at_utc": "2026-05-16T09:42:34Z",
+  "motions": [
+    {
+      "motion_id": "m001_growth_reveal_crystal_forest_001",
+      "type": "motion.growth_reveal",
+      "target_object_id": "crystal_forest_001",
+      "start": 1.0,
+      "end": 8.0,
+      "params": {
+        "from_scale": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "to_scale": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "rationale": "crystal forest grows from a seed"
+    },
+    {
+      "motion_id": "m002_energy_glow_crystal_forest_001",
+      "type": "effect.energy_glow",
+      "target_object_id": "crystal_forest_001",
+      "start": 0.0,
+      "end": 12.0,
+      "params": {
+        "from_emission": 0.4,
+        "to_emission": 3.5
+      },
+      "rationale": "crystals pulse with energy throughout the shot"
+    }
+  ]
+}

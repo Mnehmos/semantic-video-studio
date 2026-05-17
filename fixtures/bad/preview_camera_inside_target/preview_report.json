@@ -1,0 +1,31 @@
+{
+  "scene_id": "fixture_camera_inside_target",
+  "state_pack_id": "fixture_camera_inside_target",
+  "shot_plan_id": "fixture_shot_plan_inside",
+  "rendered_at_utc": "2026-05-16T00:00:00Z",
+  "render_plan_applied": {"engine": "BLENDER_EEVEE", "resolution": [960, 540], "fps": 24},
+  "frames": [
+    {
+      "label": "mid",
+      "frame": 60,
+      "t_seconds": 2.45,
+      "path": "fixtures/bad/preview_camera_inside_target/synthetic_preview.png",
+      "size_bytes": 999999,
+      "shot_id": "shot_001",
+      "shot_type": "hero_reveal",
+      "camera_location": [0.0, 0.0, 5.0],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "floating_castle_001",
+          "ndc": [0.5, 0.5],
+          "depth": 0.05,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.99
+        }
+      ],
+      "image_stats": {"mean_rgb": [50.0, 50.0, 55.0], "stddev": 70.0, "nonbg_ratio": 0.6}
+    }
+  ]
+}

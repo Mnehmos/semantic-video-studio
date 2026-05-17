@@ -1,0 +1,125 @@
+{
+  "total_assets": 18,
+  "by_type": {
+    "environment.ground_plane": 1,
+    "vehicle.rover": 2,
+    "structure.monolith": 1,
+    "celestial.moon": 1,
+    "structure.greenhouse": 1,
+    "vehicle.drone": 1,
+    "environment.terrain": 1,
+    "environment.sky": 1,
+    "environment.crystal_forest": 1,
+    "structure.orbital_station": 1,
+    "component.solar_panel": 1,
+    "celestial.planet": 1,
+    "vehicle.submersible_drone": 1,
+    "structure.research_base": 1,
+    "structure.floating_castle": 1,
+    "environment.storm_clouds": 1,
+    "effect.lightning": 1
+  },
+  "by_interface": {
+    "environment.ground_plane.v1": 1,
+    "vehicle.rover.v1": 2,
+    "structure.monolith.v1": 1,
+    "celestial.moon.v1": 1,
+    "structure.greenhouse.v1": 1,
+    "vehicle.drone.v1": 1,
+    "environment.terrain.v1": 1,
+    "environment.sky.v1": 1,
+    "environment.crystal_forest.v1": 1,
+    "structure.orbital_station.v1": 1,
+    "component.solar_panel.v1": 1,
+    "celestial.planet.v1": 1,
+    "vehicle.submersible_drone.v1": 1,
+    "structure.research_base.v1": 1,
+    "structure.floating_castle.v1": 1,
+    "environment.storm_clouds.v1": 1,
+    "effect.lightning.v1": 1
+  },
+  "by_status": {
+    "approved": 17,
+    "deprecated": 1
+  },
+  "capability_coverage": {
+    "glow": [
+      "alien_desert_ground_v001",
+      "black_monolith_v001",
+      "crystal_forest_proxy_v001",
+      "floating_castle_proxy_v001",
+      "greenhouse_proxy_v001",
+      "lightning_proxy_v001",
+      "moon_proxy_v001",
+      "orbital_station_proxy_v001",
+      "planet_proxy_v001",
+      "research_base_proxy_v001",
+      "solar_panel_proxy_v001"
+    ],
+    "environment.ground": [
+      "alien_desert_ground_v001",
+      "crystal_forest_proxy_v001",
+      "mars_terrain_proxy_v001"
+    ],
+    "move.forward": [
+      "rover_proxy_v001",
+      "rover_proxy_v002"
+    ],
+    "turn": [
+      "rover_proxy_v001",
+      "rover_proxy_v002"
+    ],
+    "idle": [
+      "rover_proxy_v001",
+      "rover_proxy_v002"
+    ],
+    "rise": [
+      "moon_proxy_v001"
+    ],
+    "scale.grow": [
+      "greenhouse_proxy_v001"
+    ],
+    "orbit": [
+      "drone_proxy_v001",
+      "submersible_drone_proxy_v001"
+    ],
+    "hover": [
+      "drone_proxy_v001",
+      "submersible_drone_proxy_v001"
+    ],
+    "environment.sky": [
+      "sky_violet_proxy_v001"
+    ],
+    "float": [
+      "floating_castle_proxy_v001"
+    ],
+    "environment.weather": [
+      "storm_clouds_proxy_v001"
+    ],
+    "flash": [
+      "lightning_proxy_v001"
+    ]
+  },
+  "missing_previews": [
+    "alien_desert_ground_v001",
+    "black_monolith_v001",
+    "crystal_forest_proxy_v001",
+    "drone_proxy_v001",
+    "floating_castle_proxy_v001",
+    "greenhouse_proxy_v001",
+    "lightning_proxy_v001",
+    "mars_terrain_proxy_v001",
+    "moon_proxy_v001",
+    "orbital_station_proxy_v001",
+    "planet_proxy_v001",
+    "research_base_proxy_v001",
+    "rover_proxy_v001",
+    "rover_proxy_v002",
+    "sky_violet_proxy_v001",
+    "solar_panel_proxy_v001",
+    "storm_clouds_proxy_v001",
+    "submersible_drone_proxy_v001"
+  ],
+  "duplicate_candidates": {},
+  "failing_validation": []
+}

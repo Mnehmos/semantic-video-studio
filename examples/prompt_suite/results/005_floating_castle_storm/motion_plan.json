@@ -1,0 +1,48 @@
+{
+  "motion_plan_id": "motion_plan_state_pack_005_floating_castle_storm",
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "duration_seconds": 12.0,
+  "compiled_at_utc": "2026-05-16T09:42:48Z",
+  "motions": [
+    {
+      "motion_id": "m001_float_drift_floating_castle_001",
+      "type": "motion.float_drift",
+      "target_object_id": "floating_castle_001",
+      "start": 0.0,
+      "end": 12.0,
+      "params": {
+        "amplitude": 0.4,
+        "period_seconds": 6.0,
+        "axis": "z"
+      },
+      "rationale": "castle bobs gently above the storm"
+    },
+    {
+      "motion_id": "m002_cloud_drift_storm_clouds_001",
+      "type": "effect.cloud_drift",
+      "target_object_id": "storm_clouds_001",
+      "start": 0.0,
+      "end": 12.0,
+      "params": {
+        "drift": [
+          2.0,
+          0.0,
+          0.0
+        ]
+      },
+      "rationale": "clouds drift across the sky"
+    },
+    {
+      "motion_id": "m003_lightning_flash_lightning_001",
+      "type": "effect.lightning_flash",
+      "target_object_id": "lightning_001",
+      "start": 2.0,
+      "end": 10.0,
+      "params": {
+        "flash_count": 4,
+        "peak_emission": 12.0
+      },
+      "rationale": "lightning strikes through the storm"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "narration_plan_id": "narration_plan_state_pack_001_rover_monolith_drones",
+  "scene_id": "state_pack_001_rover_monolith_drones_scene",
+  "source_script_plan_id": "script_plan_state_pack_001_rover_monolith_drones",
+  "model": "gpt-4o-mini-tts",
+  "default_voice": "nova",
+  "compiled_at_utc": "2026-05-16T16:54:25Z",
+  "lines": [
+    {
+      "line_id": "line_001",
+      "beat_id": "beat_001_establish",
+      "text": "A small rover crosses the violet desert as two drones circle overhead.",
+      "voice": "nova",
+      "start_seconds": 0.25,
+      "estimated_duration_seconds": 2.7,
+      "output_path": "outputs/narration/state_pack_001_rover_monolith_drones_line_001.mp3",
+      "synthesized": true,
+      "size_bytes": 78720,
+      "actual_duration_seconds": 4.92,
+      "scheduled_end_seconds": 5.17
+    },
+    {
+      "line_id": "line_002",
+      "beat_id": "beat_002_action_peak",
+      "text": "The rover advances toward the black monolith while the drones keep their orbit.",
+      "voice": "nova",
+      "start_seconds": 5.57,
+      "estimated_duration_seconds": 4.2,
+      "output_path": "outputs/narration/state_pack_001_rover_monolith_drones_line_002.mp3",
+      "synthesized": true,
+      "size_bytes": 85632,
+      "actual_duration_seconds": 5.35,
+      "scheduled_end_seconds": 10.92
+    }
+  ],
+  "gating": {
+    "min_gap_seconds": 0.4,
+    "changed": 1,
+    "applied_at_utc": "2026-05-16T16:54:32Z",
+    "dropped": [
+      "line_003"
+    ]
+  }
+}

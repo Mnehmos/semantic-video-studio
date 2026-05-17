@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/asset_registry.schema.json",
+  "title": "AssetRegistry",
+  "description": "Top-level registry envelope. The registry is the single durable index of reusable assets in the backlot.",
+  "type": "object",
+  "required": ["registry_version", "updated_at", "assets"],
+  "additionalProperties": false,
+  "properties": {
+    "registry_version": { "type": "integer", "minimum": 1 },
+    "updated_at":       { "type": "string" },
+    "assets": {
+      "type": "array",
+      "items": { "$ref": "asset_record.schema.json" }
+    }
+  }
+}

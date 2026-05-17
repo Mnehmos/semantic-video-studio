@@ -1,0 +1,9 @@
+{
+  "request_id": "asset_req_rover_001",
+  "type": "vehicle.rover",
+  "description": "small exploration rover driving across alien terrain",
+  "style_tags": ["low_poly", "sci_fi"],
+  "required_interfaces": ["vehicle.rover.v1"],
+  "required_capabilities": ["move.forward"],
+  "preferred_source_method": "reuse_or_procedural"
+}

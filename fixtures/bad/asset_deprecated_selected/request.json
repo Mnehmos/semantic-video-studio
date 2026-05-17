@@ -1,0 +1,9 @@
+{
+  "request_id": "asset_req_fixture_deprecated",
+  "type": "vehicle.rover",
+  "description": "Test: ensure matcher will not select a deprecated asset even if it's the only candidate.",
+  "style_tags": ["low_poly"],
+  "required_interfaces": ["vehicle.rover.v1"],
+  "required_capabilities": ["move.forward"],
+  "preferred_source_method": "reuse_or_procedural"
+}

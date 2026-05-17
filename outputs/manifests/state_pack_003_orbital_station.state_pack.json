@@ -1,0 +1,34 @@
+{
+  "state_pack_id": "state_pack_003_orbital_station",
+  "source_brief_id": "brief_state_pack_003_orbital_station",
+  "compiled_at_utc": "2026-05-16T07:09:15Z",
+  "files": {
+    "scene_graph": "examples/prompt_suite/results/003_orbital_station/scene_graph.json",
+    "asset_manifest": "examples/prompt_suite/results/003_orbital_station/asset_manifest.json",
+    "timeline": "examples/prompt_suite/results/003_orbital_station/timeline.json",
+    "render_plan": "examples/prompt_suite/results/003_orbital_station/render_plan.json"
+  },
+  "created_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "resolved_assets": [
+    {
+      "entity_id": "orbital_station_001",
+      "asset_id": "orbital_station_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "solar_panel_001",
+      "asset_id": "solar_panel_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "red_planet_001",
+      "asset_id": "planet_proxy_v001",
+      "status": "approved"
+    }
+  ]
+}

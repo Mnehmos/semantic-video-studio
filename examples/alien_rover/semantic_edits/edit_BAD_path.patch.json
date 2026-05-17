@@ -1,0 +1,14 @@
+{
+  "patch_id": "patch_bad_path",
+  "source_request": "Intentional invalid path for Test 2.",
+  "base_scene_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+  "target_scene_id": "alien_rover_scene_001",
+  "operations": [
+    {
+      "op": "replace",
+      "path": "/objects/does_not_exist_999/transform/location",
+      "from": [0, 0, 0],
+      "to": [1, 1, 1]
+    }
+  ]
+}

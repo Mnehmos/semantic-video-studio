@@ -1,0 +1,28 @@
+{
+  "source_prompt": "Create a 12-second low-poly cinematic shot of a glowing crystal forest growing under a blue alien moon.",
+  "source_prompt_hash": "d58c75bd1f22a60539ceb92f529d78071a968b921710215dcadff262ba3cc5cb",
+  "compiled_at_utc": "2026-05-16T07:09:08Z",
+  "result": "success",
+  "errors": [],
+  "brief_id": "brief_state_pack_002_crystal_forest",
+  "state_pack_id": "state_pack_002_crystal_forest",
+  "regen_report": {
+    "source": "prompt_compile",
+    "state_pack_id": "state_pack_002_crystal_forest",
+    "created_planes": [
+      "scene_graph",
+      "asset_manifest",
+      "timeline",
+      "render_plan"
+    ],
+    "affected_planes": [
+      "scene_graph",
+      "asset_manifest",
+      "timeline",
+      "render_plan"
+    ],
+    "requires_rerender": true,
+    "requires_asset_regen": true,
+    "requires_timeline_regen": true
+  }
+}

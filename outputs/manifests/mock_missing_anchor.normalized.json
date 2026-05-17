@@ -1,0 +1,41 @@
+{
+  "asset_id": "mock_missing_anchor",
+  "type": "structure.castle_tower",
+  "raw_path": "assets/imports/raw/imported_tower_v001.blend",
+  "normalized_blend": "assets/imports/normalized/imported_tower_v001.blend",
+  "preview": "assets/previews/imported/imported_tower_v001.png",
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.0,
+    "height": 1.0,
+    "depth": 1.0
+  },
+  "anchors": {
+    "label_anchor": [
+      0,
+      0,
+      1
+    ]
+  },
+  "orientation": {
+    "forward_axis": "+Y",
+    "up_axis": "+Z",
+    "inferred": true
+  },
+  "normalization": {
+    "origin_set": true,
+    "scale_applied": true,
+    "bounds_computed": true,
+    "materials_checked": true,
+    "preview_rendered": true,
+    "mesh_count": 1,
+    "vertex_count": 8,
+    "material_count": 0
+  },
+  "source": {
+    "provider": "manual_import",
+    "raw_path": "assets/imports/raw/imported_tower_v001.blend",
+    "license": "unknown",
+    "source_url": null
+  }
+}

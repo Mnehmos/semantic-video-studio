@@ -1,0 +1,76 @@
+{
+  "render_id": "alien_rover_v002_timeline",
+  "example": "examples/alien_rover_v002_timeline",
+  "rendered_at_utc": "2026-05-16T04:45:23Z",
+  "depends_on": [
+    {
+      "path": "examples/alien_rover_v002_timeline/scene_graph.json",
+      "sha256": "f077248e2e18e51b0ba75b490c06f9548cc7eb6bda0d24621f6409fcded403d5",
+      "size_bytes": 1670
+    },
+    {
+      "path": "examples/alien_rover_v002_timeline/timeline.json",
+      "sha256": "f841a06d6b7157402fbeb472f041ac640007a9297554fe103c06c02c040837eb",
+      "size_bytes": 1661
+    },
+    {
+      "path": "examples/alien_rover_v002_timeline/asset_manifest.json",
+      "sha256": "9d70d98e115d19fc0983204ec1e7745485bcf549d55ff983446ef06395b9638f",
+      "size_bytes": 1883
+    },
+    {
+      "path": "examples/alien_rover_v002_timeline/render_plan.json",
+      "sha256": "c16a3ee0c4aac34c5698ab190216ab3ba4c6b7061ef2e864f50353312c2bc5a4",
+      "size_bytes": 311
+    },
+    {
+      "path": "blender/render_scene.py",
+      "sha256": "9189d3bd429c077cd6fe5980da59718ed65ba69086a7939c374a429f9912b9cd",
+      "size_bytes": 26241
+    },
+    {
+      "path": "tools/validate_scene.py",
+      "sha256": "e7ba29618e8164ac50b80001ef9cbb156f6b6935c43136bfac31e45957b118e0",
+      "size_bytes": 5917
+    },
+    {
+      "path": "tools/build_video.py",
+      "sha256": "0d6cbcc26ef502f2052b09ff8b56fe9b8a16a7c28b815eac6986b665b6c71e5b",
+      "size_bytes": 5849
+    },
+    {
+      "path": "schemas/asset_manifest.schema.json",
+      "sha256": "c89a7d535ab245cbf2f3db320e4dcb3838f5c531078364b34688c8899061583f",
+      "size_bytes": 1945
+    },
+    {
+      "path": "schemas/render_plan.schema.json",
+      "sha256": "b6cf91e4b594b4d50f747fafa76b180230ed97eb781df9f6358b719cfcf13d07",
+      "size_bytes": 1305
+    },
+    {
+      "path": "schemas/scene_graph.schema.json",
+      "sha256": "64fe2ecf99b265ffedbc7ff106cc54b6b1f975c5176a2d0af399e77f756b8e88",
+      "size_bytes": 2974
+    },
+    {
+      "path": "schemas/timeline.schema.json",
+      "sha256": "b53b61e1b26e08d753a30257c2d502b5476e11917c5a88634c688afbab0f138a",
+      "size_bytes": 5182
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/videos/alien_rover_v002_timeline.mp4",
+      "sha256": "4b885298ca8b3d38f53aa55e6aee476dc45aabbe9b9184d0b6feb474d838fe5a",
+      "size_bytes": 385766
+    }
+  ],
+  "engine_request": "BLENDER_EEVEE_NEXT",
+  "resolution": {
+    "x": 960,
+    "y": 540,
+    "percentage": 100
+  },
+  "fps": 24
+}

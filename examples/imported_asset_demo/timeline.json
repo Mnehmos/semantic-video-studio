@@ -1,0 +1,33 @@
+{
+  "timeline_id": "imported_asset_demo_timeline_001",
+  "duration_seconds": 6,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_001",
+      "start": 0,
+      "end": 3,
+      "actions": [
+        {
+          "type": "camera.look_at",
+          "camera_id": "main_camera",
+          "target_object_id": "tower_001"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_002",
+      "start": 3,
+      "end": 6,
+      "actions": [
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [-5, -6, 3],
+          "to": [-2, -4, 2.5],
+          "look_at": "tower_001"
+        }
+      ]
+    }
+  ]
+}

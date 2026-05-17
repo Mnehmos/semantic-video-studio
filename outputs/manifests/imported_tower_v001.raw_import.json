@@ -1,0 +1,14 @@
+{
+  "asset_id": "imported_tower_v001",
+  "raw_path": "assets/imports/raw/imported_tower_v001.blend",
+  "source": {
+    "provider": "manual_import",
+    "raw_path": "assets/imports/raw/imported_tower_v001.blend",
+    "license": "unknown",
+    "source_url": null
+  },
+  "format": "blend",
+  "size_bytes": 101294,
+  "sha256": "0d61be49f1956f3a8223ffdf4a99b5c4e4c23b9d860ef423d52567505c3f1039",
+  "imported_at_utc": "2026-05-16T17:46:32Z"
+}

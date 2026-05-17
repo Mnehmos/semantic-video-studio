@@ -1,0 +1,11 @@
+{
+  "patch_id": "patch_stale_base",
+  "result": "stale_base",
+  "base_scene_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+  "operations_count": 1,
+  "operations_applied": 0,
+  "errors": [
+    "stale_base: patch.base_scene_hash=000000000000... current_scene_hash=9229869d4561... \u2014 recompile the patch against the current scene_graph."
+  ],
+  "applied_at_utc": "2026-05-16T17:59:46Z"
+}

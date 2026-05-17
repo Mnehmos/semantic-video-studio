@@ -1,0 +1,15 @@
+{
+  "caption_plan_id": "caption_plan_bad_neg_start",
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "source_script_plan_id": "script_plan_state_pack_005_floating_castle_storm",
+  "duration_seconds": 12,
+  "captions": [
+    {
+      "caption_id": "cap_001",
+      "beat_id": "beat_001_establish",
+      "start": -1, "end": 4,
+      "text": "Negative start timestamp.",
+      "layout": {"position": "bottom_safe", "max_lines": 2}
+    }
+  ]
+}

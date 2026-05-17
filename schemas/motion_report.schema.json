@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/motion_report.schema.json",
+  "title": "MotionReport",
+  "description": "Outcome of compiling + applying + previewing a MotionPlan. Includes per-motion evidence sampled from baked timeline (location/rotation/scale/emission at start/mid/end).",
+  "type": "object",
+  "required": ["scene_id", "status", "checks"],
+  "additionalProperties": false,
+  "properties": {
+    "scene_id":         { "type": "string" },
+    "motion_plan_id":   { "type": "string" },
+    "preview_report":   { "type": "string" },
+    "status":           { "enum": ["pass", "fail"] },
+    "checked_at_utc":   { "type": "string" },
+    "motions_checked":  { "type": "integer", "minimum": 0 },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["motion_id", "type", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "motion_id": { "type": "string" },
+          "type":      { "type": "string" },
+          "status":    { "enum": ["pass", "fail", "warn"] },
+          "evidence":  { "type": "object", "additionalProperties": true },
+          "detail":    { "type": "string" },
+          "error_class": { "enum": ["NO_CHANGE", "TARGET_MISSING", "LOWERING_EMPTY", "OUT_OF_BOUNDS", "BAD_PARAMS", "UNKNOWN_PRIMITIVE", "OTHER"] }
+        }
+      }
+    },
+    "errors":   { "type": "array", "items": { "type": "string" } },
+    "warnings": { "type": "array", "items": { "type": "string" } }
+  }
+}

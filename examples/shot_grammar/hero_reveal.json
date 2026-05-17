@@ -1,0 +1,19 @@
+{
+  "shot_grammar_fixture_id": "hero_reveal_example",
+  "description": "Single hero object filling 35-45% of frame at a 3/4 angle.",
+  "shot": {
+    "shot_id": "shot_001",
+    "type": "hero_reveal",
+    "target_object_id": "greenhouse_001",
+    "start": 0.0,
+    "end": 12.0,
+    "framing": {
+      "mode": "fit_target",
+      "screen_coverage": 0.4,
+      "safe_margin_percent": 12,
+      "azimuth_degrees": -45.0,
+      "elevation_degrees": 20.0
+    },
+    "rationale": "greenhouse is the single hero; angle slightly elevated"
+  }
+}

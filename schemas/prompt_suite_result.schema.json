@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/prompt_suite_result.schema.json",
+  "title": "PromptSuiteResult",
+  "description": "Aggregated result of running a PromptSuite end-to-end.",
+  "type": "object",
+  "required": ["suite_id", "status", "scenes"],
+  "additionalProperties": false,
+  "properties": {
+    "suite_id":          { "type": "string" },
+    "status":            { "enum": ["pass", "fail"] },
+    "started_at":        { "type": "string" },
+    "ended_at":          { "type": "string" },
+    "duration_seconds":  { "type": "number" },
+    "backlot_size_before": { "type": "integer" },
+    "backlot_size_after":  { "type": "integer" },
+    "totals": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "prompts":          { "type": "integer" },
+        "compiled":         { "type": "integer" },
+        "validated":        { "type": "integer" },
+        "rendered_mp4":     { "type": "integer" },
+        "rendered_preview": { "type": "integer" },
+        "skipped":          { "type": "integer" },
+        "failures":         { "type": "integer" },
+        "assets_reused":    { "type": "integer" },
+        "assets_forged":    { "type": "integer" }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "prompt_id":        { "type": "string" },
+          "state_pack_id":    { "type": "string" },
+          "render_mode":      { "type": "string" },
+          "compile":          { "enum": ["pass", "fail"] },
+          "validate":         { "enum": ["pass", "fail", "skip"] },
+          "render":           { "enum": ["pass", "fail", "skip"] },
+          "render_artifact":  { "type": "string" },
+          "assets_requested": { "type": "integer" },
+          "assets_reused":    { "type": "integer" },
+          "assets_forged":    { "type": "integer" },
+          "new_asset_ids":    { "type": "array", "items": { "type": "string" } },
+          "reused_asset_ids": { "type": "array", "items": { "type": "string" } },
+          "errors":           { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

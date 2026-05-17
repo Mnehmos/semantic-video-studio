@@ -1,0 +1,39 @@
+{
+  "patch_id": "basics_m5_happy_001",
+  "source_request": "Make the rover larger and change the sky to a darker purple.",
+  "base_scene_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+  "target_scene_id": "alien_rover_scene_001",
+  "compiled_at_utc": "2026-05-16T17:59:45Z",
+  "operations": [
+    {
+      "op": "scale",
+      "path": "/objects/rover_001/transform/scale",
+      "from": [
+        1,
+        1,
+        1
+      ],
+      "to": [
+        1.25,
+        1.25,
+        1.25
+      ],
+      "reason": "User requested rover_001 larger"
+    },
+    {
+      "op": "set_environment",
+      "path": "/environment/world_color",
+      "from": [
+        0.02,
+        0.015,
+        0.04
+      ],
+      "to": [
+        0.015,
+        0.01,
+        0.08
+      ],
+      "reason": "User requested sky color preset 'darker_purple'"
+    }
+  ]
+}

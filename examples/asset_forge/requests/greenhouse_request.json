@@ -1,0 +1,9 @@
+{
+  "request_id": "asset_req_greenhouse_001",
+  "type": "structure.greenhouse",
+  "description": "glass greenhouse growing on Mars",
+  "style_tags": ["low_poly", "sci_fi", "mars"],
+  "required_interfaces": ["structure.greenhouse.v1"],
+  "required_capabilities": ["scale.grow"],
+  "preferred_source_method": "reuse_or_procedural"
+}

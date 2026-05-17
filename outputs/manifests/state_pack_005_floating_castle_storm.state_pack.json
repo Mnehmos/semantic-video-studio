@@ -1,0 +1,34 @@
+{
+  "state_pack_id": "state_pack_005_floating_castle_storm",
+  "source_brief_id": "brief_state_pack_005_floating_castle_storm",
+  "compiled_at_utc": "2026-05-16T07:09:26Z",
+  "files": {
+    "scene_graph": "examples/prompt_suite/results/005_floating_castle_storm/scene_graph.json",
+    "asset_manifest": "examples/prompt_suite/results/005_floating_castle_storm/asset_manifest.json",
+    "timeline": "examples/prompt_suite/results/005_floating_castle_storm/timeline.json",
+    "render_plan": "examples/prompt_suite/results/005_floating_castle_storm/render_plan.json"
+  },
+  "created_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "resolved_assets": [
+    {
+      "entity_id": "floating_castle_001",
+      "asset_id": "floating_castle_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "storm_clouds_001",
+      "asset_id": "storm_clouds_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "lightning_001",
+      "asset_id": "lightning_proxy_v001",
+      "status": "approved"
+    }
+  ]
+}

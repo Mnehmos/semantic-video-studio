@@ -1,0 +1,987 @@
+{
+  "registry_version": 1,
+  "updated_at": "2026-05-16T17:46:39Z",
+  "assets": [
+    {
+      "asset_id": "alien_desert_ground_v001",
+      "name": "Alien desert ground plane",
+      "type": "environment.ground_plane",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_ground",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi",
+        "alien"
+      ],
+      "description": "Wide subdivided ground plane with subtle violet emission.",
+      "interfaces": [
+        "environment.ground_plane.v1"
+      ],
+      "capabilities": [
+        "glow",
+        "environment.ground"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 80,
+        "height": 0.05,
+        "depth": 80
+      },
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "examples/alien_rover/asset_manifest.json",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "rover_proxy_v001",
+      "name": "Low-poly rover proxy (v1, deprecated)",
+      "type": "vehicle.rover",
+      "version": 1,
+      "status": "deprecated",
+      "source_method": "procedural_blender",
+      "generator": "primitive_rover",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi"
+      ],
+      "description": "Original procedural rover: body + cab + 4 wheels. Superseded by v002 (chassis + cab w/ emissive windows + antenna + headlights).",
+      "interfaces": [
+        "vehicle.rover.v1"
+      ],
+      "capabilities": [
+        "move.forward",
+        "turn",
+        "idle"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.4,
+        "height": 0.7,
+        "depth": 2.0
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0.6
+        ],
+        "front": [
+          0,
+          1,
+          0.4
+        ],
+        "ground_contact": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "examples/alien_rover/asset_manifest.json",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "rover_proxy_v002",
+      "name": "Low-poly rover proxy (v2, approved)",
+      "type": "vehicle.rover",
+      "version": 2,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_rover_v002",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi"
+      ],
+      "description": "Upgraded procedural rover: chassis + emissive cab windows + hub wheels + antenna mast + headlights.",
+      "interfaces": [
+        "vehicle.rover.v1"
+      ],
+      "capabilities": [
+        "move.forward",
+        "turn",
+        "idle"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.4,
+        "height": 0.7,
+        "depth": 2.0
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0.6
+        ],
+        "front": [
+          0,
+          1,
+          0.4
+        ],
+        "ground_contact": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "blender/render_scene.py",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "black_monolith_v001",
+      "name": "Black emissive monolith",
+      "type": "structure.monolith",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_monolith",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi",
+        "alien"
+      ],
+      "description": "Tall thin obsidian-style slab with violet emission.",
+      "interfaces": [
+        "structure.monolith.v1"
+      ],
+      "capabilities": [
+        "glow"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.2,
+        "height": 4.5,
+        "depth": 0.4
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          1.5
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "examples/alien_rover/asset_manifest.json",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "moon_proxy_v001",
+      "name": "Emissive moon proxy",
+      "type": "celestial.moon",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_sphere",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi"
+      ],
+      "description": "Smooth-shaded emissive sphere usable as a moon or sun.",
+      "interfaces": [
+        "celestial.moon.v1"
+      ],
+      "capabilities": [
+        "rise",
+        "glow"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.5,
+        "height": 1.5,
+        "depth": 1.5
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "examples/alien_rover/asset_manifest.json",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "greenhouse_proxy_v001",
+      "name": "Glass greenhouse dome (low-poly)",
+      "type": "structure.greenhouse",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_greenhouse",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi",
+        "mars"
+      ],
+      "description": "Foundation ring + glass dome + radial frame ribs + beacon. Built to scale-grow from a seed scale to full size.",
+      "interfaces": [
+        "structure.greenhouse.v1"
+      ],
+      "capabilities": [
+        "scale.grow",
+        "glow"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 2.8,
+        "height": 2.2,
+        "depth": 2.8
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          1.2
+        ],
+        "ground_contact": [
+          0,
+          0,
+          0
+        ],
+        "beacon": [
+          0,
+          0,
+          1.45
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "examples/mars_greenhouse/asset_manifest.json",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "drone_proxy_v001",
+      "name": "Low-poly maintenance drone",
+      "type": "vehicle.drone",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_drone",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi"
+      ],
+      "description": "Hex body + 4 rotor arms + underbelly nav light. Built for orbit and hover capabilities.",
+      "interfaces": [
+        "vehicle.drone.v1"
+      ],
+      "capabilities": [
+        "orbit",
+        "hover"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 0.6,
+        "height": 0.25,
+        "depth": 0.6
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "orbit_origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "examples/mars_greenhouse/asset_manifest.json",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "mars_terrain_proxy_v001",
+      "name": "Rust-colored Martian terrain",
+      "type": "environment.terrain",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_mars_terrain",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi",
+        "mars"
+      ],
+      "description": "Wide flat ground plane in rust red with warm rim emission.",
+      "interfaces": [
+        "environment.terrain.v1"
+      ],
+      "capabilities": [
+        "environment.ground"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 80,
+        "height": 0.05,
+        "depth": 80
+      },
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "examples/mars_greenhouse/asset_manifest.json",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "sky_violet_proxy_v001",
+      "name": "Violet sky / atmosphere preset",
+      "type": "environment.sky",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "sky_environment_apply",
+      "style_tags": [
+        "low_poly",
+        "cinematic_proxy",
+        "sci_fi",
+        "violet"
+      ],
+      "description": "Atmospheric environment preset that sets the world background to violet. No geometry.",
+      "interfaces": [
+        "environment.sky.v1"
+      ],
+      "capabilities": [
+        "environment.sky"
+      ],
+      "anchors": {
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_registry.seed",
+        "created_from": "examples/mars_greenhouse/asset_manifest.json",
+        "created_at": "2026-05-16T06:35:02Z"
+      }
+    },
+    {
+      "asset_id": "crystal_forest_proxy_v001",
+      "name": "Procedurally-forged crystal forest patch",
+      "type": "environment.crystal_forest",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_crystal_forest",
+      "style_tags": [
+        "cinematic",
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "glowing crystal forest",
+      "interfaces": [
+        "environment.crystal_forest.v1"
+      ],
+      "capabilities": [
+        "glow",
+        "environment.ground"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 8.0,
+        "height": 2.5,
+        "depth": 8.0
+      },
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "camera_focus": [
+          0,
+          0,
+          1.0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_002_crystal_forest_crystal_forest_001_000",
+        "created_at": "2026-05-16T07:09:08Z"
+      }
+    },
+    {
+      "asset_id": "orbital_station_proxy_v001",
+      "name": "Procedurally-forged orbital station",
+      "type": "structure.orbital_station",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_orbital_station",
+      "style_tags": [
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "orbital station",
+      "interfaces": [
+        "structure.orbital_station.v1"
+      ],
+      "capabilities": [
+        "glow"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 3.4,
+        "height": 1.6,
+        "depth": 3.4
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "ring": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_003_orbital_station_orbital_station_001_000",
+        "created_at": "2026-05-16T07:09:15Z"
+      }
+    },
+    {
+      "asset_id": "solar_panel_proxy_v001",
+      "name": "Procedurally-forged solar panel",
+      "type": "component.solar_panel",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_solar_panel",
+      "style_tags": [
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "solar panel",
+      "interfaces": [
+        "component.solar_panel.v1"
+      ],
+      "capabilities": [
+        "glow"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 2.4,
+        "height": 0.1,
+        "depth": 1.2
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "hinge": [
+          -1.2,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_003_orbital_station_solar_panel_001_001",
+        "created_at": "2026-05-16T07:09:15Z"
+      }
+    },
+    {
+      "asset_id": "planet_proxy_v001",
+      "name": "Procedurally-forged planet proxy",
+      "type": "celestial.planet",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_planet",
+      "style_tags": [
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "red planet",
+      "interfaces": [
+        "celestial.planet.v1"
+      ],
+      "capabilities": [
+        "glow"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 5.0,
+        "height": 5.0,
+        "depth": 5.0
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_003_orbital_station_red_planet_001_002",
+        "created_at": "2026-05-16T07:09:15Z"
+      }
+    },
+    {
+      "asset_id": "submersible_drone_proxy_v001",
+      "name": "Procedurally-forged submersible drone",
+      "type": "vehicle.submersible_drone",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_submersible_drone",
+      "style_tags": [
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "submersible drone",
+      "interfaces": [
+        "vehicle.submersible_drone.v1"
+      ],
+      "capabilities": [
+        "orbit",
+        "hover"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.1,
+        "height": 0.5,
+        "depth": 0.7
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "orbit_origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_004_underwater_research_base_submersible_drone_001_000",
+        "created_at": "2026-05-16T07:09:20Z"
+      }
+    },
+    {
+      "asset_id": "research_base_proxy_v001",
+      "name": "Procedurally-forged research base",
+      "type": "structure.research_base",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_research_base",
+      "style_tags": [
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "underwater research base",
+      "interfaces": [
+        "structure.research_base.v1"
+      ],
+      "capabilities": [
+        "glow"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 3.2,
+        "height": 1.8,
+        "depth": 3.2
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0.9
+        ],
+        "ground_contact": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_004_underwater_research_base_research_base_001_001",
+        "created_at": "2026-05-16T07:09:20Z"
+      }
+    },
+    {
+      "asset_id": "floating_castle_proxy_v001",
+      "name": "Procedurally-forged floating castle",
+      "type": "structure.floating_castle",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_floating_castle",
+      "style_tags": [
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "floating castle",
+      "interfaces": [
+        "structure.floating_castle.v1"
+      ],
+      "capabilities": [
+        "float",
+        "glow"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 3.0,
+        "height": 3.0,
+        "depth": 3.0
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          1.5
+        ],
+        "base": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_005_floating_castle_storm_floating_castle_001_000",
+        "created_at": "2026-05-16T07:09:26Z"
+      }
+    },
+    {
+      "asset_id": "storm_clouds_proxy_v001",
+      "name": "Procedurally-forged storm clouds",
+      "type": "environment.storm_clouds",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_storm_clouds",
+      "style_tags": [
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "storm clouds",
+      "interfaces": [
+        "environment.storm_clouds.v1"
+      ],
+      "capabilities": [
+        "environment.weather"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 18.0,
+        "height": 1.5,
+        "depth": 18.0
+      },
+      "anchors": {
+        "origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_005_floating_castle_storm_storm_clouds_001_001",
+        "created_at": "2026-05-16T07:09:26Z"
+      }
+    },
+    {
+      "asset_id": "lightning_proxy_v001",
+      "name": "Procedurally-forged lightning bolt",
+      "type": "effect.lightning",
+      "version": 1,
+      "status": "approved",
+      "source_method": "procedural_blender",
+      "generator": "primitive_lightning",
+      "style_tags": [
+        "cinematic_proxy",
+        "low_poly"
+      ],
+      "description": "lightning bolt",
+      "interfaces": [
+        "effect.lightning.v1"
+      ],
+      "capabilities": [
+        "glow",
+        "flash"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 0.3,
+        "height": 6.0,
+        "depth": 0.3
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "base": [
+          0,
+          0,
+          -3.0
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z"
+      },
+      "paths": {},
+      "provenance": {
+        "created_by": "asset_forge",
+        "created_from": "request:asset_req_state_pack_005_floating_castle_storm_lightning_001_002",
+        "created_at": "2026-05-16T07:09:26Z"
+      }
+    },
+    {
+      "asset_id": "hdri_cape_hill_1k",
+      "name": "Polyhaven HDRI \u2014 Cape Hill (1k)",
+      "type": "environment.hdri",
+      "version": 1,
+      "status": "approved",
+      "source_method": "polyhaven_hdri",
+      "generator": "hdri_environment_apply",
+      "style_tags": [
+        "high contrast",
+        "natural light",
+        "nature",
+        "outdoor",
+        "partly cloudy",
+        "polyhaven",
+        "skies",
+        "sunrise-sunset",
+        "sunset"
+      ],
+      "description": "Cape Hill HDRI from Polyhaven at 1k resolution.",
+      "interfaces": [
+        "environment.hdri.v1"
+      ],
+      "capabilities": [
+        "environment.sky",
+        "environment.lighting"
+      ],
+      "anchors": {
+        "world": [
+          0,
+          0,
+          0
+        ]
+      },
+      "paths": {
+        "environment": "assets/library/hdri/cape_hill_1k.hdr"
+      },
+      "provenance": {
+        "created_by": "forge_polyhaven_hdri",
+        "created_from": "polyhaven:cape_hill",
+        "created_at": "2026-05-16T17:13:21Z"
+      }
+    },
+    {
+      "asset_id": "imported_tower_v001",
+      "name": "Imported castle tower (mock)",
+      "type": "structure.castle_tower",
+      "version": 1,
+      "status": "approved",
+      "source_method": "external_mesh",
+      "generator": "load_normalized_blend",
+      "style_tags": [
+        "imported",
+        "low_poly",
+        "test"
+      ],
+      "description": "Mock tower from M11 fixtures, cube+cone shape",
+      "interfaces": [
+        "structure.static.v1"
+      ],
+      "capabilities": [
+        "static.display"
+      ],
+      "dimensions": {
+        "unit": "meters",
+        "width": 2.8,
+        "height": 1.0,
+        "depth": 2.8
+      },
+      "anchors": {
+        "camera_focus": [
+          0.0,
+          0.0,
+          0.5
+        ],
+        "ground_contact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "label_anchor": [
+          0.0,
+          0.0,
+          1.2
+        ]
+      },
+      "orientation": {
+        "forward_axis": "+Y",
+        "up_axis": "+Z",
+        "inferred": true
+      },
+      "paths": {
+        "raw": "assets/imports/raw/imported_tower_v001.blend",
+        "normalized_blend": "assets/imports/normalized/imported_tower_v001.blend",
+        "preview": "assets/previews/imported/imported_tower_v001.png"
+      },
+      "source": {
+        "provider": "manual_import",
+        "raw_path": "assets/imports/raw/imported_tower_v001.blend",
+        "license": "unknown",
+        "source_url": null
+      },
+      "normalization": {
+        "origin_set": true,
+        "scale_applied": true,
+        "bounds_computed": true,
+        "materials_checked": true,
+        "preview_rendered": true
+      },
+      "provenance": {
+        "created_by": "imported_asset_report",
+        "created_from": "assets/imports/raw/imported_tower_v001.blend",
+        "created_at": "2026-05-16T17:46:39Z"
+      }
+    }
+  ]
+}

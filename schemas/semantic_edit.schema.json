@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/semantic_edit.schema.json",
+  "title": "SemanticEdit",
+  "description": "A user-facing natural-language edit request, captured in a structured envelope before being compiled into a typed StatePatch.",
+  "type": "object",
+  "required": ["edit_id", "source_request", "target_scene_id"],
+  "additionalProperties": false,
+  "properties": {
+    "edit_id":         { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "source_request":  { "type": "string", "minLength": 1 },
+    "target_scene_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "intent": {
+      "enum": [
+        "modify_object",
+        "modify_environment",
+        "modify_timeline",
+        "modify_asset",
+        "modify_render",
+        "fork_variant"
+      ]
+    },
+    "constraints": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "submitted_at_utc": { "type": "string", "format": "date-time" }
+  }
+}

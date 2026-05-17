@@ -1,0 +1,122 @@
+{
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "preview_report": "outputs/manifests/state_pack_005_floating_castle_storm_preview_report.json",
+  "shot_plan": "shot_plan_state_pack_005_floating_castle_storm",
+  "status": "pass",
+  "checked_at_utc": "2026-05-16T09:23:48Z",
+  "checks": [
+    {
+      "check": "file_exists",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_start.png",
+      "frame_label": "start"
+    },
+    {
+      "check": "preview_not_tiny",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_start.png",
+      "frame_label": "start"
+    },
+    {
+      "check": "preview_not_uniform",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_start.png",
+      "frame_label": "start",
+      "detail": "stddev=28.614 nonbg_ratio=0.0579"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "file_exists",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_mid.png",
+      "frame_label": "mid"
+    },
+    {
+      "check": "preview_not_tiny",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_mid.png",
+      "frame_label": "mid"
+    },
+    {
+      "check": "preview_not_uniform",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_mid.png",
+      "frame_label": "mid",
+      "detail": "stddev=28.614 nonbg_ratio=0.0579"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "file_exists",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_end.png",
+      "frame_label": "end"
+    },
+    {
+      "check": "preview_not_tiny",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_end.png",
+      "frame_label": "end"
+    },
+    {
+      "check": "preview_not_uniform",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_005_floating_castle_storm_end.png",
+      "frame_label": "end",
+      "detail": "stddev=28.614 nonbg_ratio=0.0579"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "end"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "end"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "end"
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}

@@ -1,0 +1,19 @@
+{
+  "asset_id": "mock_bad_path",
+  "status": "fail",
+  "stages": {
+    "import": {
+      "status": "fail",
+      "detail": "[import] raw path missing: C:\\Users\\Vario\\OneDrive\\Desktop\\Semantic Video Generation\\fixtures\\external_assets\\mock_bad_path\\does_not_exist.glb",
+      "error_class": "RAW_PATH_MISSING"
+    },
+    "normalize": {},
+    "validate": {},
+    "register": {}
+  },
+  "checked_at_utc": "2026-05-16T17:47:21Z",
+  "warnings": [],
+  "errors": [
+    "[import] raw path missing: C:\\Users\\Vario\\OneDrive\\Desktop\\Semantic Video Generation\\fixtures\\external_assets\\mock_bad_path\\does_not_exist.glb"
+  ]
+}

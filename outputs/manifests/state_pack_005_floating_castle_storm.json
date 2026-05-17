@@ -1,0 +1,196 @@
+{
+  "render_id": "state_pack_005_floating_castle_storm",
+  "example": "examples/prompt_suite/results/005_floating_castle_storm",
+  "rendered_at_utc": "2026-05-16T17:15:37Z",
+  "depends_on": [
+    {
+      "path": "examples/prompt_suite/results/005_floating_castle_storm/scene_graph.json",
+      "sha256": "a88a1bcb9fdf84a5907c96cbd703b66fe6e38024e24106001774da135c53114e",
+      "size_bytes": 2292
+    },
+    {
+      "path": "examples/prompt_suite/results/005_floating_castle_storm/timeline.json",
+      "sha256": "20ec31daecadf47cd1b878cebeed730ea219641cccf88713b7552add1a9cede0",
+      "size_bytes": 2026
+    },
+    {
+      "path": "examples/prompt_suite/results/005_floating_castle_storm/asset_manifest.json",
+      "sha256": "dc66c88111fb04a1113410b263853bf9526ce108515595e41963971cfa05308b",
+      "size_bytes": 1729
+    },
+    {
+      "path": "examples/prompt_suite/results/005_floating_castle_storm/render_plan.json",
+      "sha256": "cb2d7cc5154d497d066cfd0ea9eaab720dfadab81b81ab2f8e5e5f6d32eba7e5",
+      "size_bytes": 349
+    },
+    {
+      "path": "blender/render_scene.py",
+      "sha256": "d57bd4fbf4a95b807a3e4ecc747722d3c34bf6511e6635e2d695c4fb59ba189c",
+      "size_bytes": 53201
+    },
+    {
+      "path": "tools/validate_scene.py",
+      "sha256": "df5d287369aabf8ae7b2e14dc8522f2020dcdd962432569cd27273752a42a1a2",
+      "size_bytes": 10372
+    },
+    {
+      "path": "tools/build_video.py",
+      "sha256": "b311d20145ebe99a82884bb3898cf881417d3b6226c0835cf593926650c36fb4",
+      "size_bytes": 6493
+    },
+    {
+      "path": "schemas/asset_manifest.schema.json",
+      "sha256": "c89a7d535ab245cbf2f3db320e4dcb3838f5c531078364b34688c8899061583f",
+      "size_bytes": 1945
+    },
+    {
+      "path": "schemas/asset_match_result.schema.json",
+      "sha256": "563c40c4f82cb06394d12e7da46dd4a91fcf93a5b58e2dd63502396a73642b77",
+      "size_bytes": 1165
+    },
+    {
+      "path": "schemas/asset_record.schema.json",
+      "sha256": "dcfb031b8550dd8115c7a9f0a5840e01f8a81d8da8d8a208cffbd4f074873626",
+      "size_bytes": 2837
+    },
+    {
+      "path": "schemas/asset_registry.schema.json",
+      "sha256": "d2eabf0c816bf0037ca1efa835066dd2f78a59fd8c6af9968c41822a456ebe1d",
+      "size_bytes": 628
+    },
+    {
+      "path": "schemas/asset_request.schema.json",
+      "sha256": "397c0845d05c666ccfee38274ad315d7e6d786c6b2500e597f7f8d7d03a061ab",
+      "size_bytes": 1109
+    },
+    {
+      "path": "schemas/audio_cue_plan.schema.json",
+      "sha256": "bf4d42cd55ada1f6bb202b96630f8fd31b54da6fd9795b05073a847fb480d0a5",
+      "size_bytes": 1804
+    },
+    {
+      "path": "schemas/caption_plan.schema.json",
+      "sha256": "710a1da1a62054498e6df606f07281fa46dfac0c3e93bb3dea011415ceb4bae1",
+      "size_bytes": 1744
+    },
+    {
+      "path": "schemas/edit_plan.schema.json",
+      "sha256": "c29bd4ab8325eafe4d8613bbcdb1832268f3e802c6e0a18c904981ba1704d634",
+      "size_bytes": 1863
+    },
+    {
+      "path": "schemas/edit_report.schema.json",
+      "sha256": "250aef7f94f845f50d3ac83728f8b54ebea43e0e85200f1328290ba1732372f1",
+      "size_bytes": 1463
+    },
+    {
+      "path": "schemas/effect_plan.schema.json",
+      "sha256": "4a9e14d57c9ca244e50cca47071c1feea1bdafd6b6a845dab25d4a892bbf6ff4",
+      "size_bytes": 1421
+    },
+    {
+      "path": "schemas/motion_plan.schema.json",
+      "sha256": "9419fe0d7cbf94c4ccc12c0fc76756746426bc48ae2b0998fbae72dd417a62b0",
+      "size_bytes": 1876
+    },
+    {
+      "path": "schemas/motion_report.schema.json",
+      "sha256": "ba50664801f2479631e411f93b4d8cbd674338fedbfda3e3df3a77370ea6c0a3",
+      "size_bytes": 1548
+    },
+    {
+      "path": "schemas/narration_plan.schema.json",
+      "sha256": "54bc62a2d58baddc1f221888ab344181d8b7d37ff411266fa2df54b58bef52ff",
+      "size_bytes": 2122
+    },
+    {
+      "path": "schemas/patch_result.schema.json",
+      "sha256": "e60344db92d3359cfc245717d02d46f0137d66928818a210976240c26d3b3f1f",
+      "size_bytes": 1741
+    },
+    {
+      "path": "schemas/preview_report.schema.json",
+      "sha256": "c4176e1140d4fb30e5f618c4a21da9ff3715786ff0e0bc37f42ff5c84035c10e",
+      "size_bytes": 2901
+    },
+    {
+      "path": "schemas/production_brief.schema.json",
+      "sha256": "5e6d0e2e17ede426d80e64d00b7ebc48b37d397bc29f2c91234f29c81493f62f",
+      "size_bytes": 2667
+    },
+    {
+      "path": "schemas/prompt_compile_result.schema.json",
+      "sha256": "b63654e5b07bd01fd24e07cae2398ab221a0a2c8bb1bafc30470c5222173d22e",
+      "size_bytes": 1657
+    },
+    {
+      "path": "schemas/prompt_suite.schema.json",
+      "sha256": "c636dd8de51da4cb3c66c4864b288c7acacff41eb9de938025b807c0a45f40bb",
+      "size_bytes": 919
+    },
+    {
+      "path": "schemas/prompt_suite_result.schema.json",
+      "sha256": "194a6881a107ed40ca2322bb29e397cedb6577e4ddd1699c26c1c9683b2cb8be",
+      "size_bytes": 2261
+    },
+    {
+      "path": "schemas/render_plan.schema.json",
+      "sha256": "b6cf91e4b594b4d50f747fafa76b180230ed97eb781df9f6358b719cfcf13d07",
+      "size_bytes": 1305
+    },
+    {
+      "path": "schemas/scene_graph.schema.json",
+      "sha256": "d939572ef72370aa95e7c57f86d2345a1f6eb5b37786721a2302622dd3aec431",
+      "size_bytes": 3649
+    },
+    {
+      "path": "schemas/script_plan.schema.json",
+      "sha256": "b6629bdce1eb637769643928f46f0c8944848bbd098624793767838701a71a15",
+      "size_bytes": 2079
+    },
+    {
+      "path": "schemas/semantic_edit.schema.json",
+      "sha256": "6313e4d8b9a176e079f3ce83111ea929aa2cb9ad83494a64b5aff3eb69763fb3",
+      "size_bytes": 1006
+    },
+    {
+      "path": "schemas/shot_plan.schema.json",
+      "sha256": "5b16c3caae42e4eaa48f4224977820472c49286d8216317fb85f034adc4ce5f8",
+      "size_bytes": 2330
+    },
+    {
+      "path": "schemas/state_pack.schema.json",
+      "sha256": "3d144fea7b4aa140e4e942abae1df4ca1f1c60767da4ac8d13c8884ac4e0df9c",
+      "size_bytes": 1582
+    },
+    {
+      "path": "schemas/state_patch.schema.json",
+      "sha256": "8135da9e193c6473f0c4f7d4e465fffbc2e31495d1b23efe8be0b78eca90e0be",
+      "size_bytes": 1422
+    },
+    {
+      "path": "schemas/timeline.schema.json",
+      "sha256": "bb962d23df8a9518e8fb53de7acfc461c7e6e2e407861d850695f6443379b1bd",
+      "size_bytes": 7762
+    },
+    {
+      "path": "schemas/visual_qa.schema.json",
+      "sha256": "40b13d1440a45db4a6b22bd33072f3c55607e4f81f352090740666a928c7f9e0",
+      "size_bytes": 1594
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/videos/state_pack_005_floating_castle_storm.mp4",
+      "sha256": "3cf8e3927f3a6219b1258aba038dedd50012e31104247a67a4aa21a5f7bcd6fe",
+      "size_bytes": 531719
+    }
+  ],
+  "engine_request": "BLENDER_EEVEE_NEXT",
+  "resolution": {
+    "x": 960,
+    "y": 540,
+    "percentage": 100
+  },
+  "fps": 24
+}

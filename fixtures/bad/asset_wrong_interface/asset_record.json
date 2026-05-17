@@ -1,0 +1,18 @@
+{
+  "asset_id": "drone_proxy_wrong_interface",
+  "name": "Drone record with mismatched interface",
+  "type": "vehicle.drone",
+  "version": 1,
+  "status": "approved",
+  "source_method": "procedural_blender",
+  "generator": "primitive_drone",
+  "style_tags": ["low_poly"],
+  "description": "Fixture: type is vehicle.drone but declared interface is structure.monolith.v1.",
+  "interfaces": ["structure.monolith.v1"],
+  "capabilities": ["orbit", "hover"],
+  "anchors": {"camera_focus": [0, 0, 0]},
+  "provenance": {
+    "created_by": "fixture",
+    "created_at": "2026-05-16T00:00:00Z"
+  }
+}

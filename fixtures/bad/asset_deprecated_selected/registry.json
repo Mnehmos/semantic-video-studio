@@ -1,0 +1,21 @@
+{
+  "registry_version": 1,
+  "updated_at": "2026-05-16T00:00:00Z",
+  "assets": [
+    {
+      "asset_id": "rover_proxy_v001",
+      "name": "Deprecated rover (only candidate)",
+      "type": "vehicle.rover",
+      "version": 1,
+      "status": "deprecated",
+      "source_method": "procedural_blender",
+      "generator": "primitive_rover",
+      "style_tags": ["low_poly"],
+      "description": "Fixture-only registry: this is the ONLY rover, and it's deprecated. Match must NOT select it.",
+      "interfaces": ["vehicle.rover.v1"],
+      "capabilities": ["move.forward", "turn", "idle"],
+      "anchors": {"camera_focus": [0, 0, 0.6], "ground_contact": [0, 0, 0]},
+      "provenance": {"created_by": "fixture", "created_at": "2026-05-16T00:00:00Z"}
+    }
+  ]
+}

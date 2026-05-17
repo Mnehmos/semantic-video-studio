@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/external_asset_source.schema.json",
+  "title": "ExternalAssetSource",
+  "description": "Where an external 3D asset came from. Lives in the source object of an imported AssetRecord and on RawImportResult / NormalizedAsset / AssetImportReport.",
+  "type": "object",
+  "required": ["provider"],
+  "additionalProperties": false,
+  "properties": {
+    "provider":   { "enum": ["manual_import", "external_mesh", "hyper3d_rodin", "sketchfab", "polyhaven_model"] },
+    "raw_path":   { "type": "string" },
+    "license":    { "type": "string" },
+    "source_url": { "type": ["string", "null"] },
+    "external_id":{ "type": "string" }
+  }
+}

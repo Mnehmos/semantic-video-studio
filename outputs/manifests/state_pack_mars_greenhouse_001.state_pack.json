@@ -1,0 +1,39 @@
+{
+  "state_pack_id": "state_pack_mars_greenhouse_001",
+  "source_brief_id": "brief_state_pack_mars_greenhouse_001",
+  "compiled_at_utc": "2026-05-16T17:59:47Z",
+  "files": {
+    "scene_graph": "examples/mars_greenhouse/scene_graph.json",
+    "asset_manifest": "examples/mars_greenhouse/asset_manifest.json",
+    "timeline": "examples/mars_greenhouse/timeline.json",
+    "render_plan": "examples/mars_greenhouse/render_plan.json"
+  },
+  "created_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "resolved_assets": [
+    {
+      "entity_id": "greenhouse_001",
+      "asset_id": "greenhouse_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "drone_001",
+      "asset_id": "drone_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "mars_terrain_001",
+      "asset_id": "mars_terrain_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "sky_violet_001",
+      "asset_id": "sky_violet_proxy_v001",
+      "status": "approved"
+    }
+  ]
+}

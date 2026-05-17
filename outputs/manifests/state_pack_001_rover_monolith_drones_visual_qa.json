@@ -1,0 +1,176 @@
+{
+  "scene_id": "state_pack_001_rover_monolith_drones_scene",
+  "preview_report": "outputs/manifests/state_pack_001_rover_monolith_drones_preview_report.json",
+  "shot_plan": "shot_plan_state_pack_001_rover_monolith_drones",
+  "status": "pass",
+  "checked_at_utc": "2026-05-16T09:22:58Z",
+  "checks": [
+    {
+      "check": "file_exists",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_start.png",
+      "frame_label": "start"
+    },
+    {
+      "check": "preview_not_tiny",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_start.png",
+      "frame_label": "start"
+    },
+    {
+      "check": "preview_not_uniform",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_start.png",
+      "frame_label": "start",
+      "detail": "stddev=10.247 nonbg_ratio=0.0121"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "start"
+    },
+    {
+      "check": "file_exists",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_mid.png",
+      "frame_label": "mid"
+    },
+    {
+      "check": "preview_not_tiny",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_mid.png",
+      "frame_label": "mid"
+    },
+    {
+      "check": "preview_not_uniform",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_mid.png",
+      "frame_label": "mid",
+      "detail": "stddev=10.247 nonbg_ratio=0.0121"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "file_exists",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_end.png",
+      "frame_label": "end"
+    },
+    {
+      "check": "preview_not_tiny",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_end.png",
+      "frame_label": "end"
+    },
+    {
+      "check": "preview_not_uniform",
+      "status": "pass",
+      "file": "outputs/previews/state_pack_001_rover_monolith_drones_end.png",
+      "frame_label": "end",
+      "detail": "stddev=10.247 nonbg_ratio=0.0121"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "end"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "end"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "rover_001",
+      "frame_label": "end"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "end"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "end"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "monolith_001",
+      "frame_label": "end"
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}

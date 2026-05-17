@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/state_pack.schema.json",
+  "title": "StatePack",
+  "description": "Envelope referencing the four durable state planes generated from a ProductionBrief.",
+  "type": "object",
+  "required": ["state_pack_id", "source_brief_id", "files", "created_planes"],
+  "additionalProperties": false,
+  "properties": {
+    "state_pack_id":   { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "source_brief_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "compiled_at_utc": { "type": "string" },
+    "files": {
+      "type": "object",
+      "required": ["scene_graph", "asset_manifest", "timeline", "render_plan"],
+      "additionalProperties": false,
+      "properties": {
+        "scene_graph":    { "type": "string" },
+        "asset_manifest": { "type": "string" },
+        "timeline":       { "type": "string" },
+        "render_plan":    { "type": "string" }
+      }
+    },
+    "created_planes": {
+      "type": "array",
+      "items": { "enum": ["scene_graph", "asset_manifest", "timeline", "render_plan"] },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "resolved_assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["entity_id", "asset_id", "status"],
+        "properties": {
+          "entity_id": { "type": "string" },
+          "asset_id":  { "type": "string" },
+          "status":    { "enum": ["approved", "deprecated", "draft", "failed"] }
+        }
+      }
+    }
+  }
+}

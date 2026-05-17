@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/shot_plan.schema.json",
+  "title": "ShotPlan",
+  "description": "Cinematic shot grammar: a sequence of named shot types (hero_reveal, relationship_reveal, growth_reveal, environment_reveal) that target specific scene objects with explicit framing instructions. Used by the preview renderer to compute camera positions.",
+  "type": "object",
+  "required": ["shot_plan_id", "scene_id", "duration_seconds", "shots"],
+  "additionalProperties": false,
+  "properties": {
+    "shot_plan_id":     { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "scene_id":         { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "source_brief_id":  { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "duration_seconds": { "type": "number", "exclusiveMinimum": 0 },
+    "compiled_at_utc":  { "type": "string" },
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/shot" }
+    }
+  },
+  "$defs": {
+    "shot": {
+      "type": "object",
+      "required": ["shot_id", "type", "start", "end", "framing"],
+      "additionalProperties": false,
+      "properties": {
+        "shot_id":            { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "type":               { "enum": ["hero_reveal", "relationship_reveal", "growth_reveal", "environment_reveal"] },
+        "target_object_id":   { "type": "string" },
+        "target_object_ids":  { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "start":              { "type": "number", "minimum": 0 },
+        "end":                { "type": "number", "exclusiveMinimum": 0 },
+        "framing": {
+          "type": "object",
+          "required": ["mode", "screen_coverage"],
+          "additionalProperties": false,
+          "properties": {
+            "mode":                 { "enum": ["fit_target", "fit_group", "fit_with_environment"] },
+            "screen_coverage":      { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+            "safe_margin_percent":  { "type": "number", "minimum": 0, "maximum": 50 },
+            "azimuth_degrees":      { "type": "number" },
+            "elevation_degrees":    { "type": "number" }
+          }
+        },
+        "rationale": { "type": "string" }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "shot_grammar_fixture_id": "growth_reveal_example",
+  "description": "Object scales up over time; camera starts wider so the final form fills the frame at coverage target.",
+  "shot": {
+    "shot_id": "shot_001",
+    "type": "growth_reveal",
+    "target_object_id": "greenhouse_001",
+    "start": 0.0,
+    "end": 12.0,
+    "framing": {
+      "mode": "fit_target",
+      "screen_coverage": 0.45,
+      "safe_margin_percent": 15,
+      "azimuth_degrees": -55.0,
+      "elevation_degrees": 22.0
+    },
+    "rationale": "fits the final size with margin so the smaller initial form is still visible"
+  }
+}

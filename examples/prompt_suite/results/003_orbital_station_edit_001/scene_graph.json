@@ -1,0 +1,142 @@
+{
+  "scene_id": "scene_003_edit_001",
+  "duration_seconds": 10.0,
+  "environment": {
+    "type": "neutral",
+    "world_color": [
+      0.015,
+      0.01,
+      0.08
+    ]
+  },
+  "objects": [
+    {
+      "object_id": "orbital_station_001",
+      "asset_id": "orbital_station_proxy_v001",
+      "transform": {
+        "location": [
+          0,
+          0,
+          3
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1.25,
+          1.25,
+          1.25
+        ]
+      }
+    },
+    {
+      "object_id": "solar_panel_001",
+      "asset_id": "solar_panel_proxy_v001",
+      "transform": {
+        "location": [
+          -2.4,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "object_id": "solar_panel_002",
+      "asset_id": "solar_panel_proxy_v001",
+      "transform": {
+        "location": [
+          2.4,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "object_id": "red_planet_001",
+      "asset_id": "planet_proxy_v001",
+      "transform": {
+        "location": [
+          0,
+          -14,
+          -2
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "camera_id": "main_camera",
+      "location": [
+        8,
+        -8,
+        4
+      ],
+      "look_at": "orbital_station_001",
+      "lens_mm": 40
+    }
+  ],
+  "lights": [
+    {
+      "light_id": "key_light",
+      "type": "area",
+      "location": [
+        4,
+        -4,
+        6
+      ],
+      "energy": 600,
+      "color": [
+        1.0,
+        0.85,
+        0.7
+      ]
+    },
+    {
+      "light_id": "rim_light",
+      "type": "sun",
+      "location": [
+        -6,
+        6,
+        8
+      ],
+      "energy": 1.5,
+      "color": [
+        0.7,
+        0.6,
+        1.0
+      ]
+    }
+  ]
+}

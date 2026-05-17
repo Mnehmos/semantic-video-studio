@@ -1,0 +1,15 @@
+{
+  "motion_plan_id": "motion_plan_bad_params",
+  "scene_id": "alien_rover_scene_001",
+  "duration_seconds": 10,
+  "motions": [
+    {
+      "motion_id": "m001_bad_amp",
+      "type": "motion.float_drift",
+      "target_object_id": "rover_001",
+      "start": 0,
+      "end": 10,
+      "params": {"amplitude": -1.0, "period_seconds": 4.0}
+    }
+  ]
+}

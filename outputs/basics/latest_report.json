@@ -1,0 +1,128 @@
+{
+  "suite": "svs_basics",
+  "status": "pass",
+  "started_at": "2026-05-16T17:57:18Z",
+  "ended_at": "2026-05-16T18:08:42Z",
+  "duration_seconds": 684.046,
+  "opts": {
+    "fast": false,
+    "offline": false,
+    "require_mcp": false
+  },
+  "tests": [
+    {
+      "name": "Environment",
+      "status": "pass",
+      "assertions": 39,
+      "artifacts": [],
+      "failure_reason": null,
+      "skipped_reason": null,
+      "notes": [
+        "blender: C:\\Program Files\\Blender Foundation\\Blender 5.1\\blender.exe",
+        "ffmpeg:  C:\\Users\\Vario\\AppData\\Roaming\\Python\\Python313\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe",
+        "mcp_socket_9876: open"
+      ],
+      "duration_seconds": 0.671
+    },
+    {
+      "name": "State render",
+      "status": "pass",
+      "assertions": 47,
+      "artifacts": [
+        "outputs/manifests/alien_rover_render_001.json",
+        "outputs/videos/alien_rover.mp4"
+      ],
+      "failure_reason": null,
+      "skipped_reason": null,
+      "notes": [
+        "full mode: re-running build_video.py for alien_rover"
+      ],
+      "duration_seconds": 136.375
+    },
+    {
+      "name": "Plane regen",
+      "status": "pass",
+      "assertions": 14,
+      "artifacts": [
+        "examples/alien_rover_v002_timeline",
+        "examples/alien_rover_v002_asset",
+        "examples/alien_rover_v002_render"
+      ],
+      "failure_reason": null,
+      "skipped_reason": null,
+      "notes": [
+        "variants checked: ['alien_rover_v002_asset', 'alien_rover_v002_render', 'alien_rover_v002_timeline']"
+      ],
+      "duration_seconds": 0.003
+    },
+    {
+      "name": "MCP round-trip",
+      "status": "pass",
+      "assertions": 10,
+      "artifacts": [
+        "outputs/manifests/basics_m5_inspection_clean.json",
+        "outputs/manifests/basics_m5_drift_clean.json",
+        "outputs/manifests/basics_m5_inspection_moved.json",
+        "outputs/manifests/basics_m5_drift_moved.json",
+        "examples/alien_rover_m5_basics_fork/scene_graph.json"
+      ],
+      "failure_reason": null,
+      "skipped_reason": null,
+      "notes": [],
+      "duration_seconds": 9.463
+    },
+    {
+      "name": "Semantic patch",
+      "status": "pass",
+      "assertions": 22,
+      "artifacts": [
+        "examples/alien_rover/semantic_edits/basics_m5_happy.patch.json",
+        "examples/alien_rover_m5_basics_patch_happy/scene_graph.json",
+        "examples/alien_rover/semantic_edits/basics_m5_happy.result.json",
+        "examples/alien_rover/semantic_edits/basics_m5_happy.regen.json"
+      ],
+      "failure_reason": null,
+      "skipped_reason": null,
+      "notes": [],
+      "duration_seconds": 2.218
+    },
+    {
+      "name": "Prompt-to-state",
+      "status": "pass",
+      "assertions": 10,
+      "artifacts": [
+        "outputs/manifests/state_pack_mars_greenhouse_001.state_pack.json",
+        "outputs/manifests/state_pack_mars_greenhouse_001.prompt_compile_result.json",
+        "outputs/manifests/state_pack_mars_greenhouse_001.prompt_regen_report.json",
+        "examples/mars_greenhouse_m5_basics_fork/scene_graph.json"
+      ],
+      "failure_reason": null,
+      "skipped_reason": null,
+      "notes": [],
+      "duration_seconds": 531.242
+    },
+    {
+      "name": "Negative fixtures",
+      "status": "pass",
+      "assertions": 39,
+      "artifacts": [
+        "fixtures/bad/missing_asset_reference",
+        "fixtures/bad/unknown_timeline_action",
+        "fixtures/bad/invalid_render_plan",
+        "fixtures/bad/missing_required_anchor",
+        "fixtures/bad/stale_patch",
+        "fixtures/bad/from_mismatch_patch",
+        "fixtures/bad/asset_missing_anchor/asset_record.json",
+        "fixtures/bad/asset_missing_capability/asset_record.json",
+        "fixtures/bad/asset_wrong_interface/asset_record.json",
+        "fixtures/bad/asset_deprecated_selected"
+      ],
+      "failure_reason": null,
+      "skipped_reason": null,
+      "notes": [],
+      "duration_seconds": 4.069
+    }
+  ],
+  "failures": [],
+  "skipped": []
+}

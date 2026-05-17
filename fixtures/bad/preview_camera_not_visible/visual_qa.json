@@ -1,0 +1,59 @@
+{
+  "scene_id": "fixture_camera_not_visible",
+  "preview_report": "fixtures/bad/preview_camera_not_visible/preview_report.json",
+  "shot_plan": "",
+  "status": "fail",
+  "checked_at_utc": "2026-05-16T09:23:44Z",
+  "checks": [
+    {
+      "check": "file_exists",
+      "status": "pass",
+      "file": "fixtures/bad/preview_camera_not_visible/synthetic_preview.png",
+      "frame_label": "mid"
+    },
+    {
+      "check": "preview_not_tiny",
+      "status": "pass",
+      "file": "fixtures/bad/preview_camera_not_visible/synthetic_preview.png",
+      "frame_label": "mid"
+    },
+    {
+      "check": "preview_not_uniform",
+      "status": "pass",
+      "file": "fixtures/bad/preview_camera_not_visible/synthetic_preview.png",
+      "frame_label": "mid",
+      "detail": "stddev=30.0 nonbg_ratio=0.2"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "fail",
+      "target_object_id": "rover_001",
+      "frame_label": "mid",
+      "error_class": "CAMERA_INSIDE_TARGET",
+      "detail": "depth=-3.5 below 0.2m"
+    },
+    {
+      "check": "target_visible",
+      "status": "fail",
+      "target_object_id": "rover_001",
+      "frame_label": "mid",
+      "error_class": "CAMERA_TARGET_NOT_VISIBLE",
+      "detail": "in_front=False in_frame=False ndc=[1.85, 0.5]"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "warn",
+      "target_object_id": "rover_001",
+      "frame_label": "mid",
+      "error_class": "TARGET_TOO_SMALL",
+      "detail": "screen_size_estimate=0.0"
+    }
+  ],
+  "warnings": [
+    "mid: target rover_001 appears small (size=0.0)"
+  ],
+  "errors": [
+    "mid: camera inside or extremely close to rover_001",
+    "mid: target rover_001 not in camera frame"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/prompt_compile_result.schema.json",
+  "title": "PromptCompileResult",
+  "description": "Outcome of compiling a prompt: brief_id, state_pack_id, validation status, render path (if any), regen report.",
+  "type": "object",
+  "required": ["source_prompt_hash", "result"],
+  "additionalProperties": false,
+  "properties": {
+    "source_prompt":      { "type": "string" },
+    "source_prompt_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "result":             { "enum": ["success", "brief_failed", "state_pack_failed", "validation_failed", "build_failed", "render_failed"] },
+    "brief_id":           { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "state_pack_id":      { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "rendered_video":     { "type": "string" },
+    "compiled_at_utc":    { "type": "string" },
+    "errors":             { "type": "array", "items": { "type": "string" } },
+    "regen_report": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "source":                  { "enum": ["prompt_compile"] },
+        "created_planes":          { "type": "array", "items": { "enum": ["scene_graph", "asset_manifest", "timeline", "render_plan"] } },
+        "affected_planes":         { "type": "array", "items": { "enum": ["scene_graph", "asset_manifest", "timeline", "render_plan"] } },
+        "requires_rerender":       { "type": "boolean" },
+        "requires_asset_regen":    { "type": "boolean" },
+        "requires_timeline_regen": { "type": "boolean" }
+      }
+    }
+  }
+}

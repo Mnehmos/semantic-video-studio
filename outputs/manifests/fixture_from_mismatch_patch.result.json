@@ -1,0 +1,11 @@
+{
+  "patch_id": "fixture_from_mismatch_patch",
+  "result": "from_mismatch",
+  "base_scene_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+  "operations_count": 1,
+  "operations_applied": 0,
+  "errors": [
+    "from_mismatch op[0] /objects/rover_001/transform/location: patch.from=[777, 888, 999] current_value=[-4, 0, 0]"
+  ],
+  "applied_at_utc": "2026-05-16T18:08:41Z"
+}

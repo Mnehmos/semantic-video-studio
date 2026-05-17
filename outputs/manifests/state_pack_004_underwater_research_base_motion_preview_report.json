@@ -1,0 +1,239 @@
+{
+  "scene_id": "state_pack_004_underwater_research_base_scene",
+  "state_pack_id": "state_pack_004_underwater_research_base",
+  "motion_plan_id": "motion_plan_state_pack_004_underwater_research_base",
+  "rendered_at_utc": "2026-05-16T09:42:48Z",
+  "frames": [
+    {
+      "label": "start",
+      "frame": 23,
+      "path": "outputs/motion_previews/004_underwater_research_base_motion_start.png",
+      "size_bytes": 475956,
+      "state": {
+        "objects": {
+          "submersible_drone_001": {
+            "location": [
+              2.6314,
+              2.3077,
+              1.6
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "submersible_drone_002": {
+            "location": [
+              -2.6314,
+              -2.3077,
+              1.6
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "research_base_001": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          },
+          "pulse_light": {
+            "energy": 81.1504
+          }
+        },
+        "emissions": {
+          "submersible_drone_001": 0.0,
+          "submersible_drone_002": 0.0,
+          "research_base_001": 0.0
+        }
+      }
+    },
+    {
+      "label": "mid",
+      "frame": 144,
+      "path": "outputs/motion_previews/004_underwater_research_base_motion_mid.png",
+      "size_bytes": 487329,
+      "state": {
+        "objects": {
+          "submersible_drone_001": {
+            "location": [
+              -0.1145,
+              -3.4981,
+              1.6
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "submersible_drone_002": {
+            "location": [
+              0.1145,
+              3.4981,
+              1.6
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "research_base_001": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          },
+          "pulse_light": {
+            "energy": 81.1504
+          }
+        },
+        "emissions": {
+          "submersible_drone_001": 0.0,
+          "submersible_drone_002": 0.0,
+          "research_base_001": 0.0
+        }
+      }
+    },
+    {
+      "label": "end",
+      "frame": 265,
+      "path": "outputs/motion_previews/004_underwater_research_base_motion_end.png",
+      "size_bytes": 526222,
+      "state": {
+        "objects": {
+          "submersible_drone_001": {
+            "location": [
+              -2.4749,
+              2.4749,
+              1.6
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "submersible_drone_002": {
+            "location": [
+              2.4749,
+              -2.4749,
+              1.6
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "research_base_001": {
+            "location": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          },
+          "pulse_light": {
+            "energy": 90.2781
+          }
+        },
+        "emissions": {
+          "submersible_drone_001": 0.0,
+          "submersible_drone_002": 0.0,
+          "research_base_001": 0.0
+        }
+      }
+    }
+  ]
+}

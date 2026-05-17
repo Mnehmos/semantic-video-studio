@@ -1,0 +1,62 @@
+{
+  "edit_plan_id": "edit_plan_state_pack_005_floating_castle_storm",
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "source_shot_plan_id": "shot_plan_state_pack_005_floating_castle_storm",
+  "source_motion_plan_id": "motion_plan_state_pack_005_floating_castle_storm",
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_005_floating_castle_storm",
+  "duration_seconds": 12.0,
+  "fps": 24,
+  "compiled_at_utc": "2026-05-16T10:10:57Z",
+  "beats": [
+    {
+      "beat_id": "beat_001_establish",
+      "start": 0.0,
+      "end": 2.0,
+      "purpose": "edit.establish",
+      "motion_ids": [
+        "m001_float_drift_floating_castle_001",
+        "m002_cloud_drift_storm_clouds_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "establish floating castle above the storm"
+    },
+    {
+      "beat_id": "beat_002_action_peak",
+      "start": 2.0,
+      "end": 10.0,
+      "purpose": "edit.action_peak",
+      "motion_ids": [
+        "m003_lightning_flash_lightning_001",
+        "m002_cloud_drift_storm_clouds_001",
+        "m001_float_drift_floating_castle_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone",
+        "cue_002_noise_burst",
+        "cue_003_noise_burst",
+        "cue_004_noise_burst",
+        "cue_005_noise_burst"
+      ],
+      "shot_id": "shot_002",
+      "rationale": "lightning strikes synced to thunder hits"
+    },
+    {
+      "beat_id": "beat_003_hold",
+      "start": 10.0,
+      "end": 12.0,
+      "purpose": "edit.hold",
+      "motion_ids": [
+        "m001_float_drift_floating_castle_001",
+        "m002_cloud_drift_storm_clouds_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone"
+      ],
+      "shot_id": "shot_002",
+      "rationale": "hold after the flash"
+    }
+  ]
+}

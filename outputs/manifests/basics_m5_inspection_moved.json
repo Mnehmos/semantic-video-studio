@@ -1,0 +1,254 @@
+{
+  "scene_name": "Scene",
+  "objects": [
+    {
+      "name": "ground_001",
+      "object_id": "ground_001",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "custom_properties": {
+        "svs.object_id": "ground_001",
+        "svs.asset_id": "alien_desert_ground_v001",
+        "svs.asset_version": 1,
+        "svs.scene_id": "alien_rover_scene_001",
+        "svs.source_state_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+        "svs.interface": "{\"anchors\": {\"origin\": [0, 0, 0]}, \"capabilities\": [\"glow\"]}",
+        "svs.kind": "object"
+      }
+    },
+    {
+      "name": "monolith_001",
+      "object_id": "monolith_001",
+      "type": "MESH",
+      "location": [
+        4.0,
+        0.0,
+        1.5
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        3.0
+      ],
+      "custom_properties": {
+        "svs.object_id": "monolith_001",
+        "svs.asset_id": "black_monolith_v001",
+        "svs.asset_version": 1,
+        "svs.scene_id": "alien_rover_scene_001",
+        "svs.source_state_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+        "svs.interface": "{\"anchors\": {\"camera_focus\": [0, 0, 1.5], \"base\": [0, 0, 0]}, \"capabilities\": [\"glow\"]}",
+        "svs.kind": "object"
+      }
+    },
+    {
+      "name": "moon_a",
+      "object_id": "moon_a",
+      "type": "MESH",
+      "location": [
+        3.0,
+        -8.0,
+        6.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ],
+      "custom_properties": {
+        "svs.object_id": "moon_a",
+        "svs.asset_id": "moon_proxy_v001",
+        "svs.asset_version": 1,
+        "svs.scene_id": "alien_rover_scene_001",
+        "svs.source_state_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+        "svs.interface": "{\"anchors\": {\"camera_focus\": [0, 0, 0]}, \"capabilities\": [\"rise\", \"glow\"]}",
+        "svs.kind": "object"
+      }
+    },
+    {
+      "name": "moon_b",
+      "object_id": "moon_b",
+      "type": "MESH",
+      "location": [
+        -4.0,
+        -10.0,
+        5.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ],
+      "custom_properties": {
+        "svs.object_id": "moon_b",
+        "svs.asset_id": "moon_proxy_v001",
+        "svs.asset_version": 1,
+        "svs.scene_id": "alien_rover_scene_001",
+        "svs.source_state_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+        "svs.interface": "{\"anchors\": {\"camera_focus\": [0, 0, 0]}, \"capabilities\": [\"rise\", \"glow\"]}",
+        "svs.kind": "object"
+      }
+    },
+    {
+      "name": "rover_001",
+      "object_id": "rover_001",
+      "type": "MESH",
+      "location": [
+        -2.7,
+        0.4,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "custom_properties": {
+        "svs.object_id": "rover_001",
+        "svs.asset_id": "rover_proxy_v001",
+        "svs.asset_version": 1,
+        "svs.scene_id": "alien_rover_scene_001",
+        "svs.source_state_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+        "svs.interface": "{\"anchors\": {\"camera_focus\": [0, 0, 0.6], \"front\": [0, 1, 0.4], \"ground_contact\": [0, 0, 0]}, \"capabilities\": [\"move.forward\", \"turn\", \"idle\"]}",
+        "svs.kind": "object"
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "name": "main_camera",
+      "object_id": "main_camera",
+      "type": "CAMERA",
+      "location": [
+        -6.0,
+        -6.0,
+        3.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "custom_properties": {
+        "svs.object_id": "main_camera",
+        "svs.scene_id": "alien_rover_scene_001",
+        "svs.source_state_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+        "svs.kind": "camera",
+        "svs.lens_mm": 35,
+        "svs.look_at": "rover_001"
+      },
+      "lens_mm": 35.0
+    }
+  ],
+  "lights": [
+    {
+      "name": "key_light",
+      "object_id": "key_light",
+      "type": "LIGHT",
+      "location": [
+        0.0,
+        -4.0,
+        6.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "custom_properties": {
+        "svs.object_id": "key_light",
+        "svs.scene_id": "alien_rover_scene_001",
+        "svs.source_state_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+        "svs.kind": "light",
+        "svs.light_type": "area"
+      },
+      "light_type": "AREA",
+      "energy": 500.0,
+      "color": [
+        0.85,
+        0.78,
+        1.0
+      ]
+    },
+    {
+      "name": "rim_light",
+      "object_id": "rim_light",
+      "type": "LIGHT",
+      "location": [
+        10.0,
+        8.0,
+        8.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "custom_properties": {
+        "svs.object_id": "rim_light",
+        "svs.scene_id": "alien_rover_scene_001",
+        "svs.source_state_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+        "svs.kind": "light",
+        "svs.light_type": "sun"
+      },
+      "light_type": "SUN",
+      "energy": 2.0,
+      "color": [
+        1.0,
+        0.65,
+        0.4
+      ]
+    }
+  ],
+  "scene_ids": [
+    "alien_rover_scene_001"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "asset_id": "mock_missing_scale",
+  "raw_path": "assets/imports/raw/mock_missing_scale.blend",
+  "source": {
+    "provider": "manual_import",
+    "raw_path": "assets/imports/raw/mock_missing_scale.blend",
+    "license": "unknown",
+    "source_url": null
+  },
+  "format": "blend",
+  "size_bytes": 100058,
+  "sha256": "29cb4786a8c368c2c28d5b3c10044dc53baeda4b064f12cf132764dee682aa7c",
+  "imported_at_utc": "2026-05-16T17:47:22Z"
+}

@@ -1,0 +1,38 @@
+{
+  "motion_plan_id": "motion_plan_state_pack_003_orbital_station",
+  "scene_id": "state_pack_003_orbital_station_scene",
+  "duration_seconds": 10.0,
+  "compiled_at_utc": "2026-05-16T09:42:39Z",
+  "motions": [
+    {
+      "motion_id": "m001_rotate_display_orbital_station_001",
+      "type": "motion.rotate_display",
+      "target_object_id": "orbital_station_001",
+      "start": 0.0,
+      "end": 10.0,
+      "params": {
+        "axis": "z",
+        "revolutions": 1.0
+      },
+      "rationale": "station spins for product-style reveal"
+    },
+    {
+      "motion_id": "m002_unfold_reveal_solar_panel_001",
+      "type": "motion.unfold_reveal",
+      "target_object_id": "solar_panel_001",
+      "start": 2.0,
+      "end": 6.0,
+      "params": {},
+      "rationale": "solar panels unfold mid-shot"
+    },
+    {
+      "motion_id": "m003_unfold_reveal_solar_panel_002",
+      "type": "motion.unfold_reveal",
+      "target_object_id": "solar_panel_002",
+      "start": 2.0,
+      "end": 6.0,
+      "params": {},
+      "rationale": "solar panels unfold mid-shot"
+    }
+  ]
+}

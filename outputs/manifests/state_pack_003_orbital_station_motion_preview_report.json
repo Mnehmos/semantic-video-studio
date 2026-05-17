@@ -1,0 +1,284 @@
+{
+  "scene_id": "state_pack_003_orbital_station_scene",
+  "state_pack_id": "state_pack_003_orbital_station",
+  "motion_plan_id": "motion_plan_state_pack_003_orbital_station",
+  "rendered_at_utc": "2026-05-16T09:42:43Z",
+  "frames": [
+    {
+      "label": "start",
+      "frame": 19,
+      "path": "outputs/motion_previews/003_orbital_station_motion_start.png",
+      "size_bytes": 477750,
+      "state": {
+        "objects": {
+          "orbital_station_001": {
+            "location": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.4712
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "solar_panel_001": {
+            "location": [
+              -2.4,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -1.5708,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "solar_panel_002": {
+            "location": [
+              2.4,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -1.5708,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "red_planet_001": {
+            "location": [
+              0.0,
+              -14.0,
+              -2.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "orbital_station_001": 0.0,
+          "solar_panel_001": 2.0,
+          "solar_panel_002": 2.0,
+          "red_planet_001": 0.7
+        }
+      }
+    },
+    {
+      "label": "mid",
+      "frame": 120,
+      "path": "outputs/motion_previews/003_orbital_station_motion_mid.png",
+      "size_bytes": 482952,
+      "state": {
+        "objects": {
+          "orbital_station_001": {
+            "location": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              3.1154
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "solar_panel_001": {
+            "location": [
+              -2.4,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -0.4091,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "solar_panel_002": {
+            "location": [
+              2.4,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              -0.4091,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "red_planet_001": {
+            "location": [
+              0.0,
+              -14.0,
+              -2.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "orbital_station_001": 0.0,
+          "solar_panel_001": 2.0,
+          "solar_panel_002": 2.0,
+          "red_planet_001": 0.7
+        }
+      }
+    },
+    {
+      "label": "end",
+      "frame": 221,
+      "path": "outputs/motion_previews/003_orbital_station_motion_end.png",
+      "size_bytes": 485229,
+      "state": {
+        "objects": {
+          "orbital_station_001": {
+            "location": [
+              0.0,
+              0.0,
+              3.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              5.7596
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "solar_panel_001": {
+            "location": [
+              -2.4,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "solar_panel_002": {
+            "location": [
+              2.4,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "red_planet_001": {
+            "location": [
+              0.0,
+              -14.0,
+              -2.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "orbital_station_001": 0.0,
+          "solar_panel_001": 2.0,
+          "solar_panel_002": 2.0,
+          "red_planet_001": 0.7
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "brief_id": "brief_state_pack_imported_tower_001",
+  "source_prompt": "A six-second wide shot of a castle tower in the alien desert with a moon overhead.",
+  "source_prompt_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "compiled_at_utc": "2026-05-16T18:00:00Z",
+  "duration_seconds": 6.0,
+  "style": {
+    "visual_style": "low_poly",
+    "mood": "test"
+  },
+  "entities": [
+    {
+      "entity_id": "tower_001",
+      "type": "structure.castle_tower",
+      "description": "imported castle tower",
+      "role": "hero_object"
+    },
+    {
+      "entity_id": "moon_a",
+      "type": "celestial.moon",
+      "description": "small moon",
+      "role": "background"
+    }
+  ],
+  "motion": [],
+  "camera_intent": "wide static shot",
+  "render": {
+    "resolution": [640, 360],
+    "fps": 24
+  }
+}

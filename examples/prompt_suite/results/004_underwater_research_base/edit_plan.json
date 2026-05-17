@@ -1,0 +1,59 @@
+{
+  "edit_plan_id": "edit_plan_state_pack_004_underwater_research_base",
+  "scene_id": "state_pack_004_underwater_research_base_scene",
+  "source_shot_plan_id": "shot_plan_state_pack_004_underwater_research_base",
+  "source_motion_plan_id": "motion_plan_state_pack_004_underwater_research_base",
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_004_underwater_research_base",
+  "duration_seconds": 12.0,
+  "fps": 24,
+  "compiled_at_utc": "2026-05-16T10:10:56Z",
+  "beats": [
+    {
+      "beat_id": "beat_001_establish",
+      "start": 0.0,
+      "end": 3.96,
+      "purpose": "edit.establish",
+      "motion_ids": [
+        "m001_orbit_showcase_submersible_drone_001",
+        "m002_light_pulse_pulse_light"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone",
+        "cue_002_pulse_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "underwater base with circling subs"
+    },
+    {
+      "beat_id": "beat_002_action_peak",
+      "start": 3.96,
+      "end": 9.0,
+      "purpose": "edit.action_peak",
+      "motion_ids": [
+        "m001_orbit_showcase_submersible_drone_001",
+        "m002_light_pulse_pulse_light"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone",
+        "cue_002_pulse_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "lights pulse rhythmically as subs orbit"
+    },
+    {
+      "beat_id": "beat_003_hold",
+      "start": 9.0,
+      "end": 12.0,
+      "purpose": "edit.hold",
+      "motion_ids": [
+        "m001_orbit_showcase_submersible_drone_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone",
+        "cue_002_pulse_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "hold on the base"
+    }
+  ]
+}

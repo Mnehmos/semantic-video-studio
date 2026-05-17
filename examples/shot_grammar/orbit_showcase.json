@@ -1,0 +1,19 @@
+{
+  "shot_grammar_fixture_id": "orbit_showcase_example",
+  "description": "Relationship reveal between a hero and its orbiting supporting actors (drones); group fits with safe margin.",
+  "shot": {
+    "shot_id": "shot_001",
+    "type": "relationship_reveal",
+    "target_object_ids": ["rover_001", "monolith_001"],
+    "start": 0.0,
+    "end": 10.0,
+    "framing": {
+      "mode": "fit_group",
+      "screen_coverage": 0.55,
+      "safe_margin_percent": 12,
+      "azimuth_degrees": -55.0,
+      "elevation_degrees": 18.0
+    },
+    "rationale": "rover and monolith must both be readable; orbiting drones are atmosphere, not framed"
+  }
+}

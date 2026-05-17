@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/patch_result.schema.json",
+  "title": "PatchResult",
+  "description": "Outcome of applying a StatePatch: which fork was written, hashes before/after, applied operations count, and the partial-regeneration plan.",
+  "type": "object",
+  "required": ["patch_id", "result", "base_scene_hash", "operations_count"],
+  "additionalProperties": false,
+  "properties": {
+    "patch_id":          { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "result":            { "enum": ["success", "validation_failed", "stale_base", "path_not_found", "from_mismatch", "internal_error"] },
+    "base_scene_hash":   { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "variant_scene_hash":{ "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "variant_scene_id":  { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "variant_dir":       { "type": "string" },
+    "operations_count":  { "type": "integer", "minimum": 0 },
+    "operations_applied":{ "type": "integer", "minimum": 0 },
+    "errors":            { "type": "array", "items": { "type": "string" } },
+    "applied_at_utc":    { "type": "string" },
+    "regen_report":      {
+      "type": "object",
+      "properties": {
+        "affected_planes":         { "type": "array", "items": { "enum": ["scene_graph", "asset_manifest", "timeline", "render_plan"] } },
+        "unchanged_planes":        { "type": "array", "items": { "enum": ["scene_graph", "asset_manifest", "timeline", "render_plan"] } },
+        "requires_rerender":       { "type": "boolean" },
+        "requires_asset_regen":    { "type": "boolean" },
+        "requires_timeline_regen": { "type": "boolean" }
+      }
+    }
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/scene_graph.schema.json",
+  "title": "SceneGraph",
+  "description": "Declarative cinematic state: objects, cameras, lights, environment.",
+  "type": "object",
+  "required": ["scene_id", "duration_seconds", "objects", "cameras", "lights"],
+  "additionalProperties": false,
+  "properties": {
+    "scene_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "duration_seconds": { "type": "number", "exclusiveMinimum": 0 },
+    "environment": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "type": { "type": "string" },
+        "world_color": {
+          "type": "array",
+          "items": { "type": "number", "minimum": 0, "maximum": 1 },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "hdri_path":     { "type": "string" },
+        "hdri_strength": { "type": "number", "minimum": 0, "maximum": 10 },
+        "hdri_rotation_degrees": { "type": "number" }
+      }
+    },
+    "objects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["object_id", "asset_id", "transform"],
+        "additionalProperties": false,
+        "properties": {
+          "object_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "asset_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "parent_id": { "type": ["string", "null"], "pattern": "^[a-z0-9_]+$" },
+          "transform": { "$ref": "#/$defs/transform" },
+          "editor_state": { "$ref": "#/$defs/editor_state" }
+        }
+      }
+    },
+    "cameras": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["camera_id", "location", "lens_mm"],
+        "additionalProperties": false,
+        "properties": {
+          "camera_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "location": { "$ref": "#/$defs/vec3" },
+          "look_at": { "type": "string" },
+          "lens_mm": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    },
+    "lights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["light_id", "type", "location"],
+        "additionalProperties": false,
+        "properties": {
+          "light_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "type": { "enum": ["point", "sun", "spot", "area"] },
+          "location": { "$ref": "#/$defs/vec3" },
+          "energy": { "type": "number", "minimum": 0 },
+          "color": { "$ref": "#/$defs/color" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "color": {
+      "type": "array",
+      "items": { "type": "number", "minimum": 0, "maximum": 1 },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "transform": {
+      "type": "object",
+      "required": ["location", "rotation", "scale"],
+      "additionalProperties": false,
+      "properties": {
+        "location": { "$ref": "#/$defs/vec3" },
+        "rotation": { "$ref": "#/$defs/vec3" },
+        "scale":    { "$ref": "#/$defs/vec3" }
+      }
+    },
+    "editor_state": {
+      "type": "object",
+      "description": "M2: round-trip metadata. Tracks whether this object is locked, where its last value came from, and whether the live editor has diverged.",
+      "additionalProperties": false,
+      "properties": {
+        "locked": { "type": "boolean" },
+        "last_synced_from": { "enum": ["json", "blender", "generated"] },
+        "dirty": { "type": "boolean" }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source_prompt": "Create a 12-second low-poly underwater research base with lights pulsing as two submersible drones circle the dome.",
+  "source_prompt_hash": "10296d7542873f7d3e2c11dcefc86ab42a527cb408db7693276f40b51f25506f",
+  "compiled_at_utc": "2026-05-16T07:09:20Z",
+  "result": "success",
+  "errors": [],
+  "brief_id": "brief_state_pack_004_underwater_research_base",
+  "state_pack_id": "state_pack_004_underwater_research_base",
+  "regen_report": {
+    "source": "prompt_compile",
+    "state_pack_id": "state_pack_004_underwater_research_base",
+    "created_planes": [
+      "scene_graph",
+      "asset_manifest",
+      "timeline",
+      "render_plan"
+    ],
+    "affected_planes": [
+      "scene_graph",
+      "asset_manifest",
+      "timeline",
+      "render_plan"
+    ],
+    "requires_rerender": true,
+    "requires_asset_regen": true,
+    "requires_timeline_regen": true
+  }
+}

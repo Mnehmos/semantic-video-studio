@@ -1,0 +1,33 @@
+{
+  "caption_plan_id": "caption_plan_state_pack_001_rover_monolith_drones",
+  "scene_id": "state_pack_001_rover_monolith_drones_scene",
+  "source_script_plan_id": "script_plan_state_pack_001_rover_monolith_drones",
+  "duration_seconds": 10.0,
+  "compiled_at_utc": "2026-05-16T16:54:25Z",
+  "captions": [
+    {
+      "caption_id": "cap_001",
+      "beat_id": "beat_001_establish",
+      "line_id": "line_001",
+      "start": 0.25,
+      "end": 5.47,
+      "text": "A small rover crosses the violet desert as two drones circle overhead.",
+      "layout": {
+        "position": "bottom_safe",
+        "max_lines": 2
+      }
+    },
+    {
+      "caption_id": "cap_002",
+      "beat_id": "beat_002_action_peak",
+      "line_id": "line_002",
+      "start": 5.57,
+      "end": 10.0,
+      "text": "The rover advances toward the black monolith while the drones keep their orbit.",
+      "layout": {
+        "position": "bottom_safe",
+        "max_lines": 2
+      }
+    }
+  ]
+}

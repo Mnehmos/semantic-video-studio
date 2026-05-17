@@ -1,0 +1,58 @@
+{
+  "edit_plan_id": "edit_plan_state_pack_001_rover_monolith_drones",
+  "scene_id": "state_pack_001_rover_monolith_drones_scene",
+  "source_shot_plan_id": "shot_plan_state_pack_001_rover_monolith_drones",
+  "source_motion_plan_id": "motion_plan_state_pack_001_rover_monolith_drones",
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_001_rover_monolith_drones",
+  "duration_seconds": 10.0,
+  "fps": 24,
+  "compiled_at_utc": "2026-05-16T10:10:53Z",
+  "beats": [
+    {
+      "beat_id": "beat_001_establish",
+      "start": 0.0,
+      "end": 3.0,
+      "purpose": "edit.establish",
+      "motion_ids": [
+        "m001_orbit_showcase_drone_001",
+        "m002_dust_trail_rover_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone",
+        "cue_002_pulse_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "establish rover + monolith with drone overhead"
+    },
+    {
+      "beat_id": "beat_002_action_peak",
+      "start": 3.0,
+      "end": 7.5,
+      "purpose": "edit.action_peak",
+      "motion_ids": [
+        "m001_orbit_showcase_drone_001",
+        "m002_dust_trail_rover_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone",
+        "cue_002_pulse_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "rover drives past monolith, drones orbit"
+    },
+    {
+      "beat_id": "beat_003_hold",
+      "start": 7.5,
+      "end": 10.0,
+      "purpose": "edit.hold",
+      "motion_ids": [
+        "m001_orbit_showcase_drone_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "hold on the relationship"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "render_id": "alien_rover_v002_asset",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "resolution": {
+    "x": 960,
+    "y": 540,
+    "percentage": 100
+  },
+  "fps": 24,
+  "samples": 32,
+  "output": {
+    "path": "outputs/videos/alien_rover_v002_asset.mp4",
+    "format": "FFMPEG_MP4",
+    "codec": "H264"
+  }
+}

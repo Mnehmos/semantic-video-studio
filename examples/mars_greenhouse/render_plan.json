@@ -1,0 +1,16 @@
+{
+  "render_id": "state_pack_mars_greenhouse_001",
+  "engine": "BLENDER_EEVEE_NEXT",
+  "resolution": {
+    "x": 960,
+    "y": 540,
+    "percentage": 100
+  },
+  "fps": 24,
+  "samples": 32,
+  "output": {
+    "path": "outputs/videos/state_pack_mars_greenhouse_001.mp4",
+    "format": "FFMPEG_MP4",
+    "codec": "H264"
+  }
+}

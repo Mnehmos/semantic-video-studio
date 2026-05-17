@@ -1,0 +1,57 @@
+{
+  "script_plan_id": "script_plan_state_pack_001_rover_monolith_drones",
+  "scene_id": "state_pack_001_rover_monolith_drones_scene",
+  "source_edit_plan_id": "edit_plan_state_pack_001_rover_monolith_drones",
+  "duration_seconds": 10.0,
+  "compiled_at_utc": "2026-05-16T16:54:25Z",
+  "lines": [
+    {
+      "line_id": "line_001",
+      "beat_id": "beat_001_establish",
+      "text": "A small rover crosses the violet desert as two drones circle overhead.",
+      "start_offset_seconds": 0.25,
+      "narration": {
+        "enabled": true,
+        "voice": "nova",
+        "emphasis": "neutral"
+      },
+      "caption": {
+        "enabled": true,
+        "position": "bottom_safe",
+        "max_lines": 2
+      }
+    },
+    {
+      "line_id": "line_002",
+      "beat_id": "beat_002_action_peak",
+      "text": "The rover advances toward the black monolith while the drones keep their orbit.",
+      "start_offset_seconds": 0.25,
+      "narration": {
+        "enabled": true,
+        "voice": "nova",
+        "emphasis": "neutral"
+      },
+      "caption": {
+        "enabled": true,
+        "position": "bottom_safe",
+        "max_lines": 2
+      }
+    },
+    {
+      "line_id": "line_003",
+      "beat_id": "beat_003_hold",
+      "text": "Engine and monolith silhouettes settle into the alien dusk.",
+      "start_offset_seconds": 0.25,
+      "narration": {
+        "enabled": true,
+        "voice": "nova",
+        "emphasis": "neutral"
+      },
+      "caption": {
+        "enabled": true,
+        "position": "bottom_safe",
+        "max_lines": 2
+      }
+    }
+  ]
+}

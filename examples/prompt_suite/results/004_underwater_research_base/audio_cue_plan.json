@@ -1,0 +1,28 @@
+{
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_004_underwater_research_base",
+  "scene_id": "state_pack_004_underwater_research_base_scene",
+  "duration_seconds": 12.0,
+  "sample_rate": 48000,
+  "compiled_at_utc": "2026-05-16T10:10:56Z",
+  "cues": [
+    {
+      "cue_id": "cue_001_low_tone",
+      "type": "audio.low_tone",
+      "start": 0.0,
+      "duration": 12.0,
+      "gain": 0.1,
+      "semantic_role": "underwater_ambience",
+      "frequency_hz": 110.0
+    },
+    {
+      "cue_id": "cue_002_pulse_tone",
+      "type": "audio.pulse_tone",
+      "start": 0.0,
+      "duration": 12.0,
+      "gain": 0.18,
+      "semantic_role": "base_pulse",
+      "frequency_hz": 220.0,
+      "pulse_hz": 0.8
+    }
+  ]
+}

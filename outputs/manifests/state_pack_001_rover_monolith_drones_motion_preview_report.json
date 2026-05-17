@@ -1,0 +1,284 @@
+{
+  "scene_id": "state_pack_001_rover_monolith_drones_scene",
+  "state_pack_id": "state_pack_001_rover_monolith_drones",
+  "motion_plan_id": "motion_plan_state_pack_001_rover_monolith_drones",
+  "rendered_at_utc": "2026-05-16T09:42:33Z",
+  "frames": [
+    {
+      "label": "start",
+      "frame": 19,
+      "path": "outputs/motion_previews/001_rover_monolith_drones_motion_start.png",
+      "size_bytes": 468692,
+      "state": {
+        "objects": {
+          "rover_001": {
+            "location": [
+              -4.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "monolith_001": {
+            "location": [
+              4.0,
+              0.0,
+              1.5
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              3.0
+            ]
+          },
+          "drone_001": {
+            "location": [
+              1.7634,
+              2.4271,
+              1.4
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "drone_002": {
+            "location": [
+              -1.7634,
+              -2.4271,
+              1.4
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "rover_001": 0.12,
+          "monolith_001": 0.2,
+          "drone_001": 0.0,
+          "drone_002": 0.0
+        }
+      }
+    },
+    {
+      "label": "mid",
+      "frame": 120,
+      "path": "outputs/motion_previews/001_rover_monolith_drones_motion_mid.png",
+      "size_bytes": 472302,
+      "state": {
+        "objects": {
+          "rover_001": {
+            "location": [
+              -4.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "monolith_001": {
+            "location": [
+              4.0,
+              0.0,
+              1.5
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              3.0
+            ]
+          },
+          "drone_001": {
+            "location": [
+              2.9959,
+              -0.157,
+              1.4
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "drone_002": {
+            "location": [
+              -2.9959,
+              0.157,
+              1.4
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "rover_001": 0.7933,
+          "monolith_001": 0.2,
+          "drone_001": 0.0,
+          "drone_002": 0.0
+        }
+      }
+    },
+    {
+      "label": "end",
+      "frame": 221,
+      "path": "outputs/motion_previews/001_rover_monolith_drones_motion_end.png",
+      "size_bytes": 485467,
+      "state": {
+        "objects": {
+          "rover_001": {
+            "location": [
+              -4.0,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "monolith_001": {
+            "location": [
+              4.0,
+              0.0,
+              1.5
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              3.0
+            ]
+          },
+          "drone_001": {
+            "location": [
+              1.5,
+              -2.5981,
+              1.4
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "drone_002": {
+            "location": [
+              -1.5,
+              2.5981,
+              1.4
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          }
+        },
+        "emissions": {
+          "rover_001": 1.4667,
+          "monolith_001": 0.2,
+          "drone_001": 0.0,
+          "drone_002": 0.0
+        }
+      }
+    }
+  ]
+}

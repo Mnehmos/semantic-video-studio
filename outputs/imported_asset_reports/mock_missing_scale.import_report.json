@@ -1,0 +1,21 @@
+{
+  "asset_id": "mock_missing_scale",
+  "status": "fail",
+  "stages": {
+    "import": {
+      "status": "pass"
+    },
+    "normalize": {
+      "status": "fail",
+      "detail": "[normalize] FAIL (DIMENSIONS_ZERO) rc=1",
+      "error_class": "DIMENSIONS_ZERO"
+    },
+    "validate": {},
+    "register": {}
+  },
+  "checked_at_utc": "2026-05-16T17:47:22Z",
+  "warnings": [],
+  "errors": [
+    "[normalize] FAIL (DIMENSIONS_ZERO) rc=1"
+  ]
+}

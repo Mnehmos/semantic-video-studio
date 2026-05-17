@@ -1,0 +1,83 @@
+{
+  "timeline_id": "state_pack_rover_monolith_drones_001_timeline",
+  "duration_seconds": 10.0,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_main_orbit_dolly",
+      "start": 0.0,
+      "end": 10.0,
+      "actions": [
+        {
+          "type": "camera.look_at",
+          "camera_id": "main_camera",
+          "target_object_id": "rover_001"
+        },
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [
+            8,
+            -8,
+            4
+          ],
+          "to": [
+            3.5,
+            -3.5,
+            2.0
+          ],
+          "look_at": "rover_001"
+        },
+        {
+          "type": "object.orbit",
+          "object_id": "drone_001",
+          "center": [
+            0,
+            0,
+            1.4
+          ],
+          "radius": 3.0,
+          "revolutions": 2.0,
+          "phase_degrees": 0.0,
+          "height_offset": 0.0,
+          "axis": "z"
+        },
+        {
+          "type": "object.orbit",
+          "object_id": "drone_002",
+          "center": [
+            0,
+            0,
+            1.4
+          ],
+          "radius": 3.0,
+          "revolutions": 2.0,
+          "phase_degrees": 180.0,
+          "height_offset": 0.0,
+          "axis": "z"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_rover_drive",
+      "start": 0.0,
+      "end": 10.0,
+      "actions": [
+        {
+          "type": "object.follow_path",
+          "object_id": "rover_001",
+          "from": [
+            -4,
+            0,
+            0
+          ],
+          "to": [
+            4.0,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

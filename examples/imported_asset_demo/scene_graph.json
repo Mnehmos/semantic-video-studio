@@ -1,0 +1,61 @@
+{
+  "scene_id": "imported_asset_demo_scene_001",
+  "duration_seconds": 6,
+  "environment": {
+    "type": "alien_desert",
+    "world_color": [0.02, 0.015, 0.04]
+  },
+  "objects": [
+    {
+      "object_id": "ground_001",
+      "asset_id": "alien_desert_ground_v001",
+      "transform": {
+        "location": [0, 0, 0],
+        "rotation": [0, 0, 0],
+        "scale": [1, 1, 1]
+      }
+    },
+    {
+      "object_id": "tower_001",
+      "asset_id": "imported_tower_v001",
+      "transform": {
+        "location": [0, 0, 0],
+        "rotation": [0, 0, 0],
+        "scale": [1, 1, 1]
+      }
+    },
+    {
+      "object_id": "moon_a",
+      "asset_id": "moon_proxy_v001",
+      "transform": {
+        "location": [3, -8, 6],
+        "rotation": [0, 0, 0],
+        "scale": [1.2, 1.2, 1.2]
+      }
+    }
+  ],
+  "cameras": [
+    {
+      "camera_id": "main_camera",
+      "location": [-5, -6, 3],
+      "look_at": "tower_001",
+      "lens_mm": 35
+    }
+  ],
+  "lights": [
+    {
+      "light_id": "key_light",
+      "type": "area",
+      "location": [0, -4, 6],
+      "energy": 500,
+      "color": [0.85, 0.78, 1.0]
+    },
+    {
+      "light_id": "rim_light",
+      "type": "sun",
+      "location": [10, 8, 8],
+      "energy": 2,
+      "color": [1.0, 0.65, 0.4]
+    }
+  ]
+}

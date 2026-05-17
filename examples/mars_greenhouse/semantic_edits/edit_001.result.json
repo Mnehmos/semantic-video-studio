@@ -1,0 +1,25 @@
+{
+  "patch_id": "patch_mars_001",
+  "result": "success",
+  "base_scene_hash": "3e4652f2e7dfd5f61dba7fd12390820d9f4aa15285cbbaa922f8e8b6e8e75729",
+  "variant_scene_hash": "250aeca7727ced3ee4429125232a3ecf9fddbc316f04c95c2157621e014b123b",
+  "variant_scene_id": "mars_greenhouse_scene_002_edit_001",
+  "variant_dir": "examples/mars_greenhouse_v002_edit_001",
+  "operations_count": 2,
+  "operations_applied": 2,
+  "errors": [],
+  "applied_at_utc": "2026-05-16T05:58:26Z",
+  "regen_report": {
+    "affected_planes": [
+      "scene_graph"
+    ],
+    "unchanged_planes": [
+      "asset_manifest",
+      "render_plan",
+      "timeline"
+    ],
+    "requires_rerender": true,
+    "requires_asset_regen": false,
+    "requires_timeline_regen": false
+  }
+}

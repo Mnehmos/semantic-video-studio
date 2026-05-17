@@ -1,0 +1,29 @@
+{
+  "state_pack_id": "state_pack_002_crystal_forest",
+  "source_brief_id": "brief_state_pack_002_crystal_forest",
+  "compiled_at_utc": "2026-05-16T07:09:08Z",
+  "files": {
+    "scene_graph": "examples/prompt_suite/results/002_crystal_forest/scene_graph.json",
+    "asset_manifest": "examples/prompt_suite/results/002_crystal_forest/asset_manifest.json",
+    "timeline": "examples/prompt_suite/results/002_crystal_forest/timeline.json",
+    "render_plan": "examples/prompt_suite/results/002_crystal_forest/render_plan.json"
+  },
+  "created_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "resolved_assets": [
+    {
+      "entity_id": "crystal_forest_001",
+      "asset_id": "crystal_forest_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "alien_moon_001",
+      "asset_id": "moon_proxy_v001",
+      "status": "approved"
+    }
+  ]
+}

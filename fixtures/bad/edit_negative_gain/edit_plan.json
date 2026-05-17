@@ -1,0 +1,17 @@
+{
+  "edit_plan_id": "edit_plan_bad_negative_gain",
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "source_shot_plan_id": "shot_plan_state_pack_005_floating_castle_storm",
+  "source_motion_plan_id": "motion_plan_state_pack_005_floating_castle_storm",
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_005_floating_castle_storm",
+  "duration_seconds": 12,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_001", "start": 0, "end": 12,
+      "purpose": "edit.hold",
+      "shot_id": "shot_001",
+      "motion_ids": [], "audio_cues": []
+    }
+  ]
+}

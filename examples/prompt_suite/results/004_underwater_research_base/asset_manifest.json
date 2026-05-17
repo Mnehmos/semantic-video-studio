@@ -1,0 +1,61 @@
+{
+  "assets": [
+    {
+      "asset_id": "research_base_proxy_v001",
+      "type": "structure.research_base",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_research_base",
+      "dimensions": {
+        "unit": "meters",
+        "width": 3.2,
+        "height": 1.8,
+        "depth": 3.2
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0.9
+        ],
+        "ground_contact": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "glow"
+      ]
+    },
+    {
+      "asset_id": "submersible_drone_proxy_v001",
+      "type": "vehicle.submersible_drone",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_submersible_drone",
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.1,
+        "height": 0.5,
+        "depth": 0.7
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "orbit_origin": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "orbit",
+        "hover"
+      ]
+    }
+  ]
+}

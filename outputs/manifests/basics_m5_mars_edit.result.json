@@ -1,0 +1,25 @@
+{
+  "patch_id": "basics_m5_mars_edit",
+  "result": "success",
+  "base_scene_hash": "3e4652f2e7dfd5f61dba7fd12390820d9f4aa15285cbbaa922f8e8b6e8e75729",
+  "variant_scene_hash": "e5f920602a6cb961c75294f8a3e05b3c73c4d68599a5793c421305994d0e9137",
+  "variant_scene_id": "mars_greenhouse_m5_basics_fork",
+  "variant_dir": "examples/mars_greenhouse_m5_basics_fork",
+  "operations_count": 2,
+  "operations_applied": 2,
+  "errors": [],
+  "applied_at_utc": "2026-05-16T18:08:38Z",
+  "regen_report": {
+    "affected_planes": [
+      "scene_graph"
+    ],
+    "unchanged_planes": [
+      "asset_manifest",
+      "render_plan",
+      "timeline"
+    ],
+    "requires_rerender": true,
+    "requires_asset_regen": false,
+    "requires_timeline_regen": false
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "timeline_id": "state_pack_mars_greenhouse_001_timeline",
+  "duration_seconds": 12.0,
+  "fps": 24,
+  "beats": [
+    {
+      "beat_id": "beat_main_orbit_dolly",
+      "start": 0.0,
+      "end": 12.0,
+      "actions": [
+        {
+          "type": "camera.look_at",
+          "camera_id": "main_camera",
+          "target_object_id": "greenhouse_001"
+        },
+        {
+          "type": "camera.dolly",
+          "camera_id": "main_camera",
+          "from": [
+            8,
+            -8,
+            4
+          ],
+          "to": [
+            3.5,
+            -3.5,
+            2.0
+          ],
+          "look_at": "greenhouse_001"
+        },
+        {
+          "type": "object.orbit",
+          "object_id": "drone_001",
+          "center": [
+            0,
+            0,
+            1.4
+          ],
+          "radius": 3.0,
+          "revolutions": 2.0,
+          "phase_degrees": 0.0,
+          "height_offset": 0.0,
+          "axis": "z"
+        },
+        {
+          "type": "object.orbit",
+          "object_id": "drone_002",
+          "center": [
+            0,
+            0,
+            1.4
+          ],
+          "radius": 3.0,
+          "revolutions": 2.0,
+          "phase_degrees": 120.0,
+          "height_offset": 0.0,
+          "axis": "z"
+        },
+        {
+          "type": "object.orbit",
+          "object_id": "drone_003",
+          "center": [
+            0,
+            0,
+            1.4
+          ],
+          "radius": 3.0,
+          "revolutions": 2.0,
+          "phase_degrees": 240.0,
+          "height_offset": 0.0,
+          "axis": "z"
+        }
+      ]
+    },
+    {
+      "beat_id": "beat_greenhouse_growth",
+      "start": 1.0,
+      "end": 8.0,
+      "actions": [
+        {
+          "type": "object.scale_animate",
+          "object_id": "greenhouse_001",
+          "from": [
+            0.05,
+            0.05,
+            0.05
+          ],
+          "to": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ]
+}

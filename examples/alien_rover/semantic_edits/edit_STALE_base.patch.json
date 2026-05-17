@@ -1,0 +1,14 @@
+{
+  "patch_id": "patch_stale_base",
+  "source_request": "Intentional stale base_scene_hash for Test 2.",
+  "base_scene_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "target_scene_id": "alien_rover_scene_001",
+  "operations": [
+    {
+      "op": "replace",
+      "path": "/objects/rover_001/transform/location",
+      "from": [-4, 0, 0],
+      "to": [-3, 0, 0]
+    }
+  ]
+}

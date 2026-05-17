@@ -1,0 +1,83 @@
+{
+  "assets": [
+    {
+      "asset_id": "orbital_station_proxy_v001",
+      "type": "structure.orbital_station",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_orbital_station",
+      "dimensions": {
+        "unit": "meters",
+        "width": 3.4,
+        "height": 1.6,
+        "depth": 3.4
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "ring": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "glow"
+      ]
+    },
+    {
+      "asset_id": "planet_proxy_v001",
+      "type": "celestial.planet",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_planet",
+      "dimensions": {
+        "unit": "meters",
+        "width": 5.0,
+        "height": 5.0,
+        "depth": 5.0
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "glow"
+      ]
+    },
+    {
+      "asset_id": "solar_panel_proxy_v001",
+      "type": "component.solar_panel",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_solar_panel",
+      "dimensions": {
+        "unit": "meters",
+        "width": 2.4,
+        "height": 0.1,
+        "depth": 1.2
+      },
+      "anchors": {
+        "camera_focus": [
+          0,
+          0,
+          0
+        ],
+        "hinge": [
+          -1.2,
+          0,
+          0
+        ]
+      },
+      "capabilities": [
+        "glow"
+      ]
+    }
+  ]
+}

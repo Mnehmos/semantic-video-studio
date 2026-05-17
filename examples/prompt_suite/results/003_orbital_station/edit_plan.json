@@ -1,0 +1,57 @@
+{
+  "edit_plan_id": "edit_plan_state_pack_003_orbital_station",
+  "scene_id": "state_pack_003_orbital_station_scene",
+  "source_shot_plan_id": "shot_plan_state_pack_003_orbital_station",
+  "source_motion_plan_id": "motion_plan_state_pack_003_orbital_station",
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_003_orbital_station",
+  "duration_seconds": 10.0,
+  "fps": 24,
+  "compiled_at_utc": "2026-05-16T10:10:55Z",
+  "beats": [
+    {
+      "beat_id": "beat_001_establish",
+      "start": 0.0,
+      "end": 2.0,
+      "purpose": "edit.establish",
+      "motion_ids": [
+        "m001_rotate_display_orbital_station_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "station rotates in view"
+    },
+    {
+      "beat_id": "beat_002_action_peak",
+      "start": 2.0,
+      "end": 6.0,
+      "purpose": "edit.action_peak",
+      "motion_ids": [
+        "m001_rotate_display_orbital_station_001",
+        "m002_unfold_reveal_solar_panel_001",
+        "m003_unfold_reveal_solar_panel_002"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone",
+        "cue_002_pulse_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "solar panels unfold"
+    },
+    {
+      "beat_id": "beat_003_hold",
+      "start": 6.0,
+      "end": 10.0,
+      "purpose": "edit.hold",
+      "motion_ids": [
+        "m001_rotate_display_orbital_station_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "hold with deployed panels"
+    }
+  ]
+}

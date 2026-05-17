@@ -1,0 +1,128 @@
+{
+  "scene_id": "state_pack_003_orbital_station_scene",
+  "state_pack_id": "state_pack_003_orbital_station",
+  "shot_plan_id": "shot_plan_state_pack_003_orbital_station",
+  "rendered_at_utc": "2026-05-16T09:23:23Z",
+  "render_plan_applied": {
+    "engine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      960,
+      540
+    ],
+    "fps": 24
+  },
+  "frames": [
+    {
+      "label": "start",
+      "frame": 24,
+      "t_seconds": 0.9583,
+      "path": "outputs/previews/state_pack_003_orbital_station_start.png",
+      "size_bytes": 487681,
+      "shot_id": "shot_001",
+      "shot_type": "hero_reveal",
+      "camera_location": [
+        7.0285,
+        -7.0285,
+        6.6178
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "orbital_station_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 10.5778,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3309
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          23.441,
+          26.648,
+          43.417
+        ],
+        "stddev": 30.076,
+        "nonbg_ratio": 0.1242
+      }
+    },
+    {
+      "label": "mid",
+      "frame": 120,
+      "t_seconds": 4.9583,
+      "path": "outputs/previews/state_pack_003_orbital_station_mid.png",
+      "size_bytes": 487681,
+      "shot_id": "shot_001",
+      "shot_type": "hero_reveal",
+      "camera_location": [
+        7.0285,
+        -7.0285,
+        6.6178
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "orbital_station_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 10.5778,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3309
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          23.441,
+          26.648,
+          43.417
+        ],
+        "stddev": 30.076,
+        "nonbg_ratio": 0.1242
+      }
+    },
+    {
+      "label": "end",
+      "frame": 216,
+      "t_seconds": 8.9583,
+      "path": "outputs/previews/state_pack_003_orbital_station_end.png",
+      "size_bytes": 487681,
+      "shot_id": "shot_001",
+      "shot_type": "hero_reveal",
+      "camera_location": [
+        7.0285,
+        -7.0285,
+        6.6178
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "orbital_station_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 10.5778,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3309
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          23.441,
+          26.648,
+          43.417
+        ],
+        "stddev": 30.076,
+        "nonbg_ratio": 0.1242
+      }
+    }
+  ],
+  "contact_sheet": "outputs/contact_sheets/state_pack_003_orbital_station_contact.jpg"
+}

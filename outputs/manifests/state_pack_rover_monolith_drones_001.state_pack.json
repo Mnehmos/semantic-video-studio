@@ -1,0 +1,34 @@
+{
+  "state_pack_id": "state_pack_rover_monolith_drones_001",
+  "source_brief_id": "brief_state_pack_rover_monolith_drones_001",
+  "compiled_at_utc": "2026-05-16T06:38:28Z",
+  "files": {
+    "scene_graph": "examples/rover_monolith_drones/scene_graph.json",
+    "asset_manifest": "examples/rover_monolith_drones/asset_manifest.json",
+    "timeline": "examples/rover_monolith_drones/timeline.json",
+    "render_plan": "examples/rover_monolith_drones/render_plan.json"
+  },
+  "created_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "resolved_assets": [
+    {
+      "entity_id": "rover_001",
+      "asset_id": "rover_proxy_v002",
+      "status": "approved"
+    },
+    {
+      "entity_id": "monolith_001",
+      "asset_id": "black_monolith_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "drone_001",
+      "asset_id": "drone_proxy_v001",
+      "status": "approved"
+    }
+  ]
+}

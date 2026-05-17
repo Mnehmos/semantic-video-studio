@@ -1,0 +1,15 @@
+{
+  "patch_id": "fixture_stale_patch",
+  "source_request": "Intentional stale base_scene_hash — patch must be rejected.",
+  "base_scene_hash": "deadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeefdeadbeef",
+  "target_scene_id": "alien_rover_scene_001",
+  "operations": [
+    {
+      "op": "replace",
+      "path": "/objects/rover_001/transform/location",
+      "from": [-4, 0, 0],
+      "to": [-3, 0, 0],
+      "reason": "fixture only — should never apply"
+    }
+  ]
+}

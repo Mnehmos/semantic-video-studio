@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/visual_qa.schema.json",
+  "title": "VisualQAReport",
+  "description": "Structural quality report for a rendered preview. Catches obvious failures (camera inside target, target not in frame, empty pixels) without AI vision.",
+  "type": "object",
+  "required": ["scene_id", "status", "checks"],
+  "additionalProperties": false,
+  "properties": {
+    "scene_id":         { "type": "string" },
+    "preview_report":   { "type": "string" },
+    "shot_plan":        { "type": "string" },
+    "status":           { "enum": ["pass", "fail"] },
+    "checked_at_utc":   { "type": "string" },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["check", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "check":              { "type": "string" },
+          "status":             { "enum": ["pass", "fail", "warn"] },
+          "target_object_id":   { "type": "string" },
+          "file":               { "type": "string" },
+          "frame_label":        { "type": "string" },
+          "detail":             { "type": "string" },
+          "error_class":        { "enum": ["CAMERA_TARGET_NOT_VISIBLE", "CAMERA_INSIDE_TARGET", "PREVIEW_EMPTY", "TARGET_TOO_SMALL", "TARGET_MISSING", "CAMERA_MISSING", "FILE_MISSING", "ENV_REVEAL_NO_ENV", "OTHER"] }
+        }
+      }
+    },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "errors":   { "type": "array", "items": { "type": "string" } }
+  }
+}

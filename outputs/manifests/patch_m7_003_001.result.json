@@ -1,0 +1,25 @@
+{
+  "patch_id": "patch_m7_003_001",
+  "result": "success",
+  "base_scene_hash": "09976635ed7d14ab4b663de1d6a23a939c142855aff3ecb06759a29766028622",
+  "variant_scene_hash": "b55de3d23481b1d8c5ec1ceb2187442b5b39eff6b99c439d99f338b81a1eb454",
+  "variant_scene_id": "scene_003_edit_001",
+  "variant_dir": "examples/prompt_suite/results/003_orbital_station_edit_001",
+  "operations_count": 2,
+  "operations_applied": 2,
+  "errors": [],
+  "applied_at_utc": "2026-05-16T07:11:51Z",
+  "regen_report": {
+    "affected_planes": [
+      "scene_graph"
+    ],
+    "unchanged_planes": [
+      "asset_manifest",
+      "render_plan",
+      "timeline"
+    ],
+    "requires_rerender": true,
+    "requires_asset_regen": false,
+    "requires_timeline_regen": false
+  }
+}

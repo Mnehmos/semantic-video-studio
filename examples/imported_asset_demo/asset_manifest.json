@@ -1,0 +1,69 @@
+{
+  "assets": [
+    {
+      "asset_id": "alien_desert_ground_v001",
+      "type": "environment.ground_plane",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_ground",
+      "dimensions": {
+        "unit": "meters",
+        "width": 80,
+        "height": 0.05,
+        "depth": 80
+      },
+      "anchors": {
+        "origin": [0, 0, 0]
+      },
+      "capabilities": [
+        "glow"
+      ]
+    },
+    {
+      "asset_id": "imported_tower_v001",
+      "type": "structure.castle_tower",
+      "version": 1,
+      "source_method": "external_mesh",
+      "generator": "load_normalized_blend",
+      "paths": {
+        "raw": "assets/imports/raw/imported_tower_v001.blend",
+        "normalized_blend": "assets/imports/normalized/imported_tower_v001.blend",
+        "preview": "assets/previews/imported/imported_tower_v001.png"
+      },
+      "dimensions": {
+        "unit": "meters",
+        "width": 2.8,
+        "height": 1.0,
+        "depth": 2.8
+      },
+      "anchors": {
+        "camera_focus": [0, 0, 0.5],
+        "ground_contact": [0, 0, 0],
+        "label_anchor": [0, 0, 1.2]
+      },
+      "capabilities": [
+        "static.display"
+      ]
+    },
+    {
+      "asset_id": "moon_proxy_v001",
+      "type": "celestial.moon",
+      "version": 1,
+      "source_method": "procedural_blender",
+      "generator": "primitive_sphere",
+      "dimensions": {
+        "unit": "meters",
+        "width": 1.5,
+        "height": 1.5,
+        "depth": 1.5
+      },
+      "anchors": {
+        "camera_focus": [0, 0, 0]
+      },
+      "capabilities": [
+        "rise",
+        "glow"
+      ]
+    }
+  ]
+}

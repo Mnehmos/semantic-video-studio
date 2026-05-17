@@ -1,0 +1,239 @@
+{
+  "scene_id": "state_pack_005_floating_castle_storm_scene",
+  "state_pack_id": "state_pack_005_floating_castle_storm",
+  "motion_plan_id": "motion_plan_state_pack_005_floating_castle_storm",
+  "rendered_at_utc": "2026-05-16T09:42:53Z",
+  "frames": [
+    {
+      "label": "start",
+      "frame": 23,
+      "path": "outputs/motion_previews/005_floating_castle_storm_motion_start.png",
+      "size_bytes": 463499,
+      "state": {
+        "objects": {
+          "floating_castle_001": {
+            "location": [
+              0.0,
+              0.0,
+              5.3277
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "storm_clouds_001": {
+            "location": [
+              0.1528,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "lightning_001": {
+            "location": [
+              -6.0,
+              4.0,
+              1.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          },
+          "flash_light": {
+            "energy": 1250.0
+          }
+        },
+        "emissions": {
+          "floating_castle_001": 0.0,
+          "storm_clouds_001": 0.0,
+          "lightning_001": 0.5
+        }
+      }
+    },
+    {
+      "label": "mid",
+      "frame": 144,
+      "path": "outputs/motion_previews/005_floating_castle_storm_motion_mid.png",
+      "size_bytes": 468796,
+      "state": {
+        "objects": {
+          "floating_castle_001": {
+            "location": [
+              0.0,
+              0.0,
+              4.9826
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "storm_clouds_001": {
+            "location": [
+              0.9931,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "lightning_001": {
+            "location": [
+              -6.0,
+              4.0,
+              1.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          },
+          "flash_light": {
+            "energy": 1086.8423
+          }
+        },
+        "emissions": {
+          "floating_castle_001": 0.0,
+          "storm_clouds_001": 0.0,
+          "lightning_001": 6.1901
+        }
+      }
+    },
+    {
+      "label": "end",
+      "frame": 265,
+      "path": "outputs/motion_previews/005_floating_castle_storm_motion_end.png",
+      "size_bytes": 477885,
+      "state": {
+        "objects": {
+          "floating_castle_001": {
+            "location": [
+              0.0,
+              0.0,
+              4.6536
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "storm_clouds_001": {
+            "location": [
+              1.8333,
+              0.0,
+              0.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          "lightning_001": {
+            "location": [
+              -6.0,
+              4.0,
+              1.0
+            ],
+            "rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "lights": {
+          "key_light": {
+            "energy": 600.0
+          },
+          "rim_light": {
+            "energy": 1.5
+          },
+          "flash_light": {
+            "energy": 1250.0
+          }
+        },
+        "emissions": {
+          "floating_castle_001": 0.0,
+          "storm_clouds_001": 0.0,
+          "lightning_001": 12.0
+        }
+      }
+    }
+  ]
+}

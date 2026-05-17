@@ -1,0 +1,28 @@
+{
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_003_orbital_station",
+  "scene_id": "state_pack_003_orbital_station_scene",
+  "duration_seconds": 10.0,
+  "sample_rate": 48000,
+  "compiled_at_utc": "2026-05-16T10:10:55Z",
+  "cues": [
+    {
+      "cue_id": "cue_001_low_tone",
+      "type": "audio.low_tone",
+      "start": 0.0,
+      "duration": 10.0,
+      "gain": 0.1,
+      "semantic_role": "atmosphere",
+      "frequency_hz": 120.0
+    },
+    {
+      "cue_id": "cue_002_pulse_tone",
+      "type": "audio.pulse_tone",
+      "start": 2.0,
+      "duration": 4.0,
+      "gain": 0.2,
+      "semantic_role": "panel_deploy",
+      "frequency_hz": 300.0,
+      "pulse_hz": 3.0
+    }
+  ]
+}

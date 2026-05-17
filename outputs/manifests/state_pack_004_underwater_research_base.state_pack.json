@@ -1,0 +1,29 @@
+{
+  "state_pack_id": "state_pack_004_underwater_research_base",
+  "source_brief_id": "brief_state_pack_004_underwater_research_base",
+  "compiled_at_utc": "2026-05-16T07:09:20Z",
+  "files": {
+    "scene_graph": "examples/prompt_suite/results/004_underwater_research_base/scene_graph.json",
+    "asset_manifest": "examples/prompt_suite/results/004_underwater_research_base/asset_manifest.json",
+    "timeline": "examples/prompt_suite/results/004_underwater_research_base/timeline.json",
+    "render_plan": "examples/prompt_suite/results/004_underwater_research_base/render_plan.json"
+  },
+  "created_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "resolved_assets": [
+    {
+      "entity_id": "submersible_drone_001",
+      "asset_id": "submersible_drone_proxy_v001",
+      "status": "approved"
+    },
+    {
+      "entity_id": "research_base_001",
+      "asset_id": "research_base_proxy_v001",
+      "status": "approved"
+    }
+  ]
+}

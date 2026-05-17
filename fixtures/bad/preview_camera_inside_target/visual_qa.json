@@ -1,0 +1,52 @@
+{
+  "scene_id": "fixture_camera_inside_target",
+  "preview_report": "fixtures/bad/preview_camera_inside_target/preview_report.json",
+  "shot_plan": "",
+  "status": "fail",
+  "checked_at_utc": "2026-05-16T09:23:44Z",
+  "checks": [
+    {
+      "check": "file_exists",
+      "status": "pass",
+      "file": "fixtures/bad/preview_camera_inside_target/synthetic_preview.png",
+      "frame_label": "mid"
+    },
+    {
+      "check": "preview_not_tiny",
+      "status": "pass",
+      "file": "fixtures/bad/preview_camera_inside_target/synthetic_preview.png",
+      "frame_label": "mid"
+    },
+    {
+      "check": "preview_not_uniform",
+      "status": "pass",
+      "file": "fixtures/bad/preview_camera_inside_target/synthetic_preview.png",
+      "frame_label": "mid",
+      "detail": "stddev=70.0 nonbg_ratio=0.6"
+    },
+    {
+      "check": "camera_not_inside_target",
+      "status": "fail",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "mid",
+      "error_class": "CAMERA_INSIDE_TARGET",
+      "detail": "depth=0.05 below 0.2m"
+    },
+    {
+      "check": "target_visible",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "mid"
+    },
+    {
+      "check": "target_screen_size",
+      "status": "pass",
+      "target_object_id": "floating_castle_001",
+      "frame_label": "mid"
+    }
+  ],
+  "warnings": [],
+  "errors": [
+    "mid: camera inside or extremely close to floating_castle_001"
+  ]
+}

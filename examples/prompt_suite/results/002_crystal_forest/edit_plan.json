@@ -1,0 +1,52 @@
+{
+  "edit_plan_id": "edit_plan_state_pack_002_crystal_forest",
+  "scene_id": "state_pack_002_crystal_forest_scene",
+  "source_shot_plan_id": "shot_plan_state_pack_002_crystal_forest",
+  "source_motion_plan_id": "motion_plan_state_pack_002_crystal_forest",
+  "audio_cue_plan_id": "audio_cue_plan_state_pack_002_crystal_forest",
+  "duration_seconds": 12.0,
+  "fps": 24,
+  "compiled_at_utc": "2026-05-16T10:10:54Z",
+  "beats": [
+    {
+      "beat_id": "beat_001_establish",
+      "start": 0.0,
+      "end": 1.0,
+      "purpose": "edit.establish",
+      "motion_ids": [],
+      "audio_cues": [
+        "cue_001_low_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "set the scene before growth begins"
+    },
+    {
+      "beat_id": "beat_002_action_peak",
+      "start": 1.0,
+      "end": 8.0,
+      "purpose": "edit.action_peak",
+      "motion_ids": [
+        "m001_growth_reveal_crystal_forest_001",
+        "m002_energy_glow_crystal_forest_001"
+      ],
+      "audio_cues": [
+        "cue_001_low_tone",
+        "cue_002_rise_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "growth swells and crystals/greenhouse take shape"
+    },
+    {
+      "beat_id": "beat_003_hold",
+      "start": 8.0,
+      "end": 12.0,
+      "purpose": "edit.hold",
+      "motion_ids": [],
+      "audio_cues": [
+        "cue_001_low_tone"
+      ],
+      "shot_id": "shot_001",
+      "rationale": "hold on the fully grown form"
+    }
+  ]
+}

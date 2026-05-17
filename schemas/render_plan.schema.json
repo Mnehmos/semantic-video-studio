@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/render_plan.schema.json",
+  "title": "RenderPlan",
+  "description": "How to render: engine, resolution, output, samples.",
+  "type": "object",
+  "required": ["render_id", "engine", "resolution", "fps", "output"],
+  "additionalProperties": false,
+  "properties": {
+    "render_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "engine":    { "enum": ["BLENDER_EEVEE", "BLENDER_EEVEE_NEXT", "CYCLES", "BLENDER_WORKBENCH"] },
+    "resolution": {
+      "type": "object",
+      "required": ["x", "y"],
+      "additionalProperties": false,
+      "properties": {
+        "x": { "type": "integer", "minimum": 16 },
+        "y": { "type": "integer", "minimum": 16 },
+        "percentage": { "type": "integer", "minimum": 1, "maximum": 100 }
+      }
+    },
+    "fps": { "type": "integer", "minimum": 1, "maximum": 240 },
+    "samples": { "type": "integer", "minimum": 1, "maximum": 4096 },
+    "output": {
+      "type": "object",
+      "required": ["path", "format"],
+      "additionalProperties": false,
+      "properties": {
+        "path":   { "type": "string", "minLength": 1 },
+        "format": { "enum": ["FFMPEG_MP4", "PNG_SEQUENCE"] },
+        "codec":  { "type": "string" }
+      }
+    }
+  }
+}

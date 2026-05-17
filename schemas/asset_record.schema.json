@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/asset_record.schema.json",
+  "title": "AssetRecord",
+  "description": "Durable record for one reusable asset in the backlot. Independent of any single example.",
+  "type": "object",
+  "required": ["asset_id", "name", "type", "version", "status", "source_method", "interfaces", "capabilities", "anchors", "provenance"],
+  "additionalProperties": false,
+  "properties": {
+    "asset_id":      { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "name":          { "type": "string", "minLength": 1 },
+    "type":          { "type": "string", "pattern": "^[a-z0-9_.]+$" },
+    "version":       { "type": "integer", "minimum": 1 },
+    "status":        { "enum": ["approved", "candidate", "deprecated", "draft", "failed"] },
+    "source_method": { "enum": ["procedural_blender", "imported_glb", "imported_fbx", "external_t23d", "polyhaven_hdri", "external_mesh", "manual_import", "hyper3d_rodin", "sketchfab", "polyhaven_model"] },
+    "generator":     { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "style_tags":    { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "description":   { "type": "string" },
+    "interfaces":    { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9_.]+\\.v[0-9]+$" }, "minItems": 1, "uniqueItems": true },
+    "capabilities":  { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9_.]+$" }, "minItems": 1, "uniqueItems": true },
+    "dimensions":    {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "unit":   { "enum": ["meters", "centimeters"] },
+        "width":  { "type": "number", "exclusiveMinimum": 0 },
+        "height": { "type": "number", "exclusiveMinimum": 0 },
+        "depth":  { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "anchors":      { "type": "object", "minProperties": 1, "additionalProperties": { "$ref": "#/$defs/vec3" } },
+    "orientation":  {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "forward_axis": { "enum": ["+X", "-X", "+Y", "-Y", "+Z", "-Z"] },
+        "up_axis":      { "enum": ["+X", "-X", "+Y", "-Y", "+Z", "-Z"] },
+        "inferred":     { "type": "boolean" }
+      }
+    },
+    "paths": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "blend":            { "type": "string" },
+        "preview":          { "type": "string" },
+        "environment":      { "type": "string" },
+        "raw":              { "type": "string" },
+        "normalized_blend": { "type": "string" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["provider"],
+      "properties": {
+        "provider":    { "enum": ["manual_import", "external_mesh", "hyper3d_rodin", "sketchfab", "polyhaven_model"] },
+        "raw_path":    { "type": "string" },
+        "license":     { "type": "string" },
+        "source_url":  { "type": ["string", "null"] },
+        "external_id": { "type": "string" }
+      }
+    },
+    "placement": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "floating": { "type": "boolean" },
+        "reason":   { "type": "string" }
+      }
+    },
+    "normalization": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "origin_set":        { "type": "boolean" },
+        "scale_applied":     { "type": "boolean" },
+        "bounds_computed":   { "type": "boolean" },
+        "materials_checked": { "type": "boolean" },
+        "preview_rendered":  { "type": "boolean" }
+      }
+    },
+    "provenance": {
+      "type": "object", "additionalProperties": false, "required": ["created_by", "created_at"],
+      "properties": {
+        "created_by":   { "type": "string" },
+        "created_from": { "type": "string" },
+        "created_at":   { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 3,
+      "maxItems": 3
+    }
+  }
+}

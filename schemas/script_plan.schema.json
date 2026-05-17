@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "semantic-video-studio/schemas/script_plan.schema.json",
+  "title": "ScriptPlan",
+  "description": "Authored language layer: lines of narration/caption text bound to specific edit beats. Source of truth for narration_plan + caption_plan, both of which are derived projections.",
+  "type": "object",
+  "required": ["script_plan_id", "scene_id", "duration_seconds", "lines"],
+  "additionalProperties": false,
+  "properties": {
+    "script_plan_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "scene_id":       { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "source_edit_plan_id": { "type": "string" },
+    "duration_seconds": { "type": "number", "exclusiveMinimum": 0 },
+    "compiled_at_utc": { "type": "string" },
+    "lines": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/line" }
+    }
+  },
+  "$defs": {
+    "line": {
+      "type": "object",
+      "required": ["line_id", "beat_id", "text"],
+      "additionalProperties": false,
+      "properties": {
+        "line_id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "beat_id": { "type": "string" },
+        "text":    { "type": "string", "minLength": 1, "maxLength": 240 },
+        "start_offset_seconds": { "type": "number", "minimum": 0 },
+        "narration": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled":  { "type": "boolean" },
+            "voice":    { "type": "string" },
+            "emphasis": { "enum": ["calm", "neutral", "urgent", "wonder"] }
+          }
+        },
+        "caption": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled":      { "type": "boolean" },
+            "position":     { "enum": ["top_safe", "center", "bottom_safe"] },
+            "max_lines":    { "type": "integer", "minimum": 1, "maximum": 4 },
+            "duration_seconds": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+# --------------------------------------------------------------------------
+# Semantic Video Studio — .gitignore
+# --------------------------------------------------------------------------
+
+# Secrets / local env
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# OS junk
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# --------------------------------------------------------------------------
+# Generated outputs (regenerable from state packs)
+# --------------------------------------------------------------------------
+# Frame sequences re-rendered every build (always-ignore)
+outputs/videos/_frames_*/
+
+# Large render artifacts — regenerable from state + render scripts.
+# Tracked subdirs (manifests, logs, basics reports, imported_asset_reports)
+# are exempted below.
+outputs/videos/
+outputs/audio/
+outputs/narration/
+outputs/previews/
+outputs/contact_sheets/
+outputs/motion_previews/
+outputs/captions/
+outputs/blends/
+outputs/caption_reports/
+outputs/edit_reports/
+outputs/motion_reports/
+outputs/script_reports/
+outputs/prompt_suite/
+outputs/asset_match_tests/
+
+# Logs and scratch
+*.log
+*.tmp
+*.bak

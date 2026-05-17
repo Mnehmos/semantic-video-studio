@@ -1,0 +1,14 @@
+{
+  "motion_plan_id": "motion_plan_oob",
+  "scene_id": "alien_rover_scene_001",
+  "duration_seconds": 10,
+  "motions": [
+    {
+      "motion_id": "m001_oob",
+      "type": "motion.float_drift",
+      "target_object_id": "rover_001",
+      "start": 0,
+      "end": 99
+    }
+  ]
+}

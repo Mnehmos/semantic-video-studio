@@ -1,0 +1,31 @@
+{
+  "scene_id": "fixture_camera_not_visible",
+  "state_pack_id": "fixture_camera_not_visible",
+  "shot_plan_id": "fixture_shot_plan_not_visible",
+  "rendered_at_utc": "2026-05-16T00:00:00Z",
+  "render_plan_applied": {"engine": "BLENDER_EEVEE", "resolution": [960, 540], "fps": 24},
+  "frames": [
+    {
+      "label": "mid",
+      "frame": 60,
+      "t_seconds": 2.45,
+      "path": "fixtures/bad/preview_camera_not_visible/synthetic_preview.png",
+      "size_bytes": 999999,
+      "shot_id": "shot_001",
+      "shot_type": "hero_reveal",
+      "camera_location": [10.0, 10.0, 10.0],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "rover_001",
+          "ndc": [1.85, 0.5],
+          "depth": -3.5,
+          "in_front": false,
+          "in_frame": false,
+          "screen_size_estimate": 0.0
+        }
+      ],
+      "image_stats": {"mean_rgb": [18.0, 18.0, 22.0], "stddev": 30.0, "nonbg_ratio": 0.2}
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "patch_id": "basics_m5_happy_001",
+  "result": "success",
+  "base_scene_hash": "9229869d4561a7e48da523157137d5906e8cc5f3a676ce76b46dce16513eba71",
+  "variant_scene_hash": "0666741cd5bc2781589eb6c39f7cef29d23c48b811a22c9457800f711f585370",
+  "variant_scene_id": "alien_rover_scene_m5_basics_happy",
+  "variant_dir": "examples/alien_rover_m5_basics_patch_happy",
+  "operations_count": 2,
+  "operations_applied": 2,
+  "errors": [],
+  "applied_at_utc": "2026-05-16T17:59:45Z",
+  "regen_report": {
+    "affected_planes": [
+      "scene_graph"
+    ],
+    "unchanged_planes": [
+      "asset_manifest",
+      "render_plan",
+      "timeline"
+    ],
+    "requires_rerender": true,
+    "requires_asset_regen": false,
+    "requires_timeline_regen": false
+  }
+}

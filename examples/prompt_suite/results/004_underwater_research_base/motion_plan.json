@@ -1,0 +1,43 @@
+{
+  "motion_plan_id": "motion_plan_state_pack_004_underwater_research_base",
+  "scene_id": "state_pack_004_underwater_research_base_scene",
+  "duration_seconds": 12.0,
+  "compiled_at_utc": "2026-05-16T09:42:43Z",
+  "motions": [
+    {
+      "motion_id": "m001_orbit_showcase_submersible_drone_001",
+      "type": "motion.orbit_showcase",
+      "target_object_id": "submersible_drone_001",
+      "start": 0.0,
+      "end": 12.0,
+      "params": {
+        "center": [
+          0,
+          0,
+          1.6
+        ],
+        "radius": 3.5,
+        "revolutions": 1.5,
+        "axis": "z",
+        "extra_target_ids": [
+          "submersible_drone_001",
+          "submersible_drone_002"
+        ]
+      },
+      "rationale": "submersible drones circle the dome"
+    },
+    {
+      "motion_id": "m002_light_pulse_pulse_light",
+      "type": "effect.light_pulse",
+      "target_object_id": "pulse_light",
+      "start": 0.0,
+      "end": 12.0,
+      "params": {
+        "base_energy": 80.0,
+        "peak_energy": 500.0,
+        "frequency_hz": 0.8
+      },
+      "rationale": "base lights pulse rhythmically"
+    }
+  ]
+}

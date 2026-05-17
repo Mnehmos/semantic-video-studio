@@ -1,0 +1,27 @@
+{
+  "shot_plan_id": "shot_plan_state_pack_001_rover_monolith_drones",
+  "scene_id": "state_pack_001_rover_monolith_drones_scene",
+  "source_brief_id": "brief_state_pack_001_rover_monolith_drones",
+  "duration_seconds": 10.0,
+  "compiled_at_utc": "2026-05-16T09:22:46Z",
+  "shots": [
+    {
+      "shot_id": "shot_001",
+      "type": "relationship_reveal",
+      "target_object_ids": [
+        "rover_001",
+        "monolith_001"
+      ],
+      "start": 0.0,
+      "end": 10.0,
+      "framing": {
+        "mode": "fit_group",
+        "screen_coverage": 0.55,
+        "safe_margin_percent": 12,
+        "azimuth_degrees": -55.0,
+        "elevation_degrees": 18.0
+      },
+      "rationale": "rover_001 and monolith_001 share the frame"
+    }
+  ]
+}

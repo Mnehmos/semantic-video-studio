@@ -1,0 +1,128 @@
+{
+  "scene_id": "state_pack_002_crystal_forest_scene",
+  "state_pack_id": "state_pack_002_crystal_forest",
+  "shot_plan_id": "shot_plan_state_pack_002_crystal_forest",
+  "rendered_at_utc": "2026-05-16T09:23:10Z",
+  "render_plan_applied": {
+    "engine": "BLENDER_EEVEE_NEXT",
+    "resolution": [
+      960,
+      540
+    ],
+    "fps": 24
+  },
+  "frames": [
+    {
+      "label": "start",
+      "frame": 29,
+      "t_seconds": 1.1667,
+      "path": "outputs/previews/state_pack_002_crystal_forest_start.png",
+      "size_bytes": 464297,
+      "shot_id": "shot_001",
+      "shot_type": "growth_reveal",
+      "camera_location": [
+        1.2081,
+        -1.7253,
+        0.851
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "crystal_forest_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 2.2716,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3522
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          27.351,
+          29.689,
+          49.054
+        ],
+        "stddev": 38.962,
+        "nonbg_ratio": 0.115
+      }
+    },
+    {
+      "label": "mid",
+      "frame": 144,
+      "t_seconds": 5.9583,
+      "path": "outputs/previews/state_pack_002_crystal_forest_mid.png",
+      "size_bytes": 464297,
+      "shot_id": "shot_001",
+      "shot_type": "growth_reveal",
+      "camera_location": [
+        1.2081,
+        -1.7253,
+        0.851
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "crystal_forest_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 2.2716,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3522
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          27.351,
+          29.689,
+          49.054
+        ],
+        "stddev": 38.962,
+        "nonbg_ratio": 0.115
+      }
+    },
+    {
+      "label": "end",
+      "frame": 259,
+      "t_seconds": 10.75,
+      "path": "outputs/previews/state_pack_002_crystal_forest_end.png",
+      "size_bytes": 464297,
+      "shot_id": "shot_001",
+      "shot_type": "growth_reveal",
+      "camera_location": [
+        1.2081,
+        -1.7253,
+        0.851
+      ],
+      "camera_rotation": [],
+      "target_projections": [
+        {
+          "object_id": "crystal_forest_001",
+          "ndc": [
+            0.5,
+            0.5
+          ],
+          "depth": 2.2716,
+          "in_front": true,
+          "in_frame": true,
+          "screen_size_estimate": 0.3522
+        }
+      ],
+      "image_stats": {
+        "mean_rgb": [
+          27.351,
+          29.689,
+          49.054
+        ],
+        "stddev": 38.962,
+        "nonbg_ratio": 0.115
+      }
+    }
+  ],
+  "contact_sheet": "outputs/contact_sheets/state_pack_002_crystal_forest_contact.jpg"
+}

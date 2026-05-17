@@ -1,0 +1,12 @@
+# Host-side Python dependencies for Semantic Video Studio.
+# (Blender's bundled Python is isolated; install these in the host venv used
+#  by tools/ and basics/.)
+
+jsonschema>=4.0,<5
+imageio-ffmpeg>=0.4
+
+# Optional (M10 narration TTS). Skip if you won't render narration.
+openai>=1.58,<2
+
+# Optional (M11 Polyhaven asset fetch). Skip if you won't fetch HDRIs.
+requests>=2.31

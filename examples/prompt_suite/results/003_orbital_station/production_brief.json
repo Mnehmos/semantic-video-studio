@@ -1,0 +1,53 @@
+{
+  "brief_id": "brief_state_pack_003_orbital_station",
+  "source_prompt": "Create a 10-second low-poly shot of a small orbital station rotating above a red planet while solar panels unfold.",
+  "source_prompt_hash": "ed024b50cad96b6fc7d61bb5480bb6b3e869ebaa59584446b95ff918c657f5f6",
+  "compiled_at_utc": "2026-05-16T07:09:15Z",
+  "duration_seconds": 10.0,
+  "style": {
+    "visual_style": "low_poly"
+  },
+  "entities": [
+    {
+      "entity_id": "orbital_station_001",
+      "type": "structure.orbital_station",
+      "description": "orbital station",
+      "role": "hero_object"
+    },
+    {
+      "entity_id": "solar_panel_001",
+      "type": "component.solar_panel",
+      "description": "solar panel",
+      "role": "supporting_actor",
+      "count": 2
+    },
+    {
+      "entity_id": "red_planet_001",
+      "type": "celestial.planet",
+      "description": "red planet",
+      "role": "environment"
+    }
+  ],
+  "motion": [
+    {
+      "subject": "orbital_station_001",
+      "action": "rotate_loop",
+      "start": 0.0,
+      "end": 10.0
+    },
+    {
+      "subject": "solar_panel_001",
+      "action": "unfold",
+      "start": 2.0,
+      "end": 6.0
+    }
+  ],
+  "camera_intent": "slow push-in toward small orbital",
+  "render": {
+    "resolution": [
+      960,
+      540
+    ],
+    "fps": 24
+  }
+}

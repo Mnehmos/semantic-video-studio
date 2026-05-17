@@ -1,0 +1,19 @@
+{
+  "source": "prompt_compile",
+  "state_pack_id": "state_pack_rover_monolith_drones_001",
+  "created_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "affected_planes": [
+    "scene_graph",
+    "asset_manifest",
+    "timeline",
+    "render_plan"
+  ],
+  "requires_rerender": true,
+  "requires_asset_regen": true,
+  "requires_timeline_regen": true
+}
